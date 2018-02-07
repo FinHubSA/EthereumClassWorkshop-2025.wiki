@@ -1,10 +1,10 @@
-# [[Home | Home]]
+## [[Home | Home]]
 
-# [[Financial Regulation|Financial Regulation]]  
+## [[Financial Regulation|Financial Regulation]]  
 
-# [[Fintech and Cryptocurrencies|Fintech and Cryptocurrencies]]
+## [[Fintech and Cryptocurrencies|Fintech and Cryptocurrencies]]
 
-## **Install and build**  
+### **Install and build**  
 
 [[Installing Geth|Installing Geth]]  
 
@@ -16,7 +16,7 @@
 
 [[Installing a Compiler|Installing a Compiler]]
 
-## **Usage**  
+### **Usage**  
 
 [[Solidity| Solidity]]  
 
@@ -30,7 +30,7 @@
 
 [[Deploying Smart Contracts|Deploying Smart Contracts]]  
 
-## **Interface Documentation**  
+### **Interface Documentation**  
 
 [[Geth|Geth]]  
 
