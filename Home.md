@@ -1,4 +1,4 @@
-Welcome to the Fintech Master wiki!
+## Welcome to the Fintech Master Wiki!
 
 The Wiki for the Financial Regulation class can be found [[here|Financial Regulation]].  
 
