@@ -1,4 +1,8 @@
-## [[Home | Home]]
+# [[Home | Home]]
+
+# [[Financial Regulation|Financial Regulation]]  
+
+# [[Fintech and Cryptocurrencies|Fintech and Cryptocurrencies]]
 
 ## **Install and build**  
 
