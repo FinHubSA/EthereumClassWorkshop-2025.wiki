@@ -1,10 +1,8 @@
-# Installing a Compiler
-
-### Using an online compiler
+## Using an online compiler
 
 There is an online [solidity compiler](http://remix.ethereum.org/) available. However, beware that if the compiler is compromised, your contract is not safe. For this reason, it may be safer to [host your own](https://github.com/ethereum/browser-solidity) online compiler.  
 
-### Install SolC on Ubuntu
+## Install SolC on Ubuntu
 
 Open the terminal and execute these commands:
 
@@ -13,7 +11,7 @@ Open the terminal and execute these commands:
     sudo apt-get install solc
     which solc  
 
-### Install SolC on Mac OSX
+## Install SolC on Mac OSX
 
 You need [brew](http://brew.sh/) in order to install on your mac
 
@@ -21,15 +19,16 @@ You need [brew](http://brew.sh/) in order to install on your mac
     brew install solidity
     which solc  
 
-### Install SolC on Windows
+## Install SolC on Windows
 
 You need [chocolatey](http://chocolatey.org/) in order to install solc.
 
     cinst -pre solC-stable  
 
-### py-solc
+## py-solc
 
-In order to to use the solidity compiler with the web3.py API, we make use of `py-solc`, a Python wrapper around the `solc` binary. Therefore this library requires the `solc` executable to be present. This library can be installed using pip
+To compile solidity out of python using the [web3.py library](http://web3py.readthedocs.io/en/latest/index.html), `py-solc`, a Python wrapper around the `solc` binary, is needed. It requires the `solc` executable to be present. This library can be installed using pip:
+
 ```
 pip install py-solc
 ```

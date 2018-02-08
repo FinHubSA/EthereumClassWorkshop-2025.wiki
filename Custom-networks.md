@@ -1,16 +1,15 @@
-# Custom networks  
 
-Sometimes you might not need to connect to the live public network, you can instead choose to create your own private testnet. This is very useful if you don't need to test external contracts and want just to test the technology, because you won't have to compete with other miners and will easily generate a lot of test ether to play around. An Ethereum network is a private network if the nodes are not connected to the main network nodes. In this context private only means reserved or isolated, rather than protected or secure. 
+Sometimes you might not need to connect to the live public network, you can instead choose to create your own private testnet. This is very useful if you don't need to test external contracts and just want to test the technology, because you won't have to compete with other miners and will easily generate a lot of test ether to play around. An Ethereum network is a private network if the nodes are not connected to the main network nodes. In this context private only means reserved or isolated, rather than protected or secure. 
 
 ## Network ID  
 
-Connections between nodes are valid only if peers have identical protocol version and network ID. Your network can effectively be isolated by setting either of these to a non default value. It is recommended that you use the `--networkid` command line option for this. Its argument is an integer, the main network has id 1 (the default). So if you supply your own custom network ID which is different than the main network your nodes will not connect to other nodes and form a private network e.g.  
+Connections between nodes are valid only if peers have identical protocol version and network ID. Your network can effectively be isolated by setting either of these to a non default value. It is recommended that you use the `--networkid` command line option for this. Its argument is an integer, the main network has id 1 (the default). So if you set your own custom network ID to a different number than the main network ID, your nodes will not connect to other nodes and form a private network e.g.  
 
-    geth -—networkid 12345 console  
+    geth --networkid 12345 console  
   
 ## Genesis block  
 
-It is also possible to run geth with a custom genesis block from a JSON file by supplying the `--genesis` flag in the command line. The genesis JSON file should have format described [[here|Genesis Block]]. If this option is unspecified, the default Ethereum genesis block is used. It is also desirable to keep the data directory of your private network separated, so do also specify a custom `--datadir` flag. To create a database that uses this genesis block, run the following command. This will import and set the canonical genesis block for your chain.  
+It is also possible to run geth with a custom genesis block from a JSON file by supplying the `--genesis` flag in the command line. The genesis JSON file should have the format described [[here|Genesis Block]]. If this option is unspecified, the default Ethereum genesis block is used. It is also desirable to keep the data directory of your private network separated, so do also specify a custom `--datadir` flag. To create a database that uses the example genesis block from before, run the following command. This will import and set the canonical genesis block for your chain.  
 
     geth --datadir path/to/custom/data/folder init genesis.json  
 
@@ -52,7 +51,7 @@ You can also add static nodes at runtime via the js console using [`admin.addPee
 
 ### Setting up multiple local nodes  
 
-In order to run multiple ethereum nodes locally, you have to make sure:
+In order to run multiple ethereum nodes locally, you have to make sure that:
 
 * each instance has a separate data directory (`--datadir`)
 * each instance runs on a different port (both eth and rpc) (`--port` and `--rpcport`)
@@ -67,7 +66,7 @@ Start by setting up the genesis block for each node
 
 Start the first node with its console so that you can grab the enode URL  
 
-    geth --datadir path/to/custom/data/folder/node/1 —-networkid 12345 —-port 30304 —-rpcport 3032 —ipcdisable console  
+    geth --datadir path/to/custom/data/folder/node/1 --networkid 12345 --port 30304 --rpcport 3032 --ipcdisable console  
 
 The enode URL can be viewed via the js console using  
 
@@ -76,14 +75,15 @@ The enode URL can be viewed via the js console using
 
 Start the second node with its own console and then add the first node as a static node via the js console using [`admin.addPeer()`](https://github.com/ethereum/go-ethereum/wiki/JavaScript-Console#addpeer):  
 
-    geth --datadir path/to/custom/data/folder/node/2 —-networkid 12345 —-port 30305 —-rpcport 3033 —ipcdisable console  
-    admin.addPeer("<enode-url-from-above>")  
+    geth --datadir path/to/custom/data/folder/node/2 --networkid 12345 --port 30305 --rpcport 3033 -ipcdisable console  
+    
+    > admin.addPeer("<enode-url-from-above>")  
 
 Connectivity can be tested by typing `admin.peers` in the console of a node, and this should return a detailed list of all the other nodes that it is connected to.  
 
 ### Local cluster
 
-As an extention of the above, you can spawn a local cluster of nodes easily. It can also be scripted including account creation which is needed for mining. See [gethcluster.sh](https://github.com/ethersphere/eth-utils) script, and the README there for usage and examples.
+As an extention of the above, you can spawn a local cluster of nodes easily. It can also be scripted including account creation which is needed for mining. See the [gethcluster.sh](https://github.com/ethersphere/eth-utils) script, and the README there for usage and examples.
 
 ## Running A Private Miner  
 
@@ -91,4 +91,4 @@ In a private network setting, a single CPU miner instance is more than enough fo
 
     geth <usual-flags> --mine --minerthreads=1 --etherbase=0x0000000000000000000000000000000000000000  
 
-This will start mining bocks and transactions on a single CPU thread, crediting all proceedings to the account specified by `--etherbase`. You can further tune the mining by changing the default gas limit blocks converge to (`--targetgaslimit`) and the price transactions are accepted at (`--gasprice`).
+This will start mining bocks and transactions on a single CPU thread, crediting all proceedings to the account specified by `--etherbase` (make sure to adjust it accordingly). You can further tune the mining by changing the default gas limit blocks converge to (`--targetgaslimit`) and the price transactions are accepted at (`--gasprice`).

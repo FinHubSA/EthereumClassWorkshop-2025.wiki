@@ -1,25 +1,22 @@
-# Connecting to the network  
-
-
 ## Finding peers  
 
-Geth continuously attempts to connect to other nodes on the network until it has peers. If you have UPnP enabled on your router or run ethereum on an Internet-facing server, it will also accept connections from other nodes.  
+Geth continuously attempts to connect to other nodes on the network until it finds peers. If you have UPnP enabled on your router or run ethereum on an Internet-facing server, it will also accept connections from other nodes.  
 
 Geth finds peers through something called the discovery protocol. In the discovery protocol, nodes are gossipping with each other to find out about other nodes on the network. In order to get going initially, geth uses a set of bootstrap nodes whose endpoints are recorded in the source code. To run a basic node on the main network, execute  
 
-    geth console  
+    $ geth console  
 
 
 ## Checking connectivity 
 
-To check how many peers the client is connected to in the interactive console, the net module has two attributes give you info about the number of peers and whether you are a listening node. e.g.  
+In the interactive console, you can check whether your node is listening to other nodes and how many peers your client is connected to by typing: 
 
     > net.listening
     true
     > net.peerCount
     4  
 
-To get more information about the connected peers, such as IP address and port number, supported protocols, use the `peers()` function of the `admin` object. `admin.peers()` returns the list of currently connected peers.  
+To get more information about the connected peers, such as IP address and port number, supported protocols use the `peers()` function of the `admin` object. `admin.peers()` returns the list of currently connected peers.  
 
     > admin.peers
     [{
@@ -48,7 +45,7 @@ To get more information about the connected peers, such as IP address and port n
       LocalAddress: '192.168.0.28:39705'
     } ]  
 
-To check the ports used by geth and also find your enode URL run:
+To check the ports used by geth and also learn about your own node's URL, run:
 
     > admin.nodeInfo
     {
