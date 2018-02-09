@@ -1,19 +1,19 @@
-# Managing Accounts
 
 Geth provides account management via the `account` subcommand:  
 
-	geth account command [arguments...]  
+	geth account <command> [options...] [arguments...]  
 
-Manage accounts lets you create new accounts, list all existing accounts, import a private key into a new account, migrate to newest key format and change your password. Keys are stored under `<DATADIR>/keystore`>. These ought to be backed up regularly! The newest format of the keyfiles is: `UTC--<created_at UTC ISO8601>-<address hex>`. The order of accounts when listing, is lexicographic, but as a consequence of the timespamp format, it is actually order of creation.
+Manage accounts lets you create new accounts, list all existing accounts, import a private key into a new account, migrate to newest key format and change your password. Keys are stored under `<DATADIR>/keystore`>. These ought to be backed up regularly! The newest format of the keyfiles is: `UTC--<created_at UTC ISO8601>-<address hex>`. The order of accounts when listing is lexicographic, but as a consequence of the timespamp format, it is actually the order of creation.
 
 ## Creating and updating account.
 
 	geth account new  
 
-Will create a new account and print the address. On the console, use:
-	personal.newAccount("passphrase")  
+will create a new account and print the address. On the console, use:
 
-Account passwords can be updated on the command line with the `update` subcommand with the account address or its index as a parameter.
+	> personal.newAccount("passphrase")  
+
+Account passwords can be updated on the command line with the `update` subcommand with the account address or its index as argument.
 
 ### Example
 
@@ -27,10 +27,12 @@ Account passwords can be updated on the command line with the `update` subcomman
 ## Listing accounts and checking balances  
 
 From the command line, 
+	
 	geth account list  
 
 will list your accounts in order of creation. When using the consoles, the same can be done using 
-	eth.accounts  
+	
+	> eth.accounts  
 
 ### Example 
 	geth account list
@@ -41,13 +43,13 @@ will list your accounts in order of creation. When using the consoles, the same 
 
 If you want to use an account, you will need to unlock it first. You can do this on the command line with the `--unlock` option which takes a comma separated list of accounts (in hex or index). On the console you can also unlock accounts one at a time by using  
 
-	personal.unlockAccount(address, "password")  
+	> personal.unlockAccount(address, "password")  
 
 To check your coinbase balance in the console, 
 
-	web3.fromWei(eth.getBalance(eth.coinbase), "ether")  
+	> web3.fromWei(eth.getBalance(eth.coinbase), "ether")  
 
-This function only can only check the balance of one account at a time, however a JavaScript function can be used to print the balances of all accounts  
+This function can only check the balance of one account at a time, however a JavaScript function can be used to print the balances of all accounts  
 
 	function checkAllBalances() {
     var totalBal = 0;
@@ -60,7 +62,7 @@ This function only can only check the balance of one account at a time, however 
     console.log("  Total balance: " + totalBal + " ether");
 	};  
 
-That can then be executed with  
+That can then be executed as follows:  
 
 	checkAllBalances();
 	eth.accounts[0]: 0xd1ade25ccd3d550a7eb532ac759cac7be09c2719 	balance: 63.11848 ether

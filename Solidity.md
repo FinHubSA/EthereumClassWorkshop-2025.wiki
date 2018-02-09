@@ -1,19 +1,11 @@
-# Solidity
 
-
-[Solidity](https://solidity.readthedocs.io/en/develop/) is a contract-oriented, high-level language whose syntax is similar to that of JavaScript and it is designed to target the Ethereum Virtual Machine (EVM).  To get started you can find an introduction to the language in the [Solidity documentation](https://solidity.readthedocs.org/). As you will see, it is possible to create contracts for voting, crowdfunding, blind auctions, multi-signature wallets and more. 
+[Solidity](https://solidity.readthedocs.io/en/develop/) is a contract-oriented, high-level language whose syntax is similar to that of JavaScript and it is designed to target the Ethereum Virtual Machine (EVM).  To get started, you may want to read the introduction to the language in the [Solidity documentation](https://solidity.readthedocs.org/). As you will see, it is possible to create contracts for voting, crowdfunding, blind auctions, multi-signature wallets and more. 
 
 ## Installing Solidity
 
-If you want to experiment with small contracts, you can try [Remix](https://remix.ethereum.org/). This is a web based IDE and does not require any installation. It is developed by the Ethereum foundation, and is therefore made specifically for developing for Ethereum. There's an HTML window to test your own GUI, and a Javascript console. If you want to use it without connection to the Internet, download the ZIP files as explained on [this page](https://github.com/ethereum/browser-solidity/tree/gh-pages)  
+If you want to experiment with small contracts, you can try [Remix](https://remix.ethereum.org/). This is a web based IDE and does not require any installation. It is developed by the Ethereum foundation, and is therefore made specifically for developing Ethereum smart contracts. There's an HTML window to test your own GUI, and a Javascript console. If you want to use it offline, download the ZIP files as explained [here](https://github.com/ethereum/browser-solidity/tree/gh-pages).
 
-### npm/ Node.js  
-
-To use the latest stable version of the Solidity compiler via Node.js you can install it via npm:  
-
-    npm install solc  
-
-If this package is installed globally (`npm install -g solc`), a command-line tool called `solcjs` will be available. To see all the supported features, execute `solcjs --help`
+If you want to compile your contracts locally, make sure to install the [compiler](./Installing-a-Compiler.md).
 
 ## Available solidity integrations  
 

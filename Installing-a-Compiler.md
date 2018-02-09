@@ -1,6 +1,15 @@
 ## Using an online compiler
 
-There is an online [solidity compiler](http://remix.ethereum.org/) available. However, beware that if the compiler is compromised, your contract is not safe. For this reason, it may be safer to [host your own](https://github.com/ethereum/browser-solidity) online compiler.  
+There is an online [solidity compiler](http://remix.ethereum.org/) available. However, beware that if the compiler is compromised, your contract is not safe. For this reason, it may be safer to [host your own](https://github.com/ethereum/browser-solidity) online compiler.
+
+## Install SolC on any OS via npm
+For this option, you need to install [node.js](https://nodejs.org/en/download/) first, that comes with npm - the node package manager. Check if you have it already installed by typing 
+    
+    npm --version
+
+in your command prompt. Once you have node.js and npm installed, it is as easy as running
+
+    npm install -g solc
 
 ## Install SolC on Ubuntu
 

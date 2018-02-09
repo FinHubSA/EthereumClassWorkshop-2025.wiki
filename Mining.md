@@ -1,6 +1,5 @@
-# Mining  
 
-When you start up your ethereum node with `geth` it is not mining by default. To start it in mining mode, you use the `--mine` command line option. The `--minerthreads` parameter can be used to set the number parallel mining threads (defaulting to the total number of processor cores).  
+When you start up your ethereum node by running `geth`, it is not mining by default. To start it in mining mode, use the `--mine` command line option. The `--minerthreads` parameter can be used to set the number of parallel mining threads (default to the total number of processor cores).  
 
 	`geth --mine --minerthreads=4`  
 
@@ -10,16 +9,16 @@ You can also start and stop CPU mining at runtime using the console. `miner.star
 	> miner.stop()
 	true  
 
-In order to earn ether from mining you must have your etherbase (or coinbase) address set. If unspecified, the etherbase defaults to your primary account and if you don't have an etherbase address,  `geth --mine` will not start up. You can set your etherbase on the command line:  
+In order to earn ether from mining, you must specify your etherbase (or coinbase) address. If unspecified, the etherbase defaults to your primary account and if you don't have an etherbase address,  `geth --mine` will not start up. You can set your etherbase on the command line:  
 
-	geth --etherbase 1 --mine // 1 is index: second account by creation order OR
+	geth --etherbase 1 --mine // 1 is the index; second account by creation order OR
 	geth --etherbase 'da65665fc30803cb1fb7e6d86691e20b1826dee0' --mine  
 
 Alternatively, you can reset your etherbase on the console using:  
 
-	miner.setEtherbase(eth.accounts[2])  
+	miner.setEtherbase(eth.accounts[1])  
 
-Note that your etherbase does not need to be an address of a local account, just an existing one. You can check your hashrate with `miner.hashrate`, the result is in H/s (Hash operations per second).  
+Note that your etherbase does not need to be one of your personal account addresses. It just needs to exist and thus can belong to anybody else. You can check your hashrate with `miner.hashrate`, the result is in H/s (Hash operations per second).  
 
 	> miner.hashrate
 	640000  
@@ -43,11 +42,11 @@ You can check which blocks are mined by a particular miner (address) with the fo
 ```  
 
 ```
-	>minedBlocks(1000, eth.coinbase);
+	> minedBlocks(1000, eth.coinbase);
 	[352708, 352655, 352559]   
 ```
 
-Due to network latency issues, it may happen that you find a block yet it never makes it to the canonical chain. This means when you locally include your mined block, the current state will show the mining reward credited to your account, however, after a while, the canonical chain may exclude your block and therefore no mining reward is credited. Therefore it is quite possible that as a miner monitoring their coinbase balance will find that it may fluctuate quite a bit.  
+Due to network latency issues, it may happen that you find a valid block, yet it never makes it to the canonical chain. This means that when you locally include your mined block, the current state will show the mining reward credited to your account, however, after a while, the canonical chain may exclude your block (because it does not belong to the longest chain) and therefore no mining reward is credited. Hence, it is quite possible that a miner's coinbase balance fluctuates quite a bit.  
 
 ## CPU and GPU mining  
 

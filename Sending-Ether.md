@@ -1,6 +1,5 @@
-# Sending Ether  
 
-To send a transaction using the console, the function `eth.sendTransaction` is used. It takes in as arguments the sending and receiving addresses along with the amount to be sent. The function will output a unique hash that is used to identify the transaction
+To send a transaction using the console, use the function `eth.sendTransaction`. It takes the sending and receiving addresses along with the amount to be sent as arguments. The function will output a unique hash that is used to identify the transaction
 
 ```
 > eth.sendTransaction({from:sender, to:receiver, value: amount})
