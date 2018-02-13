@@ -1,18 +1,17 @@
-# Deploying Smart Contracts  
 
-There are multiple ways to compile and deploy smart contracts. Here we will go through three methods: using either the `geth` JavaScript console, web3.py or Ethereum Wallet.  
+There are multiple ways to compile and deploy smart contracts. Here we will go through four methods: the `geth` JavaScript console, web3.py, the Ethereum Wallet, and Truffle.  
 
 Before you can continue, you need to make sure you have a [[compiler installed| Installing a Compiler]]. 
 
 **NB** Make sure to unlock the account being used prior to attempting to deploy a contract. Using
 
 ```
-personal.unlockAccount(address, password,0)
+personal.unlockAccount(address, password, 0)
 ```
 
 will unlock the account indefinitely until the geth instance stops running. Please note that this is not advised when using the main network.
 
-For the purposes of illustration we will be using the AIFMRMCoin contract described below
+For the purposes of illustration, we will be using the AIFMRMCoin contract described below
 
 ```js
 pragma solidity ^0.4.0;
@@ -48,20 +47,20 @@ contract AIFMRMCoin {
 
 ### Compilation 
 
-To compile this contract it must first be saved in json format and assigned a JavaScript variable, that will be sent to an output file. In a terminal execute the following
+To deploy this contract, it needs to be saved in the JSON format and assigned to a JavaScript variable, that will be sent to an output file. In a terminal execute the following
 
 ```
 echo var AIFMRMCoinCompiled=`solc --optimize --combined-json abi,bin,interface --overwrite /path/to/containing/folder/AIFMRMCoin.sol` > /path/to/output/folder/AIFMRMCoinCompiled.js
 cat /path/to/output/folder/AIFMRMCoinCompiled.js
 ```
 
-This command compiles the contract and saves the output in a script that will later be loaded into your `geth` console. Now in the Geth console
+This command compiles the contract and saves the output to a script that will be loaded into your Geth console by typing
 
 ```js
 loadScript('/path/to/output/folder/AIFMRMCoinCompiled.js')
 ```
 
-The AIFMRMCoinCompiled script is executed the compiled contract data from the previous step is saved as a variable, `AIFMRMCoinCompiled`. Now from the compiled contract data we prepare the variables that will help us interact with the contract.
+The loaded compiled contract is saved to the variable `AIFMRMCoinCompiled`. To deploy this contract, the following variables need to be declared:
 
 ```js
 var AIFMRMCoinContractAbi = AIFMRMCoinCompiled.contracts['/path/to/containing/folder/AIFMRMCoin.sol:AIFMRMCoin'].abi
@@ -69,11 +68,11 @@ var AIFMRMCoinContract = eth.contract(JSON.parse(AIFMRMCoinContractAbi))
 var AIFMRMCoinBinCode = "0x" + AIFMRMCoinCompiled.contracts['/path/to/containing/folder//AIFMRMCoin.sol:AIFMRMCoin'].bin
 ```
 
-The two objects `AIFMRMCoinContractAbi` and `AIFMRMCoinBinCode` are all that is needed to deploy a smart contract onto the network. The first contains byte code represented as a sequence of hex numbers, and this is what will actually be executed by the EVM. The second variable contains the contract's Application Binary Interface. This is a json file that describes contract’s methods and their arguments. This is needed in order to call the contract methods once deployed since byte code doesn’t not have this information.
+`AIFMRMCoinContractAbi` contains byte code represented as a sequence of hex numbers, which will actually be executed by the EVM. `AIFMRMCoinBinCode` contains the contract's Application Binary Interface. This is a json file that describes the contract’s methods and arguments. It is needed to call the contract methods once deployed since the byte code does not hold this information.
 
 ### Deployment  
 
-In order to successfully deploy a contract the resulting transaction must be mined. The command `eth.mining` can be used to check the mining status of the node. If required, mining can be started with the command `miner.start(2)` in the `geth` console. Remember to make sure that the account being used to deploy the contract is unlocked. To deploy the contract
+In order to successfully deploy a contract, the deployment transaction must be mined. Thus, the node you are running needs to be mining. The command `eth.mining` can be used to check the mining status of the node. If required, mining can be started with the command `miner.start(2)` in the `geth` console. Remember to make sure that the account being used to deploy the contract is unlocked. To deploy the contract
 
 ```js
 var deployTransationObject = { from: eth.accounts[0], data: AIFMRMCoinBinCode, gas: 1000000 }
@@ -110,7 +109,7 @@ AIFMRMCoin.balances(eth.accounts[0])
 
 ## web3.py
 
-This python library can be used to compile and deploy smart contracts in a similar fashion to the JavaScript console. The script below will deploy the `AIFMRMCoin` contract. This method requires an instance of `geth` to be running 
+This python library can be used to compile and deploy smart contracts in a similar fashion to the JavaScript console. The script below will deploy the `AIFMRMCoin` contract. This method requires a node to be running .
 
 ```python
 from web3 import Web3, HTTPProvider, IPCProvider
@@ -147,8 +146,63 @@ AIFMRMCoin.call(transaction={'from': web3.eth.accounts[0], 'gas': 1000000, 'to':
 
 ## Using the online compiler
 
-[Remix](https://github.com/ethereum/remix) is a useful online IDE for smart contracts development. Instead of manually compiling the contract code as we did above, Remix can be used to generate all the required inputs. This can then be copied into the console for deployment. Alternatively, Remix can be connected to a local instance of `geth`, allowing the contract to be deployed directly from the IDE. Remix also has the advantage of having a interactive UI which can be used to interact with the contract and test its functionality.
+[Remix](https://github.com/ethereum/remix) is a useful online IDE for smart contracts development. Instead of manually compiling the contract code as we did above, Remix can be used to generate all the required inputs. This can then be copied into the console for deployment. Alternatively, Remix can be connected to a local node, allowing the contract to be deployed directly from the IDE. Remix also has the advantage of having a interactive UI which can be used to interact with the contract and test its functionality.
 
 ## Using Ethereum wallet  
 
-The [[Ethereum wallet|Ethereum wallet]] UI also gives users the ability to compile and deploy smart contracts. After setting up a geth node, launching the application will connect automatically connect it to the running node. The smart contracts tab contains instructions on how it can be used to deploy smart contracts
+The [[Ethereum wallet|Ethereum wallet]] UI also gives users the ability to compile and deploy smart contracts. After setting up a node, launching the application will automatically connect it to the running node. The smart contracts tab contains instructions on how it can be used to deploy smart contracts.
+
+## Truffle
+
+[Truffle](http://truffleframework.com/) is a development environment, testing framework and asset pipeline for Ethereum. It can be installed via npm
+
+    $ npm install -g truffle
+
+Once installed, you can initialize a project by typing
+
+    $ truffle init
+
+in the folder of your choice. This will automatically create the following folder structure
+
+    |__ contracts
+    |   |__ Migrations.sol
+    |__ migrations
+    |   |__ 1_initial_migration.js
+    |__ test
+    |__ truffle-config.js
+    |__ truffle.js
+
+The *Migrations.sol* contract is used by truffle to check which deployment scripts have already run on each network and makes sure that deployed contracts are not lost accidentally. 
+
+The *migrations* directory contains the logic used during the deployment process. The scipts in this directory are sequentially prefixed and run in sequence when we trigger a migration. *1_initial_migration.js* deploys the utility contract *Migrations.sol*. This script should always run first.
+
+The *test* directory should contain the test scripts written by you to test your code. You should always test your code, especially before deploying your contracts to the main network. We will discuss testing in section [[Testing|Testing]]. Truffle makes it possible to test your code using JavaScript or Solidity. 
+
+The *truffle.js* file configures your environment and more specifically the network where you want to deploy your contracts. By default, *truffle.js* is empty because truffle is bundled with an in-memory node powered by the same core, called Ganache core, as the one used by [[Ganache|TestRPC and Ganache]]. The *truffle-config.js* file is used by Windows. If you are running another operating system, you may delete this file. If you are running Windows, delete the *truffle.js* file.
+
+To deploy the AIFMRMCoin smart contract, create a new file *AIFMRMCoin.sol* file in the *contracts* directory and paste the code provided above. Next, create a file called *2_deploy_contracts.js* in the *migrations* folder. This file will contain instructions to retrieve and deploy the contract to the target network. It should include the following
+
+```js
+var AIFMRMCoin = artifacts.require("./AIFMRMCoin.sol");
+
+module.exports = function(deployer){
+    deployer.deploy(AIFMRMCoin);
+};
+```
+It is exactly the same as in *1_initial_migration.js* except that we exchanged the name of the smart contract.
+
+To deploy the contract, start a node
+
+    $ truffle develop
+
+and connect to the running Ganache core node (in second terminal/power shell)
+
+    $ truffle develop --log
+
+Switch back to the first terminal (where you ran `truffle develop`) and migrate your contract
+
+    > migrate --compile-all --reset
+
+This command will compile and deploy your contract. The `--compile-all` flag forces a recompilation of all solidity files and the `--reset` flag resets the states of the migrations contract and forces a rerun of all the migrations scripts. This will make sure that the latest verstion of your contract is deployed and used. 
+
+If you switch to the second terminal, you will notice that some logs have been generated during the deployment process. 

@@ -26,9 +26,13 @@
 
 [[Mining|Mining]]
 
+[[TestRPC and Ganache|TestRPC and Ganache]]
+
 [[Introduction to smart contracts|Introduction to smart contracts]]  
 
 [[Deploying Smart Contracts|Deploying Smart Contracts]]  
+
+[[Testing|Testing]]
 
 ### **Interface Documentation**  
 
