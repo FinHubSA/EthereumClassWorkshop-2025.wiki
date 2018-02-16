@@ -41,16 +41,16 @@ contract AIFMRMCoin {
 } 
 ```
 
-The testing file `./test/AIFMRMCoin.js` contains the following tests:
+In your truffle project, the testing file `./test/AIFMRMCoin.js` contains the following tests:
 ```js
 var AIFMRMCoin = artifacts.require("./AIFMRMCoin.sol");
 
 contract('AIFMRMCoin', function(accounts) {
-    it("should initialize with 0 coins in account 0", function() {
+     it("should initialize with 0 coins in account 0", function() {
         return AIFMRMCoin.deployed().then(function(instance) {
             return instance.balances(accounts[0]);
         }).then(function(balance) {
-            assert.equal(balance.toNumber(), 0, "0 wasn't in account 1");
+            assert.equal(balance.toNumber(), 0, "0 wasn't in account 0");
         });
     });
     it("should mint 10 coins if send from account 0", function() {
@@ -58,7 +58,7 @@ contract('AIFMRMCoin', function(accounts) {
             instance.mint(accounts[0], 10, {'from': accounts[0]});
             return instance.balances(accounts[0]);
         }).then(function(balance) {
-            assert.equal(balance.toNumber(), 10, "10 wasn't in account 1");
+            assert.equal(balance.toNumber(), 10, "10 wasn't in account 0");
         });
     });
     it("should mint no coins if send from account 1", function() {
@@ -72,3 +72,8 @@ contract('AIFMRMCoin', function(accounts) {
 })
 
 ```
+The first test checks whether there are 0 coins in account 0 when the contract is first deployed. Obviously, one should check that for every account there is. 
+
+The second test checks that account 0 is able to mint 10 coins and store those in her own wallet. After the call of the `mint` function, the balance should be equal to 10.
+
+Finally, the third test checks whether only account 0, the account that deployed the contract, is able to mint coins. Here, we try to call the `mint` function from account 1 and check its balance afterwards. It should still equal zero because the transaction should be rejected. 
