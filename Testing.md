@@ -80,6 +80,6 @@ Finally, the third test checks whether only account 0, the account that deployed
 
 To execute these tests, navigate in the root folder of your truffle project and run the command
 
-    truffle test
+    truffle test --network ganache
 
 It will give you a summary of passing and failing tests. 
