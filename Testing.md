@@ -77,3 +77,9 @@ The first test checks whether there are 0 coins in account 0 when the contract i
 The second test checks that account 0 is able to mint 10 coins and store those in her own wallet. After the call of the `mint` function, the balance should be equal to 10.
 
 Finally, the third test checks whether only account 0, the account that deployed the contract, is able to mint coins. Here, we try to call the `mint` function from account 1 and check its balance afterwards. It should still equal zero because the transaction should be rejected. 
+
+To execute these tests, navigate in the root folder of your truffle project and run the command
+
+    truffle test
+
+It will give you a summary of passing and failing tests. 
