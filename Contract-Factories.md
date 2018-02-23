@@ -150,7 +150,7 @@ factory_contract_address = tx_receipt['contractAddress']
 factory_contract_instance = web3.eth.contract(contract_interface['abi'], contract_address, ContractFactoryClass=ConciseContract)
 
 # deploy cookies
-cookies = {'choclate chip': 'flour, sugar, eggs, choclate chips', 'macadamia nut': 'flour, sugar, eggs, macadamina nuts'}
+cookies = {'chocolate chip': 'flour, sugar, eggs, chocolate chips', 'macadamia nut': 'flour, sugar, eggs, macadamina nuts'}
 for flavor, ingredients in cookies.items():
     factory_contract_instance.newCookie(flavor, ingredients, transaction={'from': web3.eth.accounts[0], 'gas': 4100000})
 ```
@@ -181,7 +181,7 @@ cookie_instance = web3.eth.contract(cookie_interface['abi'], cookie_address, Con
 print('Chocolate Chip Cookie ingredients:')
 print(cookie_instance.getIngredients())
 ```
-which will retrun
+which will return
 
     Chocolate Chip Cookie ingredients:
-    flour, sugar, eggs, choclate chips
+    flour, sugar, eggs, chocolate chips
