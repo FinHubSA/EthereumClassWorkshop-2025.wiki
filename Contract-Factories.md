@@ -32,7 +32,7 @@ from web3.contract import ConciseContract
 
 # specify which solidity contract is used
 with open('Cookie.sol', 'r') as myfile:
-    cookie_contract = myfile.read() #.replace('\n', '')
+    cookie_contract = myfile.read()
 
 # Compile source code
 compiled_sol = compile_source(cookie_contract) 
@@ -45,10 +45,10 @@ web3 = Web3(HTTPProvider('http://localhost:8545'))
 contract = web3.eth.contract(contract_interface['abi'], bytecode=contract_interface['bin'])
 
 # deploy multiple instances and store address
-cookies = {'choclate chip': 'flour, sugar, eggs, choclate chips', 'macadamia nut': 'flour, sugar, eggs, macadamina nuts'}
+cookies = {'chocolate chip': 'flour, sugar, eggs, chocolate chips', 'macadamia nut': 'flour, sugar, eggs, macadamia nuts'}
 cookie_addresses = dict()
 for flavor, ingredients in cookies.items():
-    tx_hash = contract.deploy(flavor, ingredients, transaction={'from': web3.eth.accounts[0], 'gas': 4100000})
+    tx_hash = contract.deploy(args=[flavor, ingredients], transaction={'from': web3.eth.accounts[0], 'gas': 4100000})
 
     # Get contract address from deployed contract
     tx_receipt = web3.eth.getTransactionReceipt(tx_hash)
@@ -128,7 +128,7 @@ with open('Bakery.sol', 'r') as myfile:
 
 # Compile source code
 compiled_sol = compile_source(factory_contract)
-contract_interface = compiled_sol['<stdin>:Cookie']
+contract_interface = compiled_sol['<stdin>:Bakery']
 
 # web3.py instance - use local chain
 web3 = Web3(HTTPProvider('http://localhost:8545'))
@@ -147,24 +147,24 @@ tx_receipt = web3.eth.getTransactionReceipt(tx_hash)
 factory_contract_address = tx_receipt['contractAddress']
 
 # contract instance in concise mode
-factory_contract_instance = web3.eth.contract(contract_interface['abi'], contract_address, ContractFactoryClass=ConciseContract)
+factory_contract_instance = web3.eth.contract(contract_interface['abi'], factory_contract_address, ContractFactoryClass=ConciseContract)
 
 # deploy cookies
-cookies = {'chocolate chip': 'flour, sugar, eggs, chocolate chips', 'macadamia nut': 'flour, sugar, eggs, macadamina nuts'}
+cookies = {'chocolate chip': 'flour, sugar, eggs, chocolate chips', 'macadamia nut': 'flour, sugar, eggs, macadamia nuts'}
 for flavor, ingredients in cookies.items():
-    factory_contract_instance.newCookie(flavor, ingredients, transaction={'from': web3.eth.accounts[0], 'gas': 4100000})
+    factory_contract_instance.newCookie(flavor, ingredients, transact={'from': web3.eth.accounts[0], 'gas': 4100000})
 ```
 
 Here, we do not need to store the addresses of the cookie contracts because the factory contract stores those as a mapping of flavor to address, `mapping(bytes32 => address) public flavorToAddress;`. The flavor needs to be hashed (we use the `keccak256` hashing algorithm) because a string value can not be a key in a solidity mapping. If you want to retrieve the contract address, you need to hash the flavor and then call the getter `flavorToAddress`.
 
 ```python
-import sha
+import sha3
 
 flavor = 'chocolate chip'
 k = sha3.keccak_256()
 k.update(bytes(flavor.encode('utf-8')))
 hashed_flavor = web3.toBytes(hexstr='0x'+str(k.hexdigest()))
-cookie_address = contract.flavorToAddress(hashed_flavor)
+cookie_address = factory_contract_instance.flavorToAddress(hashed_flavor)
 print('Address of Chocolate Chip Cookie: ', cookie_address)
 ```
 This will return something like
