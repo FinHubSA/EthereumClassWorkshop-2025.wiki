@@ -32,6 +32,8 @@
 
 [[Testing|Testing]]
 
+[[Contract Factories|Contract Factories]]
+
 ### **Interface Documentation**  
 
 [[Geth|Geth]]  
