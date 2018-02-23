@@ -1,6 +1,5 @@
-# Web3 Python API  
 
-This is a Python implementation of [web3.js](https://github.com/ethereum/web3.js), the Ethereum compatible JavaScript API. To use this library you need to have a local node already running. The library communicates with the node through [RPC calls](https://github.com/ethereum/wiki/wiki/JSON-RPC) and will work with any Ethereum node that exposes an RPC layer.  
+Web3.py is a Python implementation of [web3.js](https://github.com/ethereum/web3.js), the Ethereum compatible JavaScript API. To use this library, you need to have a local node already running. The library communicates with the node through [RPC calls](https://github.com/ethereum/wiki/wiki/JSON-RPC) and will work with any Ethereum node that exposes an RPC layer.  
 
 `web3` contains the `eth` object - `web3.eth` (for specifically Ethereum blockchain interactions) and the `shh` object - `web3.shh` (for Whisper interaction - Whisper is a low level communication protocol used by decentralized applications to communicate with each other).  
 
@@ -21,18 +20,18 @@ To use the web3 library you will need to instantiate an instance of the `Web3` o
 * `web3.HTTPProvider` for connecting to http and https based JSON-RPC servers.
 * `web3.IPCProvider` for connecting to ipc socket based JSON-RPC servers.
 
-The `HTTPProvider` takes the full URI where the server can be found and the `IPCProvider` takes the filesystem path where the IPC socket can be found. If no path is provided for the IPC socket, it will use the default path for your operating system. To connect to the blockchain execute the following in your python console
+The `HTTPProvider` takes the full URI where the server can be found and the `IPCProvider` takes the filesystem path where the IPC socket can be found. If no path is provided for the IPC socket, it will use the default path for your operating system. To connect to the blockchain, execute the following in your python console
 
-```python
-from web3 import Web3, HTTPProvider, IPCProvider
+```
+>>> from web3 import Web3, HTTPProvider, IPCProvider
 
-# The default server URL for the geth client is http://localhost:8545. Use this port to communicate with your node
+# The default server URL for the geth client is http://localhost:8545. # Use this port to communicate with your node.
 
-web3 = Web3(HTTPProvider('http://localhost:8545'))
+>>> web3 = Web3(HTTPProvider('http://localhost:8545'))
 
 # or for an IPC based connection
 
-web3 = Web3(IPCProvider())
+>>> web3 = Web3(IPCProvider())
 ```  
 
 Apart from `eth` and `ssh`, here are some of the objects contained in `web3`
@@ -40,30 +39,30 @@ Apart from `eth` and `ssh`, here are some of the objects contained in `web3`
 ### Type Conversions  
 
 * ##### **web3.toHex(value)**
-	Takes a variety of inputs and returns it in its hexadecimal representation.  
+	Takes ah string as input and returns it in its hexadecimal representation.  
 
 	**Example**
-	```python
-	In[8]: web3.toHex("crypto")
-	Out[8]: '0x63727970746f'
+	```
+	>>> web3.toHex("crypto")
+	0x63727970746f
 	```
 
 * ##### **web3.toText(value)**
-	Takes a variety of inputs and returns its string equivalent. Text gets decoded as UTF-8  
+	Takes a hexstr as input and returns its string equivalent. Text gets decoded as UTF-8  
 
 	**Example**
-	```python
-	In[9]: web3.toText('0x626c6f636b636861696e')
-	Out[9]: 'blockchain'
+	```
+	>>> web3.toText('0x626c6f636b636861696e')
+	blockchain
 	```
 
 * ##### **web3.toInt(value)**
-	Takes a variety of inputs and returns its integer equivalent 
+	Takes a hexstr as input and returns its integer equivalent 
 
 	**Example**
-	```python
-	In[10]: web3.toText('0x626c6f636b636861696e')
-	Out[10]: 'blockchain'
+	```
+	>>> web3.toInt(hexstr='0x8000')
+	32768
 	```
 
 ### Currency conversions 
@@ -72,20 +71,20 @@ Apart from `eth` and `ssh`, here are some of the objects contained in `web3`
 	Returns the value in the denomination specified by the currency argument converted to wei
 
 	**Example**
-	```python
-	In[11]: web3.toWei(1,'ether')
-	Out[11]: 1000000000000000000
+	```
+	>>> web3.toWei(1,'ether')
+	1000000000000000000
 	```
 
 ### Addresses
 
 * ##### **web3.isAddress(value)**
-	Returns `True` if the value is one of the recognized address formats
+	Returns `True` if the value is of the recognized address formats
 
 	**Example**
-	```python 
-	In[12]: web3.isAddress('0x58372902c462066cadb2c7eab18fa4060ed0cf02')
-	Out[12]: True
+	``` 
+	>>> web3.isAddress('0x58372902c462066cadb2c7eab18fa4060ed0cf02')
+  True
 	```
 
 ### Cryptographic hashing
@@ -94,9 +93,9 @@ Apart from `eth` and `ssh`, here are some of the objects contained in `web3`
 	Returns the sha3 as it would be computed by the solidity `sha3` function on the provided `value` and `abi_types`. The `abi_types` value should be a list of solidity type strings which correspond to each of the provided values
 
 	**Example**
-	```python
-	In[13]: web3.soliditySha3(['uint8', 'address'], (1, "0x49eddd3769c0712032808d86597b84ac5c2f5614"))
-	Out[13]: '0x12ae32ae001ccf850d42fdb4fe2067c92e69568b8bfbe2f2e3666b598b533067'
+	```
+	>>> web3.soliditySha3(['uint8', 'address'], (1, "0x49eddd3769c0712032808d86597b84ac5c2f5614"))
+  0x12ae32ae001ccf850d42fdb4fe2067c92e69568b8bfbe2f2e3666b598b533067
 	```
 
 
@@ -104,7 +103,7 @@ Apart from `eth` and `ssh`, here are some of the objects contained in `web3`
 
 ### Eth  
 
-The `web3.eth` object exposes the following properties and methods to interact with the RPC APIs under the `eth_` namespace e.g. `eth.coinbase` will delegate to the `eth_syncing` RPC method and similarly 
+The `web3.eth` object exposes the following properties and methods to interact with the RPC APIs under the `eth_` namespace: 
 
 #### Properties  
 
@@ -126,16 +125,15 @@ The `web3.eth` object exposes the following properties and methods to interact w
 #### Methods  
 
 * **web3.eth.getBalance(address [, block_identifier])**  
-   Returns the balance of the given `address` at the block specified by `block_identifier`. The `block_identifier` is an optional parameter which defaults to `web3.eth.defaultBlock` if unspecified 
+   Returns the balance of the given `address` at the block specified by `block_identifier`. The `block_identifier` is an optional parameter which defaults to `web3.eth.defaultBlock` if unspecified. 
 
 * **web3.eth.getBlock(block_identifier [, returnTransactionObjects])**  
-   Returns the block specified by `block_identifier`. Delegates to the `eth_getBlockByNumber` RPC method if `block_identifier` is an integer or one of the predefined block parameters `'latest'`, `'earliest'`, `'pending'`, otherwise delegates to the `eth_getBlockByHash` RPC method if a block hash is entered. `returnTransactionObjects` is an optional boolean parameter, set to `false` by default. If `true`, the returned block will contain all transactions as objects, otherwise if `false` it will only contains the transaction hashes.
+   Returns the block specified by `block_identifier`. Delegates to the `eth_getBlockByNumber` RPC method if `block_identifier` is an integer or one of the predefined block parameters `'latest'`, `'earliest'`, `'pending'`. If a block hash is entered, it delegates to the `eth_getBlockByHash` method. `returnTransactionObjects` is an optional boolean parameter, set to `false` by default. If `true`, the returned block will contain all transactions as objects, otherwise it will only contain the transaction hashes.
    
    #### Example
    
-   ```python
-   In[27]: web3.eth.getBlock('latest')
-   Out[27]: 
+   ```
+   >>> web3.eth.getBlock('latest')
    AttributeDict({'difficulty': 161449,
     'extraData': '0xd683010702846765746885676f312e398664617277696e',
  	'gasLimit': 4712388,
@@ -164,8 +162,8 @@ The `web3.eth` object exposes the following properties and methods to interact w
 * **web3.eth.getTransactionFromBlock(block_identifier, transaction_index)**  
    Returns the transaction at the index specified by `transaction_index` from the block specified by `block_identifier`. Delegates to the `eth_getTransactionByBlockNumberAndIndex` RPC method if `block_identifier` is an integer or one of the predefined block parameters `'latest'`, `'earliest'`, `'pending'`, otherwise delegates to the `eth_getTransactionByBlockHashAndIndex` RPC method
 
-* **web3.eth.sendTransactio(transaction_object)**  
-   Signs and sends the given transaction and returns the 32 Bytes transaction hash as HEX string. The `transaction_object` should be a dictionary with the following fields: 
+* **web3.eth.sendTransaction(transaction_object)**  
+   Signs and sends the given transaction and returns the 32 Bytes transaction hash as HEX string. The `transaction_object` should be a dictionary with the following keys: 
    - `from`: `string` - (optional, default: `web3.eth.defaultAccount`) The address the transaction is send from
    - `to`: `string` - (optional when creating new contract) The address the transaction is directed to
    - `gas`: `integer` - (optional) The amount of gas to use for the transaction (unused gas is refunded)
@@ -182,13 +180,14 @@ The `web3.eth` object exposes the following properties and methods to interact w
 The following methods are available on the `web3.eth` object for interacting with the filtering API  
 
 * **web3.eth.filter(filter_params)**    
-   Can be used to set up filters for pending transactions, new blocks and event logs. If `filter_params` is the string `'pending'` then a new filter is registered using the `eth_newPendingTransactionFilter` RPC method. This creates a filter in the node, to notify when new pending transactions arrive. If `filter_params` is the string `'latest'` then a new filter is registered using the `eth_newBlockFilter` RPC method. This will create a new filter that will be called each time the node receives a new block. Lastly, if `filter_params` is a dictionary then a new filter is registered using the `eth_newFilter` RPC method. This will create a filter object, based on `filter_params`, to notify when the state changes (logs).  
+   Can be used to set up filters for pending transactions, new blocks and event logs. If `filter_params` is the string `'pending'` then a new filter is registered using the `eth_newPendingTransactionFilter` RPC method. This creates a filter in the node to notify the user when new pending transactions arrive. If `filter_params` is the string `'latest'` then a new filter is registered using the `eth_newBlockFilter` RPC method. This will create a new filter that will be called each time the node receives a new block. Lastly, if `filter_params` is a dictionary then a new filter is registered using the `eth_newFilter` RPC method. This will create a filter object, based on `filter_params`, to notify when the state changes (logs).  
 
    `filter_params` should be a dictionary with the following keys:
    - `fromBlock`: `integer|string` - (optional, default: `'latest'`) Integer block number, or `'latest'` for the last mined block or `'pending'`, `'earliest'` for not yet mined transactions
    - `toBlock`: `integer|string` - (optional, default: `'latest'`) Integer block number, or `'latest'` for the last mined block or `'pending'`, `'earliest'` for not yet mined transactions
    - `address`: `string` or list of strings - (optional) Contract address or a list of addresses from which logs should originate
    - `topics`: `Array of strings` or `null` - (optional) Array of topics that should be used for filtering  
+   - 
    A filter object with the following methods will be returned
    - `filter.get(callback)`: Returns all of the log entries that fit the filter
    - `filter.watch(callback)`: Watches for state changes that fit the filter and calls the callback
@@ -229,18 +228,19 @@ Each contract object is exposed to the following properties and methods
    The contract bytecode string
 
 * **Contract.deploy(transaction, args)**  
-   Construct and send a transaction to deploy the contract and returns the transaction hash for the deploy transaction. If provided, `transaction` should be a dictionary conforming to the `web3.eth.sendTransaction(transaction)` method. If a `gas` parameter is not provided in the deployment transaction, then the `gas` value will be created using the `web3.eth.estimateGas()` method. If the contract takes constructor arguments they should be provided as a list via the `args` parameter
+   Construct and send a transaction to deploy the contract and returns the transaction hash for the deploy transaction. If provided, `transaction` should be a dictionary conforming to the `web3.eth.sendTransaction(transaction)` method. If a `gas` parameter is not provided in the deployment transaction, then the `gas` value will be calculated using the `web3.eth.estimateGas()` method. If the contract takes constructor arguments they should be provided as a list via the `args` parameter
 
 * **Contract.transact(transaction).function(args)**  
    Executes the specified function by sending a new public transaction and returns the transaction hash.  
 
-   The first portion of this function call `transact(transaction)` takes a single parameter which should be a python dictionary conforming to the same format as the `web3.eth.sendTransaction(transaction)` method. If a `gas` parameter is not provided in the deployment transaction, then the `gas` value will be created using the `web3.eth.estimateGas()` method. The second portion of the function call myMethod(args) selects the appropriate contract function based on the name and provided arguments.
+   The first part of this function call `transact(transaction)` takes a single parameter which should be a python dictionary conforming to the same format as the `web3.eth.sendTransaction(transaction)` method. The second part of the function call `function(args)` selects the appropriate contract function based on the name and provided arguments.
 
 * **Contract.call(transaction).function(args)**  
-   Call a contract function, executing the transaction locally using the `eth_call` API and returns the return value of the executed function. This will not create a new public transaction. This method behaves the same as the `Contract.transact` method, with transaction details being passed into the first portion of the function call, and function arguments being passed into the second portion.
+   Calls a contract function, executing the transaction locally using the `eth_call` API. This will not create a new public transaction. This method behaves the same as the `Contract.transact` method, with transaction details being passed into the first portion of the function call, and function arguments being passed into the second portion.
 
 * **Contract.estimateGas(transaction).function(args)**  
-   Call a contract function, executing the transaction locally using the `eth_call` API and returns the amount of gas consumed which can be used as a gas estimate for executing this transaction publicly. This will not create a new public transaction. This method behaves the same as the `Contract.transact` method, with transaction details being passed into the first portion of the function call, and function arguments being passed into the second portion.
+   Calls a contract function, executing the transaction locally using the eth_call API. This will not create a new public transaction.
+   Returns the amount of gas consumed which can be used as a gas estimate for executing this transaction publicly.
 
 ## Management APIs
 

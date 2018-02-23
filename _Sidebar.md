@@ -44,4 +44,4 @@
 
 [[Ethereum Wallet|Ethereum Wallet]]
 
-[[Wallet Contracts|Wallet Contracts]]
+[[Contract Wallets|Contract Wallets]]
