@@ -5,7 +5,7 @@ pragma solidity ^0.4.8;
 
 contract Cookie {
 
-  string flavor;
+  string public flavor;
   string ingredients; 
 
   function Cookie(string _flavor, string _ingredients) public {
@@ -97,7 +97,8 @@ contract Bakery {
 
 // same as above
 contract Cookie {
-  string flavor;
+  
+  string public flavor;
   string ingredients; 
 
   function Cookie(string _flavor, string _ingredients) public {
@@ -115,7 +116,7 @@ contract Cookie {
 }
 
 ```
-A contract factory is deployed like any other smart contract. Using `web3.py`, this would be done in the following way:
+A contract factory is deployed like any other smart contract. Using `web3.py`, this is done as follows:
 
 ```python
 from web3 import Web3, HTTPProvider, TestRPCProvider
