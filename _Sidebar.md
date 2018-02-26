@@ -42,6 +42,8 @@
 
 [[Web3 Python API|Web3 Python API]]
 
+[[Truffle|Truffle]]
+
 [[Ethereum Wallet|Ethereum Wallet]]
 
 [[Contract Wallets|Contract Wallets]]

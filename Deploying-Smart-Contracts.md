@@ -154,31 +154,7 @@ The [[Ethereum wallet|Ethereum wallet]] UI also gives users the ability to compi
 
 ## Truffle
 
-[Truffle](http://truffleframework.com/) is a development environment, testing framework and asset pipeline for Ethereum. It can be installed via npm
-
-    $ npm install -g truffle
-
-Once installed, you can initialize a project by typing
-
-    $ truffle init
-
-in the folder of your choice. This will automatically create the following folder structure
-
-    |__ contracts
-    |   |__ Migrations.sol
-    |__ migrations
-    |   |__ 1_initial_migration.js
-    |__ test
-    |__ truffle-config.js
-    |__ truffle.js
-
-The *Migrations.sol* contract is used by truffle to check which deployment scripts have already run on each network and makes sure that deployed contracts are not lost accidentally. 
-
-The *migrations* directory contains the logic used during the deployment process. The scipts in this directory are sequentially prefixed and run in sequence when we trigger a migration. *1_initial_migration.js* deploys the utility contract *Migrations.sol*. This script should always run first.
-
-The *test* directory should contain the test scripts written by you to test your code. You should always test your code, especially before deploying your contracts to the main network. We will discuss testing in section [[Testing|Testing]]. Truffle makes it possible to test your code using JavaScript or Solidity. 
-
-The *truffle.js* file configures your environment and more specifically the network where you want to deploy your contracts. By default, *truffle.js* is empty because truffle is bundled with an in-memory node powered by the same core, called Ganache core, as the one used by [[Ganache|TestRPC and Ganache]]. The *truffle-config.js* file is used by Windows. If you are running another operating system, you may delete this file. If you are running Windows, delete the *truffle.js* file.
+[Truffle](http://truffleframework.com/) is a development environment, testing framework and asset pipeline for Ethereum. For more information on the framework, check out [[this wiki page|Truffle]].
 
 To deploy the AIFMRMCoin smart contract, create a new file *AIFMRMCoin.sol* file in the *contracts* directory and paste the code provided above. Next, create a file called *2_deploy_contracts.js* in the *migrations* folder. This file will contain instructions to retrieve and deploy the contract to the target network. It should include the following
 
@@ -195,14 +171,8 @@ To deploy the contract, start a node
 
     $ truffle develop
 
-and connect to the running Ganache core node (in second terminal/power shell)
-
-    $ truffle develop --log
-
-Switch back to the first terminal (where you ran `truffle develop`) and migrate your contract
+and migrate your contract
 
     > migrate --compile-all --reset
 
-This command will compile and deploy your contract. The `--compile-all` flag forces a recompilation of all solidity files and the `--reset` flag resets the states of the migrations contract and forces a rerun of all the migrations scripts. This will make sure that the latest verstion of your contract is deployed and used. 
-
-If you switch to the second terminal, you will notice that some logs have been generated during the deployment process. 
+This command will (re-)compile and (re-)deploy your contract. 
