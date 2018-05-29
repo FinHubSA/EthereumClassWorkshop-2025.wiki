@@ -1,6 +1,6 @@
 Blockchain development is way easier using a Unix system than it is using Windows. Therefore, it may be easier to install a virtual box and work in a Linux environment. All demonstrations in the tutorial will be done using a Ubuntu distribution so it is highly recommended to install a virtual box if you have a Windows computer. If you have a Mac, you will be fine.
 
-To install Oracle VirtualBox, go to [https://www.virtualbox.org/wiki/Downloads] and download it from there. You will also need the extension pack. 
+To install Oracle VirtualBox, go to https://www.virtualbox.org/wiki/Downloads and download it from there. You will also need the extension pack. 
 
 Once you have installed both (business as usual), open the Oracle VM VirtualBox Manager and click on **New**. Enter a name for you virtual machine, select Type **Linux** and select the version **Ubuntu (64-bit)**. Click Next.
 
