@@ -1,4 +1,4 @@
-You do not need a private or test node if you want to develop and test your smart contracts. A node emulator is an easy to handle alternative. [Ganache](http://truffleframework.com/ganache/) is a personal node for Ethereum development that you can use to deploy contracts, develop your applications, and run tests. It is available as both a desktop application as well as a command-line tool (formerly known as the TestRPC). 
+You do not need a private or test node if you want to develop and test your smart contracts. A node emulator is an easy to handle alternative. [Ganache](http://truffleframework.com/ganache/) is an emulated personal node for Ethereum development, that you can use to deploy contracts, develop your applications, and run tests. It is available as both a desktop application as well as a command-line tool (formerly known as the TestRPC). 
 
 ## Installation
 Supported Platforms are Linux/Unix, Mac Os and Windows. Installation instructions are available [[here| Installing Ganache]].
