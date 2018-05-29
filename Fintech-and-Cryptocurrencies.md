@@ -30,6 +30,6 @@ This wiki serves as resource for the Tutorial.
 
 ### **Private Node** 
 
-## Note:
+## Notes
 A complete Ethereum documentation can be found in the [Ethereum User Guide and reference manual](http://ethereum.gitbooks.io/frontier-guide/content/).
 
