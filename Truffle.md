@@ -12,7 +12,7 @@ _Truffle is a world class development environment, testing framework and asset p
 
 Thus, Truffle is the (almost) all-in-one solution for Ethereum development. You can find the installation instructions [[here| Installing Truffle]].
 
-## Creating a Project. 
+## Creating a Project
 
 If you are already and experienced Ethereum developer, you can start a fresh project by calling
 
@@ -65,7 +65,7 @@ It will download the following content
 ```
 The example smart contract is in `MetaCoin.sol` and a helper function is in `ConvertLib.sol`. The deployment of the contract is handled in `2_deploy_contract.js` and tests are provided written in JavaScript and Solidity in the `test` folder. 
 
-### Deploying the smart contract
+## Deploying the smart contract
 
 You need a running node which can be either your private node or a development blockchain. The latter can be launched on port 9545 by opening [[Ganache|TestRPC and Ganache]] or by running 
 
@@ -96,7 +96,7 @@ from the command line or alternatively
 
 in the truffle development console. To reset already existing contracts, provide the command with the flags `--compile-all` and `--reset`. The `--compile-all` flag forces a recompilation of all solidity files and the `--reset` flag resets the states of the migrations contract and forces a rerun of all the migrations scripts.
 
-### Testing the smart contract
+## Testing the smart contract
 
 It is best practice to test your contracts before deploying them. These tests can be either written in Solidity or in JavaScript. Truffle can run both kinds by calling
 
