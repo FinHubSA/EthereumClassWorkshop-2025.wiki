@@ -1,6 +1,6 @@
 # Welcome to Fintech and Cryptocurrencies!
 
-This wiki serves as resource for the Tutorial. 
+This wiki serves as resource for the Tutorial. A complete Ethereum documentation can be found in the [Ethereum User Guide and reference manual](http://ethereum.gitbooks.io/frontier-guide/content/).
 
 ## Table of Contents
 
@@ -30,6 +30,5 @@ This wiki serves as resource for the Tutorial.
 
 ### **Private Node** 
 
-## Notes
-A complete Ethereum documentation can be found in the [Ethereum User Guide and reference manual](http://ethereum.gitbooks.io/frontier-guide/content/).
+
 
