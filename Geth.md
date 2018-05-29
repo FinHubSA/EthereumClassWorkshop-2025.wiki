@@ -1,4 +1,4 @@
-`geth` is the the command line interface for running a full ethereum node implemented in `Go`. The full wiki is available [here](https://github.com/ethereum/go-ethereum/wiki). Here you will find brief instructions on how to get a node up and running using the command line interface.
+Geth is the the command line interface for running a full ethereum node implemented in Go. The full wiki is available [here](https://github.com/ethereum/go-ethereum/wiki). Here you will find brief instructions on how to get a node up and running using the command line interface.
 
 ## Capabilities
 * mine real ether
@@ -6,20 +6,19 @@
 * create contracts and send transactions
 * explore block history
 
-## Install
+## Installation
 Supported Platforms are Linux/Unix, Mac Os and Windows. Installation instructions are available [[here| Installing Geth]]
-
 
 ## Interfaces
 
-* Javascript Console: `geth` can be launched with an interactive console, that provides a javascript runtime environment exposing a javascript API to interact with your node. [Javascript Console API](https://github.com/ethereum/go-ethereum/wiki/JavaScript-Console) includes the `web3` javascript Ðapp API as well as an additional admin API.
+* Javascript Console: `geth` can be launched with an interactive console, that provides a javascript runtime environment exposing a javascript API to interact with your node. The [Javascript Console](https://github.com/ethereum/go-ethereum/wiki/JavaScript-Console) includes the `web3` javascript Ðapp API as well as an additional admin API.
 * JSON-RPC server: geth can be launched with a json-rpc server that exposes the [JSON-RPC API](https://github.com/ethereum/wiki/wiki/JSON-RPC)
 * [Command line options](https://github.com/ethereum/go-ethereum/wiki/Command-Line-Options) documents command line parameters as well as subcommands.
 
 
 ## Basic Use Case Documentation
 
-* [Managing accounts](https://github.com/ethereum/go-ethereum/wiki/Managing-your-accounts)  
+* [Managing accounts](https://github.com/ethereum/go-ethereum/wiki/Managing-your-accounts) 
 * [Mining](https://github.com/ethereum/go-ethereum/wiki/mining)  
 * [Contracts and Transactions](https://github.com/ethereum/go-ethereum/wiki/Contracts-and-Transactions)  
 

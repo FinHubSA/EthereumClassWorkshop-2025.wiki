@@ -4,46 +4,28 @@
 
 ## [[Fintech and Cryptocurrencies|Fintech and Cryptocurrencies]]
 
-### **Install and build**  
+### **Setup**  
+
+[[Installing VirtualBox|Installing VirtualBox]]  
 
 [[Installing Geth|Installing Geth]]  
 
-[[Connecting to the network|Connecting to the network]]  
+[[Installing Ganache|Installing Ganache]]  
 
-[[Genesis block|Genesis Block]]  
+[[Installing NodeJS and NPM|Installing NodeJS and NPM]]  
 
-[[Custom networks|Custom networks]]
+[[Installing Truffle|Installing Truffle]]  
 
-[[Installing a Compiler|Installing a Compiler]]
+[[Installing SolC|Installing SolC]]  
 
-### **Usage**  
+[[Installing an Editor|Installing an Editor]]  
 
-[[Solidity| Solidity]]  
-
-[[Managing Accounts|Managing Accounts]]  
-
-[[Sending Ether| Sending Ether]]  
-
-[[Mining|Mining]]
-
-[[TestRPC and Ganache|TestRPC and Ganache]]
-
-[[Introduction to smart contracts|Introduction to smart contracts]]  
-
-[[Deploying Smart Contracts|Deploying Smart Contracts]]  
-
-[[Testing|Testing]]
-
-[[Contract Factories|Contract Factories]]
-
-### **Interface Documentation**  
+### **Tool Introduction**  
 
 [[Geth|Geth]]  
 
-[[Web3 Python API|Web3 Python API]]
+[[Ganache|Ganache]]  
 
-[[Truffle|Truffle]]
+[[Truffle|Truffle]]  
 
-[[Ethereum Wallet|Ethereum Wallet]]
-
-[[Contract Wallets|Contract Wallets]]
+### **Private Node** 

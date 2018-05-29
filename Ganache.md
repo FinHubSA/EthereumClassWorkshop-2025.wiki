@@ -1,27 +1,13 @@
 You do not need a private or test node if you want to develop and test your smart contracts. A node emulator is an easy to handle alternative. 
 
-## TestRPC
-TestRPC was originally developed by the Truffle team who remain the primary maintainers. With the release of Truffle 4, it was renamed Ganache. You can start a simple node by typing
-
-    truffle develop
-
-## Ganache
-
 [Ganache](http://truffleframework.com/ganache/) is a personal blockchain for Ethereum development you can use to deploy contracts, develop your applications, and run tests.
 
 It is available as both a desktop application as well as a command-line tool (formerly known as the TestRPC). Ganache is available for Windows, Mac, and Linux.
 
-### Installation: Desktop Application
-Download the installation file appropriate for you OS on the ganache website and double click on the file once downloaded. Follow the prompts and you are all set
+## Installation
+Supported Platforms are Linux/Unix, Mac Os and Windows. Installation instructions are available [[here| Installing Ganache]]
 
-### Installation: CLI
-If you are interested in the command-line version (formerly known as the TestRPC), you can get it through npm.
-
-    npm install -g ganache-cli
-
-For more information on the CLI, visit this [README](https://github.com/trufflesuite/ganache-cli/blob/master/README.md).
-
-### Interface
+## Interface
 When you launch Ganache, the screen will show some details about the server, and also list out a number of accounts. Each account is given 100 ether. Having ether automatically in all accounts allows you to focus on developing your application.
 
 There are four pages available:
