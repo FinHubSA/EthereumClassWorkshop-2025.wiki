@@ -7,7 +7,7 @@ Geth is the the command line interface for running a full ethereum node implemen
 * explore block history
 
 ## Installation
-Supported Platforms are Linux/Unix, Mac Os and Windows. Installation instructions are available [[here| Installing Geth]]
+Supported Platforms are Linux/Unix, Mac Os and Windows. Installation instructions are available [[here| Installing Geth]].
 
 ## Interfaces
 
