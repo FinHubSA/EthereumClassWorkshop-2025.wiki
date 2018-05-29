@@ -10,7 +10,7 @@ _Truffle is a world class development environment, testing framework and asset p
 
 <div style="text-align: right"> Source: <a href=http://truffleframework.com/docs/>Truffle</a> 2018-02-26</div>
 
-Thus, Truffle is the (almost) all-in-one solution for Ethereum development. You can find the installation instructions [[here| Installing Truffle]]
+Thus, Truffle is the (almost) all-in-one solution for Ethereum development. You can find the installation instructions [[here| Installing Truffle]].
 
 ## Creating a Project. 
 
