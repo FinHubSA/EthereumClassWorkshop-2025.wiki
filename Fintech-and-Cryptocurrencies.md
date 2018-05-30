@@ -30,5 +30,12 @@ This wiki serves as resource for the Tutorial. A complete Ethereum documentation
 
 ### **Private Node** 
 
+[[Initializing a private node|Initializing a private node]]
 
+[[Genesis Block|Genesis Block]]
 
+[[Accounts|Accounts]]
+
+[[Starting the private node|Starting the private node]]
+
+[[Connecting to the private node|Connecting to the private node]]
