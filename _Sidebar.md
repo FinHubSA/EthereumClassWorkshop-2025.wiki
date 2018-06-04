@@ -39,3 +39,9 @@
 [[Starting the private node|Starting the private node]]
 
 [[Connecting to the private node|Connecting to the private node]]
+
+### **Introduction to Solidity** 
+
+[[Basic Concepts|Basic Concepts]]
+
+[[Data Types|Data Types]]
