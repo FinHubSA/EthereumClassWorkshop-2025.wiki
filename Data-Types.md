@@ -46,7 +46,7 @@ bytes32("01020304");
 enum moveChoice { moveLeft, moveRight, moveStraight, stayStill };
 ```
 
-* `function`: see ...
+* `function`: see [[Functions|Functions]]
 
 ## Reference Types
 

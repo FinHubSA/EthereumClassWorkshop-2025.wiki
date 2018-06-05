@@ -45,3 +45,7 @@ This wiki serves as resource for the Tutorial. A complete Ethereum documentation
 [[Basic Concepts|Basic Concepts]]
 
 [[Data Types|Data Types]]
+
+[[Functions|Functions]]
+
+[[Contracts|Contracts]]

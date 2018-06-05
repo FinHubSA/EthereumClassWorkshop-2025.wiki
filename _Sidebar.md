@@ -45,3 +45,7 @@
 [[Basic Concepts|Basic Concepts]]
 
 [[Data Types|Data Types]]
+
+[[Functions|Functions]]
+
+[[Contracts|Contracts]]
