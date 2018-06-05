@@ -7,10 +7,10 @@ function meaningOfLife() returns (uint) {
 ```
 
 The above defined funtion is called `meaningOfLife`, it takes no input parameters and returns a `uint` which is 42. Here, the visibility is set to public by default, but there are other types of visibilities:
-* `public`: the function can be accessed by everybody (default)
+* `public`: the function can be accessed by everybody
 * `external`: the function can only be accessed from outside, but not be the contract it is defined in
 * `internal`: the function can only be accessed by the contract it is defined in and all contracts inheriting from it
-* `private`: the function can only be accessed by the contract it is defined in but not from child contracts
+* `private`: the function can only be accessed by the contract it is defined in but not from child contracts (default)
 
 Furthermore, we can define the type of a contract:
 * `view`: the function will not alter the storage state
@@ -53,7 +53,7 @@ Function modifiers extend a function by, for instance, checking a precondition. 
 address owner;
 
 modifier onlyOwner(){
-    require msg.sender == owner;
+    require(msg.sender == owner);
     _;
 }
 

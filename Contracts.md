@@ -60,3 +60,46 @@ When a contract is created, the `constructor` function is executed only once and
 The two functions `mint` and `send` are accessible to users and contracts alike. They are public by default. `mint`, however, can only be successfully executed by the creator of the contract because it checks if the message sender is the minter (note that is functionality could have also been implemented as a modifier). If another user calls this function, it will return without executing the mining. The `mint` function controls the supply of the currency by issuing new coins to the creator of the contract. 
 
 On the other hand, `send` can be used by anyone who already has some of these coins to send coins to somebody else. Note that if you use this contract to send coins to an address, you will not see these coins when you look at that address on an Ethereum blockchain explorer because the balance is only stored in the data storage of that particular coin contract. By the use of events, however, it is relatively easy to create your own “blockchain explorer” that tracks transactions and balances of your new coin. 
+
+## Inheritance
+
+A contract can inherit code from one or multiple contracts. The inheritance system is very similar to the one of Python. 
+
+```js
+pragma ^0.4.0;
+
+contract Owned {
+
+    address owner; 
+
+    constructor () {
+        owner = msg.sender;
+    }
+
+    modifier onlyOwner() {
+        require(msg.sender == owner);
+        _;
+    }
+}
+
+contract AIFMRMCoin is Owned{
+
+    mapping (address => uint) public balances;
+
+    event Sent(address from, address to, uint amount);
+
+    function mint(address receiver, uint amount) public onlyOwner {
+        balances[receiver] += amount;
+    }
+
+    function send(address receiver, uint amount) public {
+        if (balances[msg.sender] < amount) return;
+        balances[msg.sender] -= amount;
+        balances[receiver] += amount;
+        Sent(msg.sender, receiver, amount);
+    }
+}  
+```
+The superior contract is Owned, that sets the state variable `owner` on construction. It also defines a modifier `onlyOwner`.
+
+The contract `AIFMRMCoin` inherits from Owned. Therefore, it has access to the state variable `owner` and the modifier `onlyOwner`.
