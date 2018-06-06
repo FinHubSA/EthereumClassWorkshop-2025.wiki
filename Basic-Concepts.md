@@ -59,3 +59,9 @@ The global namespace holds some special variables and functions, that provide yo
 * `now (uint)`: current block timestamp (alias for block.timestamp)
 * `tx.gasprice (uint)`: gas price of the transaction
 * `tx.origin (address)`: sender of the transaction (full call chain)
+
+### Gas
+
+Every transaction, i.e. every execution of Solidity code on the EVM, costs gas. The concept ensures that code does not run forever and clogs up the system. It also incentivizes developers to program efficiently because user's won't use contract functionality that is too expensive. 
+
+Gas is linked to "real money" in form of Ether by the gas price. Each gas that is burned during a transaction therefore costs one unit of whatever you specified as your gas price. Therefore, be careful when setting it. If it is too high, it will cost you a fortune. If it is too low, it may take forever for your transaction to be mined. You can find an overview of the current gas prices on the Ethereum main chain [here](https://ethgasstation.info/).
