@@ -20,17 +20,26 @@ function viewFunction() view returns (uint) {
     return addr.balance;
 }
 ```
+* `constant`: obsolete, use `view`
 * `pure`: the function will not even access the storage state
 ```javascript
 function pureFunction() pure returns (bool) {
     retun true;
 }
 ```
-* `constant`: obsolete, use `view`
+* `payable`: the function allows a contract to receive Ether. This is used on platforms like online stores. The Ether are stored in the contract and there needs to be a special function to withdraw them, otherwise they are lost
+```js
+contract OnlineStore {
+  function buySomething() external payable {
+    require(msg.value == 1 ether);
+    transferThing(msg.sender);
+  }
+}
+```
 
 In general, a function is defined as
 ```javascript
-function (<parameter types>) {public|external|internal|private} [view|pure|] [returns (<return types>)]
+function (<parameter types>) {public|external|internal|private} [view|pure|payable] [returns (<return types>)]
 }
 ```
 
