@@ -9,7 +9,7 @@ This lesson introduces additional concepts of Solidity. You design a contract th
     * stores the address of the person/contract calling a function
 
 * Chapter 4: introduces `require`
-    * `require` is a built-in function that checks the condition specified next to it. It throws an error if the condition is not fulfilled
+    * `require` is a built-in function that checks the condition specified next to it. It throws an error if the condition is not fulfilled but refunds all your gas
     ```js
     require (msg.sender == owner);
     ```
@@ -49,7 +49,7 @@ This lesson introduces additional concepts of Solidity. You design a contract th
     ```
 
 * Chapter 11: continues with interfaces
-    * interfaces are instantiated within contracts using the instance's address we want to access
+    * interfaces are instantiated within contracts using the contract's address we want to access
     ```js
     contract SomeContract {
         address NumberContractAddress = 0x35h3kqj4h5...;

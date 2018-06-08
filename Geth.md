@@ -1,4 +1,4 @@
-Geth is the the command line interface for running a full ethereum node implemented in Go. The full wiki is available [here](https://github.com/ethereum/go-ethereum/wiki). Here you will find brief instructions on how to get a node up and running using the command line interface.
+Geth (Go Ethereum) is the the command line interface for running a full ethereum node implemented in Go. The full wiki is available [here](https://github.com/ethereum/go-ethereum/wiki). Here you will find brief instructions on how to get a node up and running using the command line interface.
 
 ## Capabilities
 * mine real ether
@@ -48,7 +48,7 @@ Supported Platforms are Linux/Unix, Mac Os and Windows. Installation instruction
   
 
     ETHEREUM OPTIONS:
-        --datadir "/home/tron/.ethereum"  Data directory for the databases and keystore
+        --datadir "/home/user/.ethereum"  Data directory for the databases and keystore
         --keystore                        Directory for the keystore (default = inside the datadir)
         --networkid value                 Network identifier (integer, 0=Olympic (disused), 1=Frontier, 2=Morden (disused), 3=Ropsten) (default: 1)
         --olympic                         Olympic network: pre-configured pre-release test network

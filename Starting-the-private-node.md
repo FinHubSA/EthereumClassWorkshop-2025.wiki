@@ -12,7 +12,7 @@ Let us go through the parameters.
 
 * **--networkid** The network ID you specified in the genesis block.
 * **--mine** Node starts mining right away
-* **--minerthreds** Number of threads the mining process will use on your machine (default is 3)
+* **--minerthreads** Number of threads the mining process will use on your machine (default is 3)
 * **--datadir** Location of you private node (Since this script is saved in the `private` directory, "." is enough in Ubuntu. MacOS needs the full path.)
 * **--nodiscover** Deactivates the discovery protocal such that the node is isolated and will not connect to any peers
 * **--rpc** Enable RPC endpoint to connect to node using JavaScript, Python, or Metamask

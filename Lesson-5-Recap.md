@@ -32,7 +32,7 @@ contract ERC721 {
 * Chapter 6 - 8: implements the above explained functions
 
 * Chapter 9: warns against overflows
-    * keep in mind that a `uint8` can only store 2^8-1=255 digits, meaning that 256 will be stored as 0
+    * keep in mind that a `uint8` can only store numbers up to 2^8-1=255, meaning that 256 will be stored as 0
     * equally, a -1 will be stored as 255, which is called an underflow
     * carefully determine the size of every uint to prevent overflows and assess whether you can perform certain mathematical operations to prevent underflows
 
