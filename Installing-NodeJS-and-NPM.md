@@ -3,7 +3,7 @@ NodeJS is a server-side JavaScript to create applications that will interact wit
 To check if NodeJS and NPM are already installed on your machine, use the following command:
 
     $ node -v
-    $ nmp -v
+    $ npm -v
 
 If they are installed, check that NodeJS is at least version 8 and NPM is at least version 5. 
 
