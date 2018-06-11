@@ -130,7 +130,7 @@ module.exports = {
     }
 };
 ```
-For now, we will only deploy to local nodes or emulators. Therefore, the host is `localhost`. Different nodes and emulators listen to different ports by default:
+For now, we will only deploy to private nodes or emulators. Therefore, the host is `localhost`. Different nodes and emulators listen to different ports by default:
 * Ganache: 7545
 * Truffle develop: 9545
 * Private node: whatever you specified in the `genesis.json` file
