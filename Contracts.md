@@ -1,32 +1,32 @@
 A contract is what in other progamming languages would be considered a class. They contain state variables that are altered by functions. 
 
 ```javascript
-pragma solidity ^0.4.0;
-    
+pragma solidity ^0.4.20;
+
 contract AIFMRMCoin {
 
     address public minter;
 
     mapping (address => uint) public balances;
 
-    event Sent(address from, address to, uint amount);
+    event Transfer(address from, address to, uint amount);
 
-    constructor() {
+    constructor() public {
         minter = msg.sender;
     }
 
-    function mint(address receiver, uint amount) {
+    function mint(address _receiver, uint _amount) external {
         if (msg.sender != minter) return;
-        balances[receiver] += amount;
+        balances[_receiver] += _amount;
     }
 
-    function send(address receiver, uint amount) {
-        if (balances[msg.sender] < amount) return;
-        balances[msg.sender] -= amount;
-        balances[receiver] += amount;
-        Sent(msg.sender, receiver, amount);
+    function transfer(address _receiver, uint _amount) external {
+        if (balances[msg.sender] < _amount) return;
+        balances[msg.sender] -= _amount;
+        balances[_receiver] += _amount;
+        emit Transfer(msg.sender, _receiver, _amount);
     }
-}  
+} 
 ```
 
 The line `address public minter` declares a state variable `minter` of type address that is publicly accessible. The keyword `public` automatically generates a getter-function that allows you to access the current value of the state variable. This function can either be called internally or via transactions from other contracts or users. By default, state variables are private, meaning that without the `public` keyword, other contracts have no possibility to access the variable.  
@@ -53,13 +53,13 @@ contract C {
 }
 ```
 
-The line `event Sent(address from, address to, uint amount)` declares the event `Sent`, which is executed in the last line of the function `send`. User interfaces are able to listen to events being fired on the blockchain without much cost. As soon as it is fired, the listener will also receive the arguments `from`, `to` and `amount`, which makes it easy to track transactions. Events allow light clients to track and react to transactions efficiently. 
+The line `event Transfer(address from, address to, uint amount)` declares the event `Transfer`, which is executed in the last line of the function `transfer`. User interfaces are able to listen to events being fired on the blockchain without much cost. As soon as it is fired, the listener will also receive the arguments `from`, `to` and `amount`, which makes it easy to track transactions. Events allow light clients to track and react to transactions efficiently. 
 
 When a contract is created, the `constructor` function is executed only once and never again. While deploying the contract, the constructor is invoked and is used to initialize the state variables. It permanently stores the address of the person creating the contract. The information is retrieved from the global variable `msg`, that contains some properties which allow access to the blockchain. `msg.sender` always stores the address of the user or contract executing the current (external) function call.  
 
-The two functions `mint` and `send` are accessible to users and contracts alike. They are public by default. `mint`, however, can only be successfully executed by the creator of the contract because it checks if the message sender is the minter (note that is functionality could have also been implemented as a modifier). If another user calls this function, it will return without executing the mining. The `mint` function controls the supply of the currency by issuing new coins to the creator of the contract. 
+The two functions `mint` and `transfer` are accessible only to users because they are external. `mint`, however, can only be successfully executed by the creator of the contract because it checks if the message sender is the minter (note that is functionality could have also been implemented as a modifier). If another user calls this function, it will return without executing the mining. The `mint` function controls the supply of the currency by issuing new coins to the creator of the contract. 
 
-On the other hand, `send` can be used by anyone who already has some of these coins to send coins to somebody else. Note that if you use this contract to send coins to an address, you will not see these coins when you look at that address on an Ethereum blockchain explorer because the balance is only stored in the data storage of that particular coin contract. By the use of events, however, it is relatively easy to create your own “blockchain explorer” that tracks transactions and balances of your new coin. 
+On the other hand, `transfer` can be used by anyone who already has some of these coins to send coins to somebody else. Note that if you use this contract to send coins to an address, you will not see these coins when you look at that address on an Ethereum blockchain explorer because the balance is only stored in the data storage of that particular coin contract. By the use of events, however, it is relatively easy to create your own “blockchain explorer” that tracks transactions and balances of your new coin. 
 
 ## Inheritance
 
@@ -86,17 +86,17 @@ contract AIFMRMCoin is Owned{
 
     mapping (address => uint) public balances;
 
-    event Sent(address from, address to, uint amount);
+    event Transfer(address from, address to, uint amount);
 
-    function mint(address receiver, uint amount) public onlyOwner {
-        balances[receiver] += amount;
+    function mint(address _receiver, uint _amount) external onlyOwner {
+        balances[_receiver] += _amount;
     }
 
-    function send(address receiver, uint amount) public {
-        if (balances[msg.sender] < amount) return;
-        balances[msg.sender] -= amount;
-        balances[receiver] += amount;
-        Sent(msg.sender, receiver, amount);
+    function transfer(address _receiver, uint _amount) external {
+        if (balances[msg.sender] < _amount) return;
+        balances[msg.sender] -= _amount;
+        balances[_receiver] += _amount;
+        emit Transfer(msg.sender, _receiver, _amount);
     }
 }  
 ```

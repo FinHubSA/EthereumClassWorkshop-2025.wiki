@@ -52,14 +52,22 @@ This wiki serves as resource for the Tutorial. A complete Ethereum documentation
 
 ### **Become a solidity pro with CryptoZombies**
 
-<!-- [[Lesson-1-Recap|Lesson-1-Recap]] -->
+Lesson 1 Recap<!-- [[Lesson-1-Recap|Lesson-1-Recap]] -->
 
-<!-- [[Lesson-2-Recap|Lesson-2-Recap]] -->
+Lesson 2 Recap<!-- [[Lesson-2-Recap|Lesson-2-Recap]] -->
 
-<!-- [[Lesson-3-Recap|Lesson-3-Recap]] -->
+Lesson 3 Recap<!-- [[Lesson-3-Recap|Lesson-3-Recap]] -->
 
-<!-- [[Lesson-4-Recap|Lesson-4-Recap]] -->
+Lesson 4 Recap<!-- [[Lesson-4-Recap|Lesson-4-Recap]] -->
 
-<!-- [[Lesson-5-Recap|Lesson-5-Recap]] -->
+Lesson 5 Recap<!-- [[Lesson-5-Recap|Lesson-5-Recap]] -->
 
 <!-- [[Lesson-6-Recap|Lesson-6-Recap]] -->
+
+### **Test and Deploy**
+
+[[Why-test?|Why-test?]]
+
+[[Test-and-Deploy-with-Truffle|Test-and-Deploy-with-Truffle]]
+
+[[(Test-and)-Deploy-Zombie-Contracts|(Test-and)-Deploy-Zombie-Contracts]]
