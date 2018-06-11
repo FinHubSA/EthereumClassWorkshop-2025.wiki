@@ -70,4 +70,4 @@ Lesson 5 Recap<!-- [[Lesson 5 Recap|Lesson 5 Recap]] -->
 
 [[Test and Deploy with Truffle|Test and Deploy with Truffle]]
 
-[[(Test and) Deploy Zombie Contracts|(Test and Deploy Zombie Contracts]]
+[[(Test and) Deploy Zombie Contracts|(Test and) Deploy Zombie Contracts]]
