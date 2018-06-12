@@ -2,6 +2,8 @@ You should always (ALWAYS!!!) test your contracts before deploying them. To be a
 
 Create a new Truffle project. This time, we will make use of a Truffle box. Truffle boxes are boilerplates that come with all the neccessary ingredients to build a DApp. The box we are going to use is a derivation from the [pet-shop box](http://truffleframework.com/boxes/pet-shop) and it includes the bare minimum for us to develop some front-end user interface. If you are an advanced front-end developer, check out the other boxes Truffle provides [here](http://truffleframework.com/boxes/). You can even configure your [own box](http://truffleframework.com/docs/advanced/configuration).
 
+Unbox the Truffle box like so
+
     $ mkdir CryptoZombies
     $ cd CryptoZombies/
     $ truffle unbox sabinebertram/tutorial-truffle-box
