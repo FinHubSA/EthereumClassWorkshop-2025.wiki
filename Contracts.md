@@ -9,7 +9,7 @@ contract AIFMRMCoin {
 
     mapping (address => uint) public balances;
 
-    event Transfer(address from, address to, uint amount);
+    event Transfer(address _from, address _to, uint _amount);
 
     constructor() public {
         minter = msg.sender;
@@ -53,7 +53,7 @@ contract C {
 }
 ```
 
-The line `event Transfer(address from, address to, uint amount)` declares the event `Transfer`, which is executed in the last line of the function `transfer`. User interfaces are able to listen to events being fired on the blockchain without much cost. As soon as it is fired, the listener will also receive the arguments `from`, `to` and `amount`, which makes it easy to track transactions. Events allow light clients to track and react to transactions efficiently. 
+The line `event Transfer(address _from, address _to, uint _amount)` declares the event `Transfer`, which is executed in the last line of the function `transfer`. User interfaces are able to listen to events being fired on the blockchain without much cost. As soon as it is fired, the listener will also receive the arguments `from`, `to` and `amount`, which makes it easy to track transactions. Events allow light clients to track and react to transactions efficiently. 
 
 When a contract is created, the `constructor` function is executed only once and never again. While deploying the contract, the constructor is invoked and is used to initialize the state variables. It permanently stores the address of the person creating the contract. The information is retrieved from the global variable `msg`, that contains some properties which allow access to the blockchain. `msg.sender` always stores the address of the user or contract executing the current (external) function call.  
 
@@ -86,7 +86,7 @@ contract AIFMRMCoin is Owned{
 
     mapping (address => uint) public balances;
 
-    event Transfer(address from, address to, uint amount);
+    event Transfer(address _from, address _to, uint _amount);
 
     function mint(address _receiver, uint _amount) external onlyOwner {
         balances[_receiver] += _amount;
