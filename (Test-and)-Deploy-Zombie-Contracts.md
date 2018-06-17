@@ -39,3 +39,5 @@ Now, we are all set to deploy the contracts. For this tutorial, we will deploy t
     $ truffle migrate --network ganache
 
 In Ganache, under the tab *Transactions*, you should find all your deployment transactions as well as the calls to the Migrations contract to update its state.
+
+The compiled contracts can be found in the *build/contracts/* directory.

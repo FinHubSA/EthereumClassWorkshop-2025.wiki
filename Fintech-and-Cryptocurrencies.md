@@ -18,7 +18,9 @@ This wiki serves as resource for the Tutorial. A complete Ethereum documentation
 
 [[Installing SolC|Installing SolC]]  
 
-[[Installing an Editor|Installing an Editor]]  
+[[Installing an Editor|Installing an Editor]]
+
+[[Installing MetaMask|Installing MetaMask]]
 
 ### **Tool Introduction**  
 
@@ -71,3 +73,9 @@ Lesson 5 Recap<!-- [[Lesson 5 Recap|Lesson 5 Recap]] -->
 [[Test and Deploy with Truffle|Test and Deploy with Truffle]]
 
 [[(Test and) Deploy Zombie Contracts|(Test and) Deploy Zombie Contracts]]
+
+### **Front-End Development**
+
+[[Front-end Preparation| Front end Preparation]]
+
+[[Front-end Development|Front end Development]]
