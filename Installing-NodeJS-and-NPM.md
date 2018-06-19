@@ -11,7 +11,7 @@ If they are installed, check that NodeJS is at least version 8 and NPM is at lea
 
 The installation method uses `curl` to get the installation package. If you are not sure whether you have `curl` already installed, run
 
-    $ sudo apt-install curl
+    $ sudo apt-get install curl
 
 Next, install NodeJS and NPM by running
 
