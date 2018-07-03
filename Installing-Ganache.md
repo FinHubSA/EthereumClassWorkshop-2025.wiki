@@ -1,6 +1,6 @@
 You do not need a private or test node if you want to develop and test your smart contracts. A node emulator like Ganache is an easy to handle alternative. It can be seen as a replacement for TestRPC, that was used before Ganache was published. The strength of Ganache is its UI, that allows you to inspect blocks and transactions in a more user-friendly way. Compared to Geth, Ganache is an in-memory Ethereum node, that runs faster and provides the visual components that you need to test your contracts locally before deploying them to a real Ethereum implementation.
 
-To download Ganache, visit [http://truffleframework.com/ganache/] and click on **Download**. 
+To download Ganache, visit http://truffleframework.com/ganache/ and click on **Download**. 
 
 ## Installation instructions for Ubuntu
 Under Linux, you will download an AppImage package. To run it, navigate to your Download folder and change its modus and finally execute it.
