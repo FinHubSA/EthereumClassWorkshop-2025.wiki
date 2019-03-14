@@ -2,4 +2,4 @@ The command effectively represents a way to interact with a PC, as opposed to th
 
 We can use the bash shell to execute actions or to call particular scripts we may have written, in say Python or R. When can string together multiple lines of bash code, save it in a script with a .sh suffix - we call this a bash script, which can also be executed directly from the command line. 
 
-Section 5 of the Codeacademy [command line tutorial](https://www.codecademy.com/learn/learn-the-command-line) mentioned previously, has a great example.
+Section 5 of the Codecademy [command line tutorial](https://www.codecademy.com/learn/learn-the-command-line) mentioned previously, has a great example.
