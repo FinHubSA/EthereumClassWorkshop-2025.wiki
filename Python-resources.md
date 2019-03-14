@@ -20,5 +20,5 @@ Below are a few great resources to begin learning Python
 
 * Datacamp’s [Numpy tutorial](https://www.datacamp.com/community/tutorials/python-numpy-tutorial)
 * Justin Johnson’s good [intro to Numpy](http://cs231n.github.io/python-numpy-tutorial/) (with some added bits about Scipy and Matplotlib)
-* Datacamp on [Pandas](http://cs231n.github.io/python-numpy-tutorial/)
+* Datacamp on [Pandas](https://www.datacamp.com/community/tutorials/pandas-tutorial-dataframe-python)
 * Dataquest has a great Pandas tutorial too, see [part 1](https://www.dataquest.io/blog/pandas-python-tutorial/) and [part 2](https://www.dataquest.io/blog/pandas-tutorial-python-2/)
