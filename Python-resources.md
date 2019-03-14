@@ -9,8 +9,8 @@ Below are a few great resources to begin learning Python
 
 # Absolute beginner (no coding experience)
 
-* Datacamp’s (free) [intro to Python](https://www.datacamp.com/courses/intro-to-python-for-data-science)
-* Codeacademy’s (free) [intro to Python](https://www.codecademy.com/learn/learn-python)
+* Datacamp’s (free) [Python basics](https://www.datacamp.com/courses/intro-to-python-for-data-science)
+* Codecademy’s (free) [intro to Python](https://www.codecademy.com/learn/learn-python-3)
 
 # Intermediate (coded before, but not in Python)
 
