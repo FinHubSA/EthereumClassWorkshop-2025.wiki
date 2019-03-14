@@ -6,12 +6,38 @@
 
 [[Installing a Virtual Machine|Installing a Virtual Machine]] 
 
-[[Installing Docker|Installing Docker]]  
+[[Installing Python|Installing Python]] 
+
+[[Installing Git|Installing Git]] 
+
+[[Installing Docker|Installing Docker]]
+
+[[Creating an AWS Instance|Creating an AWS Instance]]
+  
+
+### **Navigating the command line** 
+
+[[Command line 101|Command line 101]]
+
+[[Shell, bash and bash scripts|Shell, bash and bash scripts]]
+
+[[Secure shell|Secure shell]]
+
+### **Version control, Git and Github**
+
+[[Using Git|Using Git]]
+
+### **Python**
+
+[[Python resources|Python resources]]
+
+### **HTML and CSS**
+
+[[HTML and CSS resources|HTML and CSS resources]]
 
 ### **DevOps**  
 
 [[Dockerize Code|Dockerize Code]]
-
 ## [[Fintech and Cryptocurrencies|Fintech and Cryptocurrencies]]
 
 ### **Setup**  
