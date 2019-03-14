@@ -6,7 +6,7 @@ We're going to use [Homebrew](https://brew.sh) a super helpful package manager t
 
     $ brew which 
 
-If you, see a version of homebrew installed, you can skip the next step. If you do not however see a version of brew installed, paste the following line of code into your terminal
+If you see a version of homebrew installed, you can skip the next step. If you do not however see a version of brew installed, paste the following line of code into your terminal
 
     $ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 
