@@ -2,7 +2,7 @@ Installing Git is relatively straightforward and can be done with installers. If
 
 # MacOS
 
-We're going to use [Homebrew] (https://brew.sh) a super helpful package manager to install Git. To check if you already have a version of Homebrew installed, type the following into your terminal
+We're going to use [Homebrew](https://brew.sh) a super helpful package manager to install Git. To check if you already have a version of Homebrew installed, type the following into your terminal
 
     $ brew which 
 
