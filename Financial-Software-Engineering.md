@@ -4,7 +4,7 @@ Welcome to the wiki for Financial Software Engineering. The wiki has been design
 
 You are expected to
 
-* Install all of the required software out lined in the Setup section
+* Install all of the required software outlined in the Setup section
 * Read through the content in every section
 * A range of free online resources have been provided as links throughout. You are expected to go through the content
 * A range of free online courses have been provided as links throughout. You are expected to complete all of these courses
