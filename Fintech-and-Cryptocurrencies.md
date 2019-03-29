@@ -1,26 +1,26 @@
 # Welcome to Fintech and Cryptocurrencies!
 
-This wiki serves as resource for the Tutorial. A complete Ethereum documentation can be found in the [Ethereum User Guide and reference manual](http://ethereum.gitbooks.io/frontier-guide/content/).
+
+Welcome to the wiki for Fintech and Cryptocurrencies. The wiki has been designed to provide you with all of the resources you will need in preparation for the course and the pre-requisitive take home exam. 
+The course is intended to teach you smart contract programming and deployment for two blockchain technologies--Ethereum and Hyperledger Fabric. Both parts have a brief introduction into the technology, a setup, development, and a deploy part. 
+After completing all the reading and tutorials within this wiki, you should have the tools to start your own blockchain based project. 
+
+If you have any issues, or run into any problems, please contact Sabine Bertram: brtsab001@myuct.ac.za
+
 
 ## Table of Content
 
 ### **Setup**  
 
-[[Installing Geth|Installing Geth]]  
-
-[[Installing Ganache|Installing Ganache]]  
-
 [[Installing NodeJS and NPM|Installing NodeJS and NPM]]  
-
-[[Installing Truffle|Installing Truffle]]  
-
-[[Installing SolC|Installing SolC]]  
 
 [[Installing an Editor|Installing an Editor]]
 
-[[Installing MetaMask|Installing MetaMask]]
+### **Ethereum**
 
-### **Tool Introduction**  
+[[Intorduction to Ethereum | Introduction to Ethereum]]
+
+#### **Tool Installation and Introduction**  
 
 [[Geth|Geth]]  
 
@@ -32,7 +32,7 @@ This wiki serves as resource for the Tutorial. A complete Ethereum documentation
 
 [Quiz](https://forms.office.com/Pages/ResponsePage.aspx?id=NUNFkk5Wz0ywsCREW4wD9--CYmSX1-9ClhYdKBzri4pUQjFNM1k3VDBVS0FMVVVHUElGTEhURERMWi4u)
 
-### **Private Node** 
+#### **Private Node** 
 
 [[Initializing a private node|Initializing a private node]]
 
@@ -44,9 +44,11 @@ This wiki serves as resource for the Tutorial. A complete Ethereum documentation
 
 [[Connecting to the private node|Connecting to the private node]]
 
+[[Syncing a public node|Syncing a public node]]
+
 [Quiz](https://forms.office.com/Pages/ResponsePage.aspx?id=NUNFkk5Wz0ywsCREW4wD9--CYmSX1-9ClhYdKBzri4pURE5UMFdORUpLODBFU1pHQzJGQTBMTjZYWi4u)
 
-### **Introduction to Solidity** 
+#### **Introduction to Solidity** 
 
 [[Basic Concepts|Basic Concepts]]
 
@@ -56,7 +58,9 @@ This wiki serves as resource for the Tutorial. A complete Ethereum documentation
 
 [[Contracts|Contracts]]
 
-### **Become a solidity pro with CryptoZombies**
+#### **Become a Solidity pro with CryptoZombies**
+
+[[CryptoZombies | CryptoZombies]]
 
 Lesson 1 Recap
 <!-- [[Lesson 1 Recap|Lesson 1 Recap]] -->
@@ -85,7 +89,7 @@ Lesson 5 Recap
 
 <!-- [[Lesson 6 Recap|Lesson 6 Recap]] -->
 
-### **Test and Deploy**
+#### **Test and Deploy**
 
 [[Why test?|Why test?]]
 
@@ -93,12 +97,14 @@ Lesson 5 Recap
 
 [[(Test and) Deploy Zombie Contracts|(Test and) Deploy Zombie Contracts]]
 
+[[Deploy to a test network|Deploy to a test network]]
+
 [Quiz](https://forms.office.com/Pages/ResponsePage.aspx?id=NUNFkk5Wz0ywsCREW4wD9--CYmSX1-9ClhYdKBzri4pUMEpLN1ZRR1cxUUxYN08wVEVPTk9UNTZSSC4u)
 
-### **Front-End Development**
+#### **EXTRA: Front-End Development**
 
 [[Front-end Preparation| Front end Preparation]]
 
 [[Front-end Development|Front end Development]]
 
-[Quiz](https://forms.office.com/Pages/ResponsePage.aspx?id=NUNFkk5Wz0ywsCREW4wD9--CYmSX1-9ClhYdKBzri4pUNUFZUUxJSjRaTTNGNUtOQjlFVzRPQ0E0Ty4u)
+<!-- [Quiz](https://forms.office.com/Pages/ResponsePage.aspx?id=NUNFkk5Wz0ywsCREW4wD9--CYmSX1-9ClhYdKBzri4pUNUFZUUxJSjRaTTNGNUtOQjlFVzRPQ0E0Ty4u) -->

@@ -1,4 +1,4 @@
-By unboxing, we initialized an NPM project. Its dependencies are defined in the `package.json` file. Let's go ahead and install those
+By unboxing, we initialized an npm project. Its dependencies are defined in the `package.json` file. Let's go ahead and install those
 
     $ cd CryptoZombies/
     $ npm install

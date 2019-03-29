@@ -1,3 +1,0 @@
-MetaMask is a browser extension for Chrome or Firefox that adds an Ethereum connection through a remote Ethereum node called [Infura](https://infura.io/). Infura lets you connect to the main and the test networks. You can also connect MetaMask to your private node or to a running node emulator. MetaMask is still in an early stage of development and can be quite buggy at times. 
-
-To install MetaMask, go to their webpage https://metamask.io/ and click on "GET FIREFOX ADDON" or "GET CHROME ADDON", which ever browser you prefer. After you have clicked on through the install dialog, the MetaMask fox icon will appear in the upper right corner of your browser. 

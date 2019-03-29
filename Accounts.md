@@ -30,4 +30,4 @@ or
     INFO [05-30|15:58:09] Maximum peer count       ETH=25 LES=0 total=25
     Account #0: {2dff1a0f45fcb8797da2122b5d3dca57f44411c3} keystore:///home/user/Ethereum/private/keystore/UTC--2018-05-30T13-54-18.783163394Z--2dff1a0f45fcb8797da2122b5d3dca57f44411c3
 
-Note that the first account #0 is the one that will receive all the mining rewards when mining is started. 
+Note that the first account #0 is the one that will receive all the mining rewards when mining is started. Create at least 2 to continue with the wiki.

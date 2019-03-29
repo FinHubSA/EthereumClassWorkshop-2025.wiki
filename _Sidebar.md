@@ -42,21 +42,15 @@
 
 ### **Setup**  
 
-[[Installing Geth|Installing Geth]]  
-
-[[Installing Ganache|Installing Ganache]]  
-
 [[Installing NodeJS and NPM|Installing NodeJS and NPM]]  
-
-[[Installing Truffle|Installing Truffle]]  
-
-[[Installing SolC|Installing SolC]]  
 
 [[Installing an Editor|Installing an Editor]]
 
-[[Installing MetaMask|Installing MetaMask]]
+### **Ethereum**
 
-### **Tool Introduction**  
+[[Intorduction to Ethereum | Introduction to Ethereum]]
+
+#### **Tool Installation and Introduction**  
 
 [[Geth|Geth]]  
 
@@ -68,7 +62,7 @@
 
 [Quiz](https://forms.office.com/Pages/ResponsePage.aspx?id=NUNFkk5Wz0ywsCREW4wD9--CYmSX1-9ClhYdKBzri4pUQjFNM1k3VDBVS0FMVVVHUElGTEhURERMWi4u)
 
-### **Private Node** 
+#### **Private Node** 
 
 [[Initializing a private node|Initializing a private node]]
 
@@ -80,9 +74,11 @@
 
 [[Connecting to the private node|Connecting to the private node]]
 
+[[Syncing a public node|Syncing a public node]]
+
 [Quiz](https://forms.office.com/Pages/ResponsePage.aspx?id=NUNFkk5Wz0ywsCREW4wD9--CYmSX1-9ClhYdKBzri4pURE5UMFdORUpLODBFU1pHQzJGQTBMTjZYWi4u)
 
-### **Introduction to Solidity** 
+#### **Introduction to Solidity** 
 
 [[Basic Concepts|Basic Concepts]]
 
@@ -92,7 +88,9 @@
 
 [[Contracts|Contracts]]
 
-### **Become a solidity pro with CryptoZombies**
+#### **Become a Solidity pro with CryptoZombies**
+
+[[CryptoZombies | CryptoZombies]]
 
 Lesson 1 Recap
 <!-- [[Lesson 1 Recap|Lesson 1 Recap]] -->
@@ -121,7 +119,7 @@ Lesson 5 Recap
 
 <!-- [[Lesson 6 Recap|Lesson 6 Recap]] -->
 
-### **Test and Deploy**
+#### **Test and Deploy**
 
 [[Why test?|Why test?]]
 
@@ -129,12 +127,14 @@ Lesson 5 Recap
 
 [[(Test and) Deploy Zombie Contracts|(Test and) Deploy Zombie Contracts]]
 
+[[Deploy to a test network|Deploy to a test network]]
+
 [Quiz](https://forms.office.com/Pages/ResponsePage.aspx?id=NUNFkk5Wz0ywsCREW4wD9--CYmSX1-9ClhYdKBzri4pUMEpLN1ZRR1cxUUxYN08wVEVPTk9UNTZSSC4u)
 
-### **Front-End Development**
+#### **EXTRA: Front-End Development**
 
 [[Front-end Preparation| Front end Preparation]]
 
 [[Front-end Development|Front end Development]]
 
-[Quiz](https://forms.office.com/Pages/ResponsePage.aspx?id=NUNFkk5Wz0ywsCREW4wD9--CYmSX1-9ClhYdKBzri4pUNUFZUUxJSjRaTTNGNUtOQjlFVzRPQ0E0Ty4u)
+<!-- [Quiz](https://forms.office.com/Pages/ResponsePage.aspx?id=NUNFkk5Wz0ywsCREW4wD9--CYmSX1-9ClhYdKBzri4pUNUFZUUxJSjRaTTNGNUtOQjlFVzRPQ0E0Ty4u) -->

@@ -8,9 +8,21 @@ _Truffle is a world class development environment, testing framework and asset p
 * _Configurable build pipeline with support for tight integration._
 * _External script runner that executes scripts within a Truffle environment._
 
-<div style="text-align: right"> Source: <a href=http://truffleframework.com/docs/>Truffle</a> 2018-02-26</div>
+<div style="text-align: right"> Source: <a href=https://truffleframework.com/docs/truffle/overview>Truffle</a> 2019-03-28</div>
 
-Thus, Truffle is the (almost) all-in-one solution for Ethereum development. You can find the installation instructions [[here| Installing Truffle]].
+Thus, Truffle is the (almost) all-in-one solution for Ethereum development. 
+
+## Installation
+
+Truffle is installexd as an NPM package. If you already have an older version of Truffle, make sure to uninstall that first by running
+
+    $ npm uninstall -g truffle
+
+Then install the newest version of Truffle:
+
+    $ npm install -g truffle
+
+If your are running this on Ubuntu, make sure to run it with super-user rights, i.e. `sudo npm ...`
 
 ## Creating a Project
 
@@ -26,10 +38,8 @@ in the desired directory. It will create the following files and subdirectories
 ├── migrations
 │   └── 1_initial_migration.js
 ├── test
-├── truffle-config.js
-└── truffle.js
+└── truffle-config.js
 ```
-If you run a Windows machine, delete `truffle.js`, otherwise, delete the `truffle-config.js` file. 
 
 The *Migrations.sol* contract is used by truffle to check which deployment scripts have already run on each network and makes sure that deployed contracts are not lost accidentally. 
 
@@ -37,7 +47,7 @@ The *migrations* directory contains the logic used during the deployment process
 
 The *test* directory should contain the test scripts written by you to test your code. You should always test your code, especially before deploying your contracts to the main network. We will discuss testing in section [[Test and Deploy with Truffle|Test and Deploy with Truffle]]. Truffle makes it possible to test your code using JavaScript or Solidity. 
 
-The *truffle.js / truffle-config.js* file configures your environment and more specifically the network where you want to deploy your contracts. By default, *truffle.js* is empty because truffle is bundled with an in-memory node powered by the same core, called Ganache core, as the one used by [[Ganache|Ganache]]. The *truffle-config.js* file is used by Windows. If you are running another operating system, you may delete this file. If you are running Windows, delete the *truffle.js* file.
+The *truffle-config.js* file configures your environment and more specifically the network where you want to deploy your contracts. By default, *truffle-config.js* is empty because truffle is bundled with an in-memory node powered by the same core, called Ganache core, as the one used by [[Ganache|Ganache]]. 
 
 ## Using a boilerplate project
 
@@ -54,14 +64,15 @@ It will download the following content
 │   ├── ConvertLib.sol
 │   ├── MetaCoin.sol
 │   └── Migrations.sol
+├── LICENSE
 ├── migrations
 │   ├── 1_initial_migration.js
 │   └── 2_deploy_contracts.js
 ├── test
 │   ├── metacoin.js
 │   └── TestMetacoin.sol
-├── truffle-config.js
-└── truffle.js
+└── truffle-config.js
+
 ```
 The example smart contract is in `MetaCoin.sol` and a helper function is in `ConvertLib.sol`. The deployment of the contract is handled in `2_deploy_contract.js` and tests are provided written in JavaScript and Solidity in the `test` folder. 
 
@@ -73,7 +84,7 @@ You need a running node which can be either your private node or a development b
 
 in the command line, which will also start an interactive JavaScript console. Alternatively, you can start Ganache, which will use port 7545 by default.
 
-Next, you need to configure your `truffle.js / truffle-config.js` file to include
+Next, you need to configure your `truffle-config.js` file to include
 
 ```
 module.exports = {

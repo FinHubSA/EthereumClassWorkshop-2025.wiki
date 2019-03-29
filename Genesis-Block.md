@@ -1,4 +1,4 @@
-Every blockchain starts with the genesis block. In case you want to start your own private network, this genesis block needs to be defined. Here's an example of a custom genesis.json file
+Every blockchain starts with the genesis block. In case you want to start your own private network, this genesis block needs to be defined. Here's an example of a custom `genesis.json` file
 
 
     {

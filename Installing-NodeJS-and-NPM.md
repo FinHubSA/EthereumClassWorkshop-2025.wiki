@@ -1,4 +1,4 @@
-NodeJS is a server-side JavaScript to create applications that will interact with your Ethereum node. When you install NodeJS, also install Node Package Manager (NPM), that is required to set up most of the tools and libraries required to develop for Ethereum. 
+[NodeJS](https://nodejs.org/en/) is a server-side JavaScript runtime built that  is designed to build scalable network applications. When you install NodeJS, also install Node Package Manager (NPM), which is required to set up most of the tools and libraries required for blockchain development.
 
 To check if NodeJS and NPM are already installed on your machine, use the following command:
 

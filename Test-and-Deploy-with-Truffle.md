@@ -2,7 +2,7 @@ Using JavaScript as a testing framework will let you test your smart contract by
 
 Recall the AIRMRMCoin contract.
 ```js
-pragma solidity ^0.4.20;
+pragma solidity ^0.5.0;
 
 contract AIFMRMCoin {
 
@@ -124,7 +124,7 @@ module.exports = {
     networks: {
         development: {
             host: "localhost",
-            port: 9545,
+            port: 7545,
             network_id: "*" // Match any network id
         }
     }

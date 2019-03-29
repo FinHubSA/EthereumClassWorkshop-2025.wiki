@@ -1,13 +1,22 @@
-Geth (Go Ethereum) is the the command line interface for running a full ethereum node implemented in Go. The full wiki is available [here](https://github.com/ethereum/go-ethereum/wiki). Here you will find brief instructions on how to get a node up and running using the command line interface.
-
-## Capabilities
-* mine real ether
-* transfer funds between addresses
-* create contracts and send transactions
-* explore block history
+Geth (or Go-ETHereum) is the command line interface that allow you to run and operate a full Ethereum node. Geth is implemented in Go and allows you to mine blocks, to generate Ether, to deploy and interact with smart contracts, to transfer funds, to inspect block history, to create accounts, ... Geth can be used to connect to a public Ethereum network, mainnet or testnet, or to create your own private network for development purposes. The full wiki is available [here](https://github.com/ethereum/go-ethereum/wiki). Here, you will find brief installation instructions as well as an into on how to get a node up and running using the command line interface.
 
 ## Installation
-Supported Platforms are Linux/Unix, Mac Os and Windows. Installation instructions are available [[here| Installing Geth]].
+
+### Installation instructions for Ubuntu
+To install from PPA
+
+    $ sudo apt-get install software-properties-common
+    $ sudo add-apt-repository -y ppa:ethereum/ethereum
+    $ sudo apt-get update
+    $ sudo apt-get install ethereum
+
+### Installation instructions for macOS
+
+The easiest way to install go-ethereum is to use the Homebrew tap. If you don't have Homebrew, [install it first](http://brew.sh/). You may need to install XCode from the App Store first. Then run the following commands to add the tap and install `geth`:  
+
+    $ brew update
+    $ brew tap ethereum/ethereum
+    $ brew install ethereum  
 
 ## Interfaces
 
@@ -20,7 +29,6 @@ Supported Platforms are Linux/Unix, Mac Os and Windows. Installation instruction
 
 * [Managing accounts](https://github.com/ethereum/go-ethereum/wiki/Managing-your-accounts) 
 * [Mining](https://github.com/ethereum/go-ethereum/wiki/mining)  
-* [Contracts and Transactions](https://github.com/ethereum/go-ethereum/wiki/Contracts-and-Transactions)  
 
 ## Useful Command line Options
 
