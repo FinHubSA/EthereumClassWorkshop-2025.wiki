@@ -9,7 +9,7 @@ You are expected to
 * A range of free online resources have been provided as links throughout. You are expected to go through the content
 * A range of free online courses have been provided as links throughout. You are expected to complete all of these courses
 
-If you have any issues, or run into any problems, please contact Allan Davids: allan.davids@outlook.com
+If you have any issues, or run into any problems, please contact Allan Davids on email at allan.davids@outlook.com or on the uct_fintech Slack workspace at @allan
 
 ## Table of Contents
 
