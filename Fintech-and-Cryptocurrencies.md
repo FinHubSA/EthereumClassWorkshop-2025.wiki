@@ -30,7 +30,7 @@ If you have any issues, or run into any problems, please contact Sabine Bertram:
 
 [[MetaMask|MetaMask]]
 
-[Quiz](https://forms.office.com/Pages/ResponsePage.aspx?id=NUNFkk5Wz0ywsCREW4wD9--CYmSX1-9ClhYdKBzri4pUQjFNM1k3VDBVS0FMVVVHUElGTEhURERMWi4u)
+<!-- [Quiz](https://forms.office.com/Pages/ResponsePage.aspx?id=NUNFkk5Wz0ywsCREW4wD9--CYmSX1-9ClhYdKBzri4pUQjFNM1k3VDBVS0FMVVVHUElGTEhURERMWi4u) -->
 
 #### **Private Node** 
 
@@ -46,7 +46,7 @@ If you have any issues, or run into any problems, please contact Sabine Bertram:
 
 [[Syncing a public node|Syncing a public node]]
 
-[Quiz](https://forms.office.com/Pages/ResponsePage.aspx?id=NUNFkk5Wz0ywsCREW4wD9--CYmSX1-9ClhYdKBzri4pURE5UMFdORUpLODBFU1pHQzJGQTBMTjZYWi4u)
+<!-- [Quiz](https://forms.office.com/Pages/ResponsePage.aspx?id=NUNFkk5Wz0ywsCREW4wD9--CYmSX1-9ClhYdKBzri4pURE5UMFdORUpLODBFU1pHQzJGQTBMTjZYWi4u) -->
 
 #### **Introduction to Solidity** 
 
@@ -65,27 +65,27 @@ If you have any issues, or run into any problems, please contact Sabine Bertram:
 Lesson 1 Recap
 <!-- [[Lesson 1 Recap|Lesson 1 Recap]] -->
 
-[Quiz](https://forms.office.com/Pages/ResponsePage.aspx?id=NUNFkk5Wz0ywsCREW4wD9--CYmSX1-9ClhYdKBzri4pUQlhFSFpCNklXODlUUFE4SDg0OU1LRlNKQi4u)
+<!-- [Quiz](https://forms.office.com/Pages/ResponsePage.aspx?id=NUNFkk5Wz0ywsCREW4wD9--CYmSX1-9ClhYdKBzri4pUQlhFSFpCNklXODlUUFE4SDg0OU1LRlNKQi4u) -->
 
 Lesson 2 Recap
 <!-- [[Lesson 2 Recap|Lesson 2 Recap]] -->
 
-[Quiz](https://forms.office.com/Pages/ResponsePage.aspx?id=NUNFkk5Wz0ywsCREW4wD9--CYmSX1-9ClhYdKBzri4pUM1dWUUZQVEY4SkVVR1dHUFRBRExDNERMVi4u)
+<!-- [Quiz](https://forms.office.com/Pages/ResponsePage.aspx?id=NUNFkk5Wz0ywsCREW4wD9--CYmSX1-9ClhYdKBzri4pUM1dWUUZQVEY4SkVVR1dHUFRBRExDNERMVi4u) -->
 
 Lesson 3 Recap
 <!-- [[Lesson 3 Recap|Lesson 3 Recap]] -->
 
-[Quiz](https://forms.office.com/Pages/ResponsePage.aspx?id=NUNFkk5Wz0ywsCREW4wD9--CYmSX1-9ClhYdKBzri4pUNjVXRUk3SUsyV0dLTFVXU0hVQTNERlU5Ny4u)
+<!-- [Quiz](https://forms.office.com/Pages/ResponsePage.aspx?id=NUNFkk5Wz0ywsCREW4wD9--CYmSX1-9ClhYdKBzri4pUNjVXRUk3SUsyV0dLTFVXU0hVQTNERlU5Ny4u) -->
 
 Lesson 4 Recap
 <!-- [[Lesson 4 Recap|Lesson 4 Recap]] -->
 
-[Quiz](https://forms.office.com/Pages/ResponsePage.aspx?id=NUNFkk5Wz0ywsCREW4wD9--CYmSX1-9ClhYdKBzri4pUOUtKVUpUWlNJQUM4RFlMSEhMSUVQUTZNSC4u)
+<!-- [Quiz](https://forms.office.com/Pages/ResponsePage.aspx?id=NUNFkk5Wz0ywsCREW4wD9--CYmSX1-9ClhYdKBzri4pUOUtKVUpUWlNJQUM4RFlMSEhMSUVQUTZNSC4u) -->
 
 Lesson 5 Recap
 <!-- [[Lesson 5 Recap|Lesson 5 Recap]] -->
 
-[Quiz](https://forms.office.com/Pages/ResponsePage.aspx?id=NUNFkk5Wz0ywsCREW4wD9--CYmSX1-9ClhYdKBzri4pUQjExREkzWUxTUEZMTjhCWTdBWDgxNjZUUS4u)
+<!-- [Quiz](https://forms.office.com/Pages/ResponsePage.aspx?id=NUNFkk5Wz0ywsCREW4wD9--CYmSX1-9ClhYdKBzri4pUQjExREkzWUxTUEZMTjhCWTdBWDgxNjZUUS4u) -->
 
 <!-- [[Lesson 6 Recap|Lesson 6 Recap]] -->
 
@@ -99,7 +99,7 @@ Lesson 5 Recap
 
 [[Deploy to a test network|Deploy to a test network]]
 
-[Quiz](https://forms.office.com/Pages/ResponsePage.aspx?id=NUNFkk5Wz0ywsCREW4wD9--CYmSX1-9ClhYdKBzri4pUMEpLN1ZRR1cxUUxYN08wVEVPTk9UNTZSSC4u)
+<!-- [Quiz](https://forms.office.com/Pages/ResponsePage.aspx?id=NUNFkk5Wz0ywsCREW4wD9--CYmSX1-9ClhYdKBzri4pUMEpLN1ZRR1cxUUxYN08wVEVPTk9UNTZSSC4u) -->
 
 #### **EXTRA: Front-End Development**
 
@@ -108,3 +108,7 @@ Lesson 5 Recap
 [[Front-end Development|Front end Development]]
 
 <!-- [Quiz](https://forms.office.com/Pages/ResponsePage.aspx?id=NUNFkk5Wz0ywsCREW4wD9--CYmSX1-9ClhYdKBzri4pUNUFZUUxJSjRaTTNGNUtOQjlFVzRPQ0E0Ty4u) -->
+
+<!-- ### **Hyperledger Fabric**
+
+[[Intorduction to Hyperledger Fabric | Introduction to Hyperledger Fabric]] -->
