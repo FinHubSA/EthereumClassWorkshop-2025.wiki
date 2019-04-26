@@ -109,6 +109,8 @@ Lesson 5 Recap
 
 <!-- [Quiz](https://forms.office.com/Pages/ResponsePage.aspx?id=NUNFkk5Wz0ywsCREW4wD9--CYmSX1-9ClhYdKBzri4pUNUFZUUxJSjRaTTNGNUtOQjlFVzRPQ0E0Ty4u) -->
 
-<!-- ### **Hyperledger Fabric**
+### **Hyperledger Fabric**
 
-[[Intorduction to Hyperledger Fabric | Introduction to Hyperledger Fabric]] -->
+[[Intorduction to Hyperledger Fabric | Introduction to Hyperledger Fabric]]
+
+[[Hyperledger Fabric Tutorial | Hyperledger Fabric Tutorial]]
