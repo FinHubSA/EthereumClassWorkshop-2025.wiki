@@ -68,7 +68,7 @@ contract('AIFMRMCoin', function(accounts) {
         // fetch the instance of the contract
         let AIFMRMCoinInstance = await AIFMRMCoin.deployed()
         // minter is a public variable in the contract so you can get it directly via the created call function
-        let minter = AIFMRMCoinInstance.minter()
+        let minter = await AIFMRMCoinInstance.minter()
         // check whether minter is equal to account 0 
         assert.equal(minter, accounts[0], "minter wasn't properly set")
     });
@@ -83,6 +83,16 @@ contract('AIFMRMCoin', function(accounts) {
             // check that the balance is 0
             assert.equal(balance.toNumber(), 0, "0 wasn't in account" + i.toString())
         }
+    });
+    it("should mint 10 coins if sent from account 0", async function() {
+        // again fetch the instance of the contract
+        let AIFMRMCoinInstance = await AIFMRMCoin.deployed()
+        // call the mint function to mint 10 coins to account 0
+        await AIFMRMCoinInstance.mint(accounts[0], 10, {'from': accounts[0]})
+        // retrieve the updated balance of account 0
+        let balance = await instance.balances(accounts[0])
+        // check that the balance is now 10
+        assert.equal(balance.toNumber(), 10, "10 wasn't in account 0")
     });
 })
 ```
