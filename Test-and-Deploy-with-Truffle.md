@@ -58,56 +58,32 @@ In the *test/* folder, create a file called `AIFMRMCoin.js`. We want to test the
 
 Here is the test file: 
 ```js
+// import the contract artifact
 var AIFMRMCoin = artifacts.require("./AIFMRMCoin.sol");
 
+// test starts here
 contract('AIFMRMCoin', function(accounts) {
-    it("should set account 0 to the minter", function() {
-        return AIFMRMCoin.deployed().then(function(instance) {
-            return instance.minter();
-        }).then(function(minter) {
-            assert.equal(minter, accounts[0], "minter wasn't properly set");
-        })
+    // first test: define what it should do in the string
+    it("should set account 0 to the minter", async function() {
+        // fetch the instance of the contract
+        let AIFMRMCoinInstance = await AIFMRMCoin.deployed()
+        // minter is a public variable in the contract so you can get it directly via the created call function
+        let minter = AIFMRMCoinInstance.minter()
+        // check whether minter is equal to account 0 
+        assert.equal(minter, accounts[0], "minter wasn't properly set")
     });
-    for (let i = 0; i < 10; i++) {
-        it("should initialize with 0 coins in account" + i.toString(), function() {
-            return AIFMRMCoin.deployed().then(function(instance) {
-                return instance.balances(accounts[i]);
-            }).then(function(balance) {
-                assert.equal(balance.toNumber(), 0, "0 wasn't in account" + i.toString());
-            });
-        });   
-    };    
-    it("should mint 10 coins if sent from account 0", function() {
-        return AIFMRMCoin.deployed().then(function(instance) {
-            instance.mint(accounts[0], 10, {'from': accounts[0]});
-            return instance.balances(accounts[0]);
-        }).then(function(balance) {
-            assert.equal(balance.toNumber(), 10, "10 wasn't in account 0");
-        });
+    // second test
+    it("should initialize with 0 coins in account" + i.toString(), async function() {
+        // again fetch the instance of the contract
+        let AIFMRMCoinInstance = await AIFMRMCoin.deployed()
+        // loop over the accounts
+        for (let i = 0; i < 10; i++) {
+            // get the balance of this account
+            let balance = await AIFMRMCoinInstance.balances(accounts[i])
+            // check that the balance is 0
+            assert.equal(balance.toNumber(), 0, "0 wasn't in account" + i.toString())
+        }
     });
-    it("should mint no coins if sent from account 1", function() {
-        return AIFMRMCoin.deployed().then(function(instance) {
-            instance.mint(accounts[1], 10, {'from': accounts[1]});
-            return instance.balances(accounts[1]);
-        }).then(function(balance) {
-            assert.equal(balance.toNumber(), 0, "0 wasn't in account 1");
-        });
-    });
-    it("should transfer 5 coins from account 0 to account 1", function() {
-        return AIFMRMCoin.deployed().then(function(instance) {
-            AIFMRMCoinInstance = instance;
-            return AIFMRMCoinInstance.transfer(accounts[1], 5, {'from': accounts[0]});
-        }).then(function () {
-            return AIFMRMCoinInstance.balances(accounts[0]);
-        }).then(function(balance) {
-            assert.equal(balance.toNumber(), 5, "5 wasn't in account 0");
-        }).then(function () {
-            return AIFMRMCoinInstance.balances(accounts[1]);
-        }).then(function(balance) {
-            assert.equal(balance.toNumber(), 5, "5 wasn't in account 1");
-        });
-    });
-    // add more tests here
 })
 ```
 Of course, this test file is not complete. For example, you need to test the behaviour of your contract when you send coins from an address that does not hold the neccessary funds.
