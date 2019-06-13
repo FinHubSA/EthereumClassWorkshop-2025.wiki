@@ -92,27 +92,27 @@
 
 [[CryptoZombies | CryptoZombies]]
 
-Lesson 1 Recap
+<!-- Lesson 1 Recap -->
 [[Lesson 1 Recap|Lesson 1 Recap]]
 
 <!-- [Quiz](https://forms.office.com/Pages/ResponsePage.aspx?id=NUNFkk5Wz0ywsCREW4wD9--CYmSX1-9ClhYdKBzri4pUQlhFSFpCNklXODlUUFE4SDg0OU1LRlNKQi4u) -->
 
-Lesson 2 Recap
+<!-- Lesson 2 Recap -->
 [[Lesson 2 Recap|Lesson 2 Recap]]
 
 <!-- [Quiz](https://forms.office.com/Pages/ResponsePage.aspx?id=NUNFkk5Wz0ywsCREW4wD9--CYmSX1-9ClhYdKBzri4pUM1dWUUZQVEY4SkVVR1dHUFRBRExDNERMVi4u) -->
 
-Lesson 3 Recap
+<!-- Lesson 3 Recap -->
 [[Lesson 3 Recap|Lesson 3 Recap]]
 
 <!-- [Quiz](https://forms.office.com/Pages/ResponsePage.aspx?id=NUNFkk5Wz0ywsCREW4wD9--CYmSX1-9ClhYdKBzri4pUNjVXRUk3SUsyV0dLTFVXU0hVQTNERlU5Ny4u) -->
 
-Lesson 4 Recap
+<!-- Lesson 4 Recap -->
 [[Lesson 4 Recap|Lesson 4 Recap]]
 
 <!-- [Quiz](https://forms.office.com/Pages/ResponsePage.aspx?id=NUNFkk5Wz0ywsCREW4wD9--CYmSX1-9ClhYdKBzri4pUOUtKVUpUWlNJQUM4RFlMSEhMSUVQUTZNSC4u) -->
 
-Lesson 5 Recap
+<!-- Lesson 5 Recap -->
 [[Lesson 5 Recap|Lesson 5 Recap]]
 
 <!-- [Quiz](https://forms.office.com/Pages/ResponsePage.aspx?id=NUNFkk5Wz0ywsCREW4wD9--CYmSX1-9ClhYdKBzri4pUQjExREkzWUxTUEZMTjhCWTdBWDgxNjZUUS4u) -->
