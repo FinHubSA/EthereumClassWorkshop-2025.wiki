@@ -11,7 +11,7 @@ In this lesson, you mainly practice concepts that have been introduced in one of
 
 * Chapter 3: practice 
 
-* Chapter 4: explains why a solidity random number generator in insecure
+* Chapter 4: explains why a Solidity random number generator in insecure
     * a hostile user could decide to only publish/mine a transaction when she wins a random game
 
 * Chapter 5: practice 
@@ -20,13 +20,13 @@ In this lesson, you mainly practice concepts that have been introduced in one of
 
 * Chapter 8 + 9 + 10: practice 
 
-* Chapter 11: expains if/else syntax
+* Chapter 11: explains if/else syntax
 ```js
 if (<condition>){
-    // do somethimg
+    // do something
 } else if (<other condition>){
     // do something else
-}else {
+} else {
     // do something completely else
 }
 ```

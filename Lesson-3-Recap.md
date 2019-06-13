@@ -1,13 +1,13 @@
-The third lesson covers advanced solidity concepts like contract ownership, gas costs, code optimization, and security. 
+The third lesson covers advanced Solidity concepts like contract ownership, gas costs, code optimization, and security. 
 
-* Chapter 1: emphasizes the important point that **solidity contracts are immutable**
+* Chapter 1: emphasizes the important point that **Solidity contracts are immutable**
     * you should not hard-code anything that may change in the future (like the address of another contract)
     * use a setter function to maintain the flexibility to change variables
 
 * Chapter 2 + 3: introduce the concept of ownership and owner rights
     * you don't want all public functions to be callable by just anybody, some are very dangerous and should only be called by the owner
     * this is comparable to admin rights
-    * the chapter introduces OpenZeppelin's `Ownable` contract, which is open source and contains the modifier `onlyOwner` as well as a function to transfer the ownership, `transferOwnership`
+    * the chapter introduces OpenZeppelin's `Ownable` contract, which is open source and contains the modifier `onlyOwner` as well as a function to transfer the ownership, `transferOwnership`, among others
     * to make your contracts more secure, inherit from the `Ownable` contract and apply the `onlyOwner` modifier to delicate functions
 
 * Chapter 4: introduces the concept of gas and how to save gas
@@ -77,9 +77,9 @@ The third lesson covers advanced solidity concepts like contract ownership, gas 
     * `external view` functions are for free because they don't write to storage (this also holds for `external pure`)
     * note that `view` functions that are called internally by other functions do cost gas
 
-* Chapter 11 + 12: saving gas with arrays in memory
+* Chapter 11 + 12: saving gas with arrays in memory and for loops
     * in an `external view` function, building an array in memory using a for loop is cheaper (in fact, it is for free) than storing the array to a variable
-    * this is very differnt compared to other programming languages, where looping is usually very expensive
+    * this is very different compared to other programming languages, where looping is usually very expensive
     ```js
     mapping(uint => uint) marks;
 

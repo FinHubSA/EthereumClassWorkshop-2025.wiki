@@ -25,14 +25,14 @@ The goal of lesson 1 is to create a smart contract that allows you to create a n
         uint age;
     }
     ```
-* Chapter 6: introduces array
+* Chapter 6: introduces arrays
     * an array is a collection of one data type
     * it can be of fixed and dynamic size
     ```js
     string[5] fixedStringArray; 
     address[] dynamicAddressArray;
     ```
-    * public array: arrays are state variables and by default `private` but can be explicitly set to `public`, e.g.
+    * public array: arrays are state variables and by default `internal` but can be explicitly set to `public`, e.g.
     ```js
     address[] public publicDynamicAddressArray;
     ```
@@ -46,11 +46,18 @@ The goal of lesson 1 is to create a smart contract that allows you to create a n
     * `public`: everybody can call a function
     * `private`: function is exclusive to contract (default)
 
-* Chapter 10: intoduces function types
-    * `view`: function does not alter state variables
-    * `pure`: function does not access state variables
+* Chapter 10: function return values and function modifiers
+    * return values in Solidity functions are declared, i.e.
+    ```js
+    function exampleFunction (uint _a) returns (uint) {
+        //...
+    }
+    ```
+    * modifiers:
+        * `view`: function does not alter state variables
+        * `pure`: function does not access state variables
 
-* Chapter 11: convertion of data types
+* Chapter 11: conversion of data types
     * typecasting: cast variable to different type to prevent problems, e.g.
     ```js
     uint a = 1;

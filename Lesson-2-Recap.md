@@ -23,7 +23,7 @@ This lesson introduces additional concepts of Solidity. You design a contract th
     ```
 
 * Chapter 6: explains imports
-    * imports are defined at the top of a solidity file, below the pragma and above the contract definition
+    * imports are defined at the top of a Solidity file, below the pragma and above the contract definition
 
 * Chapter 7: `storage` vs. `memory`
     * variables can be stored in storage and in memory
@@ -38,10 +38,8 @@ This lesson introduces additional concepts of Solidity. You design a contract th
     * `external`: the function can only be called from outside of the contract
 
 * Chapter 10: introduces interfaces
-    * an interface is an "abstract" contract
+    * an interface is an "abstract" contract, a "skeleton" contract
     * it is used to define the functions that exist in a contract, their names, inputs, and outputs, without implementing any functionality
-    * the interface does not have to contain all functions that the original contract contains
-    * the definition in CryptoZombies is outdated, starting from Solidity 0.4.11 you define it as
     ```js
     interface NumberInterface {
         function getNum(address _myAddress) public view returns (uint);
@@ -62,8 +60,8 @@ This lesson introduces additional concepts of Solidity. You design a contract th
     unit num = numberContract.getNum(msg.sender);
     ```
 
-* Chapter 12: handling multipe return values
-    * functions can return multiple values as `return (_something, _somthingElse)`
+* Chapter 12: handling multiple return values
+    * functions can return multiple values as `return (uint _something, string _somthingElse)`
     * to capture these multiple returns, create the value types and assign the values
     ```js
     function someFunction() internal pure returns(string x, string y, uint z){

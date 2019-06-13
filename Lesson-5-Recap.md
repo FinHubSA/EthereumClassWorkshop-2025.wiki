@@ -9,14 +9,13 @@ This lesson is all about tokens, in particular the ERC721 standard token. You wi
 * Chapter 2: introduces the ERC721 token
 ```js
 contract ERC721 {
-    event Transfer(address indexed _from, address indexed _to, uint256 _tokenId);
-    event Approval(address indexed _owner, address indexed _approved, uint256 _tokenId);
+  event Transfer(address indexed _from, address indexed _to, uint256 indexed _tokenId);
+  event Approval(address indexed _owner, address indexed _approved, uint256 indexed _tokenId);
 
-    function balanceOf(address _owner) public view returns (uint256 _balance);
-    function ownerOf(uint256 _tokenId) public view returns (address _owner);
-    function transfer(address _to, uint256 _tokenId) public;
-    function approve(address _to, uint256 _tokenId) public;
-    function takeOwnership(uint256 _tokenId) public;
+  function balanceOf(address _owner) external view returns (uint256);
+  function ownerOf(uint256 _tokenId) external view returns (address);
+  function transferFrom(address _from, address _to, uint256 _tokenId) external payable;
+  function approve(address _approved, uint256 _tokenId) external payable;
 }
 ```
 
@@ -25,9 +24,10 @@ contract ERC721 {
 * Chapter 4: refactoring because there cannot be a function and a modifier called `ownerOf`
 
 * Chapter 5: clarifies the transfer logic
-    * `transfer`: the owner sends the token to somebody else
-    * `approve`: the owner allows a second user to receive one of her tokens
-    * `takeOwnership`: the second user transfers the token to his wallet, if the owner has previously approved that transaction
+    * `transferFrom`: transfer a token from the old owner to a new owner
+        * can be directly called by the old owner
+        * the new owner has to be approved to call this function
+    * `approve`: the old owner allows the new owner to call `transferFrom`
 
 * Chapter 6 - 8: implements the above explained functions
 
