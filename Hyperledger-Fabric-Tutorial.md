@@ -1,6 +1,6 @@
 Instead of doing a long introduction into how to setup a network, we will jump right into developing chaincode. If you are interested in configuring your own network, feel free to also walk through [this tutorial](https://hyperledger-fabric.readthedocs.io/en/release-1.4/build_network.html).
 
-IBM, who is the main contributer to Hyperledger, published an introductory chaincode tutorial, which can be found [here](https://developer.ibm.com/tutorials/ibm-blockchain-platform-vscode-smart-contract/). It explains how to install the the VSCode Extension and how to use it to develop and deploy chaincode to a local network, as well as interacting with it. 
+IBM, who is the main contributer to Hyperledger, published an introductory chaincode tutorial, which can be found [here](https://web.archive.org/web/20190503044604/https://developer.ibm.com/tutorials/ibm-blockchain-platform-vscode-smart-contract/). It explains how to install the the VSCode Extension and how to use it to develop and deploy chaincode to a local network, as well as interacting with it. 
 
  Since the technology is also still quite new, there are some quirks you need to know about to successfully follow the tutorial. Here are some additional information that are meant to help you.
 
