@@ -32,23 +32,24 @@ The smart contract project is a typical `node` project/package that includes:
 .
 ├── index.js
 ├── lib
-│   └── my-contract.js
-├── node-modules
-│   └── ...
+│   └── demo-contract-contract.js
 ├── package.json
-├── package-lock.json
 └── test
-    └── my-contract.js
+    └── demo-contract-contract.js
+
 ```
 * `package.json` includes the setup details for the `node` package like name, version, dependencies, etc.
-
-* `package-lock.json` is automatically created when you install packages via `npm` and contains the exact tree of dependencies. When the smart contract project was initialized, the extension calls `npm install` which installs all the dependencies listed in `package.json` and creates the `package-lock.json` file.
-* `node-modules/` is the directory that contains all the installed dependencies.
 * `index.js` is the main entry point to this `node` package. Whenever it is imported into another `js` file, whatever `index.js` exports is imported there.
-* `lib/my-contract.js` is the dummy contract that is created when a project is initialized.
-* `test/my-contract.js` contains the tests for the dummy contract `lib/my-contract.js`.
+* `lib/demo-contract-contract.js` is the dummy contract that is created when a project is initialized.
+* `test/demo-contract-contract.js` contains the tests for the dummy contract `lib/demo-contract-contract.js`.
+
+Note: The tutorial is a little outdated such that you contract file is not called `my-contract.js` but `demo-contract-contract.js`.
 
 There are also some hidden files created. These are all some kind of config files.
+
+## Step 3
+
+Before you copy the code example from the tutorial webpage, delete the code that is in the `demo-contract-contract.js` file.
 
 ## Step 5
 
@@ -77,6 +78,10 @@ c2891e3c39f3        gliderlabs/logspout                 "/bin/logspout"         
 * **CouchDB**: stores the ledger state.
 
 * **Logs**: collects all the logs from the other containers.
+
+## Step 6
+
+When you call the `instantiate` function, there are no parameters and no transient data. Hence, hit enter twice. 
 
 ## Step 7
 
