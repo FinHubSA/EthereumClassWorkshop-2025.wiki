@@ -3,6 +3,8 @@ By unboxing, we initialized an npm project. Its dependencies are defined in the 
     $ cd CryptoZombies/
     $ npm install
 
+*Note: The unboxing of the truffle box actually already installed the dependencies*
+
 Now, you should have a *node_modules/* folder in your project directory. The only package in there worth mentioning is the *lite-server*- Lite Server is a lightweight HTTP server that will serve our DApp when we run
 
     $ npm run dev

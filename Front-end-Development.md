@@ -5,17 +5,15 @@ We want to connect our front-end to the blockchain to receive data directly from
 Let's adapt *app.js* to create an instance of Web3 or to reuse an existing one. Open it and insert the following code in the `initWeb3: function() { ... }` block
 ```js
 // initialize web3
-if(typeof web3 != undefined) {
-    // reuse the provider of the web3 object injected by MetaMask
-    App.web3Provider = web3.currentProvider;
-} else {
-    // either create a new provider, here connecting to Ganache
-    App.web3Provider = new Web3.providers.HttpProvider('http://localhost:7545')
-    // instantiate a new web3 object
-    web3 = new Web3(App.web3Provider);
-    // or handle the case that the user does not have MetaMask by showing her a message asking her to install Metamask
+if (window.web3) {
+      App.web3Provider = window.web3.currentProvider
 }
-return App.initContract();
+// If no injected web3 instance is detected, fall back to Ganache
+else {
+    App.web3Provider = new Web3.providers.HttpProvider('http://localhost:7545')
+}
+web3 = new Web3(App.web3Provider)
+return App.initContract()
 ```
 
 ## Connecting to your Contract
@@ -155,10 +153,10 @@ Once this is all in place, we can define the functionality in *app.js*. Include 
 ```js
 createRandomZombie: function () {
     // get information from the modal
-    var _zombie_name = $('#zombie_name').val();
+    var _zombieName = $('#zombie_name').val();
 
     // if the name was not provided
-    if (_zombie_name.trim() == '') {
+    if (_zombieName.trim() == '') {
             // we cannot create a zombie
             return false;
     }
@@ -167,7 +165,7 @@ createRandomZombie: function () {
     App.contracts.ZombieOwnership.deployed().then(function (instance) {
             // call the createRandomZombie function, 
             // passing the zombie name and the transaction parameters
-            instance.createRandomZombie(_zombie_name, {
+            instance.createRandomZombie(_zombieName, {
                 from: App.account,
                 gas: 500000
             });
@@ -339,7 +337,7 @@ You may have noticed that there is another function called in `displayZombie()`.
 ```js
 convertTime: function (timestamp) {
     var d = new Date();
-    date = new Date(timestamp * 1000 + d.getTimezoneOffset() * 60000);
+    var date = new Date(timestamp * 1000 + d.getTimezoneOffset() * 60000);
     return date;
 },
 ```
@@ -380,7 +378,7 @@ To implement this, include the following snippet in the unnamed function in the 
 // placeholder for current account 
 var _account;
 // set the interval
-var accountInterval = setInterval(function () {
+setInterval(function () {
     // check for new account information and display it
     App.displayAccountInfo();
     // check if current account is still the same, if not
