@@ -9,10 +9,10 @@ Files that contain solidity code need to end in ".sol".
 Every solidity file starts with a line like
 
 ```javascript
-pragma solidity ^0.4.0;
+pragma solidity ^0.5.0;
 ```
 
-This statement is meant for the compiler. This pragma ensures that the source code is only meant for compiler versions that are not older than 0.4.0 and not newer than 0.5.0. This ensures that the contract always compiles the way we intended it because compilers within this range are backward compatible.
+This statement is meant for the compiler. This pragma ensures that the source code is only meant for compiler versions that are not older than 0.5.0 and not newer than 0.6.0. This ensures that the contract always compiles the way we intended it because compilers within this range are backward compatible.
 
 ### Imports
 
@@ -43,7 +43,7 @@ multi-line comment.
 
 ### Global variables
 
-The global namespace holds some special variables and functions, that provide you with general information. These are the following ([Source]( http://solidity.readthedocs.io/en/v0.4.24/units-and-global-variables.html)):
+The global namespace holds some special variables and functions, that provide you with general information. These are the following ([Source](https://solidity.readthedocs.io/en/latest/units-and-global-variables.html)):
 * `block.blockhash(uint blockNumber) returns (bytes32)`: hash of the given block - only works for 256 most recent, excluding current, blocks - deprecated in version 0.4.22 and replaced by blockhash(uint blockNumber).
 * `block.coinbase (address)`: current block miner’s address
 * `block.difficulty (uint)`: current block difficulty

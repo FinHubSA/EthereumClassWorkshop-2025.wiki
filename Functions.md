@@ -6,7 +6,7 @@ function meaningOfLife() returns (uint) {
 }
 ```
 
-The above defined funtion is called `meaningOfLife`, it takes no input parameters and returns a `uint` which is 42. Here, the visibility is set to public by default, but there are other types of visibilities:
+The above defined function is called `meaningOfLife`, it takes no input parameters and returns a `uint` which is 42. Here, the visibility is set to public by default, but there are other types of visibilities:
 * `public`: the function can be accessed by everybody
 * `external`: the function can only be accessed from outside, but not be the contract it is defined in
 * `internal`: the function can only be accessed by the contract it is defined in and all contracts inheriting from it

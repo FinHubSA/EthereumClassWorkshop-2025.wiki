@@ -15,7 +15,7 @@ uint  u =  1;
 int64 i = -3;
 ```
 
-* `fixed` / `ufixed`: Signed and unsigned fixed point number of various sizes. They are defined as `fixedMxN` and `ufixedMxN` where M is the number of bits before the dot and N is the number of decimal points. `M` lies between 8 and 256 bits and must be divisible by 8. `N` must be between 0 and 80, inclusive.
+* `fixed` / `ufixed`: Signed and unsigned fixed point number of various sizes. They are defined as `fixedMxN` and `ufixedMxN` where M is the number of bits before the dot and N is the number of decimal points. `M` lies between 8 and 256 bits and must be divisible by 8. `N` must be between 0 and 80, inclusive. **Note:** Fixed point numbers are not fully supported by Solidity yet. They can be declared, but cannot be assigned to or from.
 
 ```javascript
 ufixed8x2 f = 3.14;
