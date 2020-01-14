@@ -14,7 +14,7 @@ Thus, Truffle is the (almost) all-in-one solution for Ethereum development.
 
 ## Installation
 
-Truffle is installexd as an NPM package. If you already have an older version of Truffle, make sure to uninstall that first by running
+Truffle is installed as an NPM package. If you already have an older version of Truffle, make sure to uninstall that first by running
 
     $ npm uninstall -g truffle
 
@@ -43,7 +43,7 @@ in the desired directory. It will create the following files and subdirectories
 
 The *Migrations.sol* contract is used by truffle to check which deployment scripts have already run on each network and makes sure that deployed contracts are not lost accidentally. 
 
-The *migrations* directory contains the logic used during the deployment process. The scipts in this directory are sequentially prefixed and run in sequence when we trigger a migration. *1_initial_migration.js* deploys the utility contract *Migrations.sol*. This script should always run first.
+The *migrations* directory contains the logic used during the deployment process. The scripts in this directory are sequentially prefixed and run in sequence when we trigger a migration. *1_initial_migration.js* deploys the utility contract *Migrations.sol*. This script should always run first.
 
 The *test* directory should contain the test scripts written by you to test your code. You should always test your code, especially before deploying your contracts to the main network. We will discuss testing in section [[Test and Deploy with Truffle|Test and Deploy with Truffle]]. Truffle makes it possible to test your code using JavaScript or Solidity. 
 

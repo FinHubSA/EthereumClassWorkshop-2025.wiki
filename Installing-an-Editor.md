@@ -9,5 +9,5 @@ Visit the webpage https://code.visualstudio.com/ and download the .app file. Mov
 ## Solidity Extension
 The solidity extension by Juan Blanco will facilitate writing solidity code due to syntax highlighting and linting, among other features. Please install and enable it by opening Visual Studio Code, selecting the *Extension* tab (square in the left menu bara), and searching for it. Install by clicking on *Install*.
 
-## Hyperledger Extension
-The IBM Blockchain Platform extension has been created to assist users in developing, testing, and deploying smart contracts; including connecting to Hyperledger Fabric environments. Please install it the same way you installed the solidity extension.
+<!-- ## Hyperledger Extension
+The IBM Blockchain Platform extension has been created to assist users in developing, testing, and deploying smart contracts; including connecting to Hyperledger Fabric environments. Please install it the same way you installed the solidity extension. -->

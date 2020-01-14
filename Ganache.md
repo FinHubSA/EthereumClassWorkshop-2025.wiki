@@ -7,8 +7,8 @@ To download Ganache, visit http://truffleframework.com/ganache/ and click on **D
 Under Linux, you will download an AppImage package. To run it, navigate to your Download folder and change its modus and finally execute it.
 
     $ cd ~/Downloads
-    $ chmod a+x ganache-1.1.0-x86_64.AppImage
-    $ ./ganache-1.1.0-x86_64.AppImage
+    $ chmod a+x ganache-2.1.2-linux-x86_64.AppImage
+    $ ./ganache-2.1.2-linux-x86_64.AppImage
 
 It will prompt a window and ask you whether you want to integrate Ganache with your system. Click **Yes** and the programm is ready to use. 
 
