@@ -11,7 +11,7 @@ This lesson introduces additional concepts of Solidity. You design a contract th
 * Chapter 4: introduces `require`
     * `require` is a built-in function that checks the condition specified next to it. It throws an error if the condition is not fulfilled
     ```js
-    require (msg.sender == owner);
+    require (msg.sender == owner, "Msg.sender is not the owner of this contract");
     ```
 
 * Chapter 5: introduces inheritance
@@ -72,7 +72,7 @@ This lesson introduces additional concepts of Solidity. You design a contract th
         string x;
         string y;
 
-        (x,y,) = someFunction();
+        (x,y) = someFunction();
     }
     ```
     * note that the return values can be different in their types

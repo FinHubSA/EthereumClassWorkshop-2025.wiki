@@ -85,9 +85,15 @@ The third lesson covers advanced Solidity concepts like contract ownership, gas 
 
     function getMarksForSubset(uint[] _studentIds) external view returns(uint[]){
         uint[] memory someMarks = new uint[](_studentIds.length)
-        for (i = 0, i < _studentIds.length, i++) {
+        for (uint i = 0; i < _studentIds.length; i++) {
             someMarks.push(marks[_studentIds[i]]);
         }
         return someMarks;
+    }
+    ```
+    * for-loops in Solidity are very similar to JavaScript for-loops
+    ```js
+    for (<type><iterator>; <condition>; <iterator>++) {
+        // do something
     }
     ```

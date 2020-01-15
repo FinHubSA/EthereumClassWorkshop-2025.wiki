@@ -1,11 +1,11 @@
-The goal of lesson 1 is to create a smart contract that allows you to create a new zombie comprised of a name and a DNA and that stores all newly created zombies in an array. 
+The goal of lesson 1 is to create a smart contract that (1) allows you to create a new zombie comprised of a name and a DNA and that (2) stores all newly created zombies in an array. 
 
 * Chapter 2: introduces the pragma and the concept of a smart contract
     * pragma: ensures that the contract always compiles the way we intended it
     * contract: fundamental building block, comparable to classes in other object-oriented programming languages
 
 * Chapter 3: introduces state variables and the data type `uint`
-    * state variable: variable defined within a smart contract but outside a fundtion
+    * state variable: variable defined within a smart contract but outside a function. They are permanently stored in contract storage, i.e. on the blockchain
     * `uint`: unsigned integer, synonym for `uint256`, can only be positive
 
 * Chapter 4: explains math operations possible in Solidity
@@ -43,8 +43,8 @@ The goal of lesson 1 is to create a smart contract that allows you to create a n
 * Chapter 8: practice the concepts struct and array
 
 * Chapter 9: introduces function visibility
-    * `public`: everybody can call a function
-    * `private`: function is exclusive to contract (default)
+    * `public`: everybody can call the function
+    * `private`: the function is exclusive to contract (default)
 
 * Chapter 10: function return values and function modifiers
     * return values in Solidity functions are declared, i.e.
@@ -70,4 +70,4 @@ The goal of lesson 1 is to create a smart contract that allows you to create a n
 * Chapter 12: practice functions
 
 * Chapter 13: introduces events
-    *`event`: is an easy way for a contract to communicate with the front-end. It is defined and later on triggered inside a function.
+    *`event`: is an easy way for a contract to communicate with the front-end. It is defined and later on triggered by using the keyword `emit` inside a function.
