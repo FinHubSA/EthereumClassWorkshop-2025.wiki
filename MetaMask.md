@@ -6,7 +6,7 @@ MetaMask uses the vault concept to contain the keys that correpond to your accou
 
 There are two possibilities to initialize a vault. You can eiher create a vault and MetaMask will generate a random seed phrase or you can restore a vault from an existing seed phrase. This means you can move with your vault. 
 
-One unfortunate behavior of MetaMask that you have to keep in mind is that it does not create separate vaults for different nodes but keeps all accounts, whether they belong to the main net or an emulator, in the same vault. Therefore, carefully rename all your accounts in your vault to make sure you know where they belong to. When you initialize your vault, MetaMask creates an account on the main Ethereum network by default and calls it *Account 1*. It is highly recommended to rename that account to *Main 1* or something like that. This way, you are more likely to remember that this account belongs to the main network. To do that, click on the three burger icon to the left of the account name, click on *Details* and edit by clicking on the pencil (pictures of how to do that are in the section below).
+One unfortunate behavior of MetaMask that you have to keep in mind is that it does not create separate vaults for different nodes but keeps all accounts, whether they belong to the main net or an emulator, in the same vault. Therefore, carefully rename all your accounts in your vault to make sure you know where they belong to. When you initialize your vault, MetaMask creates an account on the main Ethereum network by default and calls it *Account 1*. 
 
 ## Connecting Ganache and MetaMask
 
