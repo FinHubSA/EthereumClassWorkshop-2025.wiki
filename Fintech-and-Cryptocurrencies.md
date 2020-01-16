@@ -101,11 +101,11 @@ Lesson 5 Recap
 
 [[(Test and) Deploy Zombie Contracts|(Test and) Deploy Zombie Contracts]]
 
-[[Deploy to a test network|Deploy to a test network]]
+<!-- [[Deploy to a test network|Deploy to a test network]] -->
 
 <!-- [Quiz](https://forms.office.com/Pages/ResponsePage.aspx?id=NUNFkk5Wz0ywsCREW4wD9--CYmSX1-9ClhYdKBzri4pUMEpLN1ZRR1cxUUxYN08wVEVPTk9UNTZSSC4u) -->
 
-#### **EXTRA: Front-End Development**
+#### Frontend Development**
 
 [[Front-end Preparation| Front end Preparation]]
 
