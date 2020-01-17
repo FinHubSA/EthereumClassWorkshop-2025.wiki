@@ -38,7 +38,14 @@
 ### **DevOps**  
 
 [[Dockerize Code|Dockerize Code]]
+
 ## [[Fintech and Cryptocurrencies|Fintech and Cryptocurrencies]]
+
+### **Basics**
+
+[[Terminal|Terminal]]
+
+[[Git|Git]]
 
 ### **Setup**  
 

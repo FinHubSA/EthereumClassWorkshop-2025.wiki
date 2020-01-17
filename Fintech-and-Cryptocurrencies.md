@@ -14,6 +14,12 @@ If you have any issues, or run into any problems, please contact Sabine Bertram:
 
 ## Table of Content
 
+### **Basics**
+
+[[Terminal|Terminal]]
+
+[[Git|Git]]
+
 ### **Setup**  
 
 [[Installing NodeJS and NPM|Installing NodeJS and NPM]]  
