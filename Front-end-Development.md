@@ -1,6 +1,6 @@
 ## Initializing Web3
 
-We want to connect our front-end to the blockchain to receive data directly from the contracts and to interact with them. To do that, we will use [Web3.js](). Web3.js is a JavaScript library that servers as a connector between your front-end application and your Ethereum node. To establish that link it is required to bind Web3 to a provider. If you open the front-end application with the MetaMask extension enabled, an instance of Web3 will be injected into the window object of your webpage. In all other situations you will have to define the address of the HTTP provider hosting your node and show an error message to the user. 
+We want to connect our frontend to the blockchain to receive data directly from the contracts and to interact with them. To do that, we will use [Web3.js](). Web3.js is a JavaScript library that servers as a connector between your frontend application and your Ethereum node. To establish that link it is required to bind Web3 to a provider. If you open the frontend application with the MetaMask extension enabled, an instance of Web3 will be injected into the window object of your webpage. In all other situations you will have to define the address of the HTTP provider hosting your node and show an error message to the user. 
 
 Let's adapt *app.js* to create an instance of Web3 or to reuse an existing one. Open it and insert the following code in the `initWeb3: function() { ... }` block
 ```js
@@ -18,7 +18,7 @@ return App.initContract()
 
 ## Connecting to your Contract
 
-First of all, we need a running back-end, meaning that we have to start Ganache and deploy our contracts. A quick reminder:
+First of all, we need a running backend, meaning that we have to start Ganache and deploy our contracts. A quick reminder:
 
     $ truffle migrate --network ganache --reset --compile-all
 
@@ -53,7 +53,7 @@ reloadZombies: function () {
 
 ## Display Account Information
 
-It is time to prepare the *index.html* file to display the user information, her address and her current Ether balance. Therefore, insert the following block underneath the jubotron-div and inside the container-div
+It is time to prepare the *index.html* file to display the user information, her address and her current Ether balance. Therefore, insert the following block underneath the jumbotron-div and inside the container-div
 ```html
 <div class="col-md-12" id="zombie-list">
     <div class="row">
@@ -64,7 +64,7 @@ It is time to prepare the *index.html* file to display the user information, her
     </div>
 </div>
 ```
-This is a great time to change the jubotron as well if you want to.
+This is a great time to change the jumbotron as well if you want to.
 
 Let's fill this with content. Thus, we need to implement the `displayAccountInfo()` function already predefined in *app.js* . But first, we need another object variable for `App`, namely `account`. On the top, specify
 ```js
@@ -392,7 +392,7 @@ setInterval(function () {
 ```
 The view should change every time you switch the account using MetaMask now. 
 
-We also implemented an event in solidity that fires every time a new zombie is created. JavaScript can listen to these events and act accordingly. We want the page to refresh once a new zombie has been created such that the zombie information are visible. To do set, add the following function to *app.js*
+We also implemented an event in solidity that fires every time a new zombie is created. JavaScript can listen to these events and act accordingly. We want the page to refresh once a new zombie has been created such that the zombie information are visible. To do that, add the following function to *app.js*
 ```js
 listenToEvents: function () {
     App.contracts.ZombieOwnership.deployed().then(function (instance) {
