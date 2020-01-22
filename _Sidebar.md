@@ -121,6 +121,14 @@ Lesson 5 Recap
 
 [[Deploying Zombie Frontend | Deploying Zombie Frontend]]
 
+#### Algorand
+
+[[Introduction to Algorand | Introduction to Algorand]]
+
+[[Algorand Atomic Transfers | Algorand Atomic Transfers]]
+
+[[Algorand Standard Assets | Algorand Standard Assets]]
+
 
 ## [[Financial Software Engineering|Financial Software Engineering]]  
 ### **Setup**  
