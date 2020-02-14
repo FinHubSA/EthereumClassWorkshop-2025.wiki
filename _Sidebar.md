@@ -60,12 +60,12 @@
 
 [[CryptoZombies | CryptoZombies]]
 
-Lesson 1 Recap
+<!-- Lesson 1 Recap -->
 [[Lesson 1 Recap|Lesson 1 Recap]]
 
 <!-- [Quiz](https://forms.office.com/Pages/ResponsePage.aspx?id=NUNFkk5Wz0ywsCREW4wD9--CYmSX1-9ClhYdKBzri4pUQlhFSFpCNklXODlUUFE4SDg0OU1LRlNKQi4u) -->
 
-Lesson 2 Recap
+<!-- Lesson 2 Recap -->
 [[Lesson 2 Recap|Lesson 2 Recap]]
 
 <!-- [Quiz](https://forms.office.com/Pages/ResponsePage.aspx?id=NUNFkk5Wz0ywsCREW4wD9--CYmSX1-9ClhYdKBzri4pUM1dWUUZQVEY4SkVVR1dHUFRBRExDNERMVi4u) -->
