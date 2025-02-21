@@ -14,7 +14,7 @@
 
 ### **Ethereum**
 
-[[Intorduction to Ethereum | Introduction to Ethereum]]
+[[Introduction to Ethereum | Introduction to Ethereum]]
 
 #### **Tool Installation and Introduction**  
 
