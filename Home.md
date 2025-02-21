@@ -1,6 +1,6 @@
 <div>
 
-# Welcome to Fintech and Cryptocurrencies Tutorials!
+# Welcome!
 
 Welcome to the wiki for Fintech and Cryptocurrencies. The wiki has been designed to provide you with all of the resources we will cover in this course.
 
