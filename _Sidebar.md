@@ -1,7 +1,5 @@
 ## [[Home | Home]]
 
-## [[Fintech and Cryptocurrencies|Fintech and Cryptocurrencies]]
-
 ### **Basics**
 
 [[Terminal|Terminal]]
