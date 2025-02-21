@@ -26,7 +26,7 @@ If you have any issues, or run into any problems, please contact Takunda Chirema
 
 ### **Ethereum**
 
-[[Intorduction to Ethereum | Introduction to Ethereum]]
+[[Introduction to Ethereum | Introduction to Ethereum]]
 
 #### **Tool Installation and Introduction**
 
