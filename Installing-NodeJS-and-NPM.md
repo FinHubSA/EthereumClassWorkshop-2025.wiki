@@ -4,6 +4,9 @@ For these tutorials, you will need Node.js version [(>= v20.18.3)](https://nodej
 
 We recommend installing Node.js using [nvm, the node version manager](https://github.com/nvm-sh/nvm). When language runtimes are in active development (like Node.js is), sometimes you end up needing to have multiple versions of Node.js installed, and different projects that you work on might require different versions of Node.js. These annoyances are quite rare, but when it happens that you need to have mutliple versions of Node.js installed, it’s super handy to have your system set up already so that installing multiple versions and switching between it is easy. You can use our instructions to set up nvm even if you have previously installed Node.js.
 
+## `NVM` Installation for Windows
+
+
 It is not required to uninstall your current installation of `node` and `npm`, but sometimes the installation process of `nvm` is smoother if you uninstall your old versions first. To check if NodeJS and NPM are already installed on your machine, use the following command:
 ```bash
 $ node -v
