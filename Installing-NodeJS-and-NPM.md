@@ -24,7 +24,7 @@ Before starting the installation, make sure to kill your Visual Studio Code if y
 
 6. Verify the installation, run the command:
 ```bash
-nvm version
+nvm --version
 ```
 This should display the version of nvm installed.
 
