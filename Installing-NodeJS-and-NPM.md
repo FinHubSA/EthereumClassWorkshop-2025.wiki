@@ -84,7 +84,7 @@ touch .zshrc
 
 2. Now that you have a .zshrc profile, it’s time to install NVM. Visit the official NVM GitHub repository [[here](https://github.com/nvm-sh/nvm#install--update-script)] to find the NVM cURL install command. The command should look something like this:
 ```bash
-curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.1/install.sh | bash
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.1/install.sh | bash
 ```
 - Copy this command and paste it into your terminal. This will download and install NVM, making it available for use.
 
