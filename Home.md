@@ -10,7 +10,7 @@ The course is intended to teach you smart contract programming and deployment fo
 
 If you have any issues, or run into any problems, please contact Takunda Chirema: [takunda.chirema@uct.ac.za](mailto:takunda.chirema@uct.ac.za)
 
-Credit to Sabine [Schaler notes](https://github.com/cogeorg/teaching/wiki/Fintech-and-Cryptocurrencies) 
+Credit to [Sabine Schaler](https://github.com/cogeorg/teaching/wiki/Fintech-and-Cryptocurrencies) 
 
 ## Table of Content
 
