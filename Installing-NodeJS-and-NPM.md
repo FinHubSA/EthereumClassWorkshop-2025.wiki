@@ -30,12 +30,12 @@ This should display the version of nvm installed.
 
 7. Run the command `nvm list available` to display all available NodeJS versions.
 ```bash
-nvm list available
+nvm list
 ```
 
 8. Install Node.js version 20 using the command `nvm install 20`.
 ```bash
-nvm list available
+nvm install 20
 ```
 
 9. To use this version of NodeJS, run the command `nvm use 18`.
