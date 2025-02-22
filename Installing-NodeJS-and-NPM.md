@@ -6,6 +6,7 @@ We recommend installing Node.js using [nvm, the node version manager](https://gi
 
 ## `NVM` Installation for Windows
 
+Before starting the installation, make sure to kill your Visual Studio Code if you have it installed. To do that on Windows, open a command prompt(type cmd in the windows start bar, then select “Run as administrator”) and run the command taskkill.exe /IM code.exe.
 
 It is not required to uninstall your current installation of `node` and `npm`, but sometimes the installation process of `nvm` is smoother if you uninstall your old versions first. To check if NodeJS and NPM are already installed on your machine, use the following command:
 ```bash
