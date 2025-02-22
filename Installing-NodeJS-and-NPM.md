@@ -6,102 +6,91 @@ We recommend installing Node.js using [nvm, the node version manager](https://gi
 
 ## `NVM` Installation for Windows
 
-Before starting the installation, make sure to kill your Visual Studio Code if you have it installed. To do that on Windows, open a command prompt(type cmd in the windows start bar, then select “Run as administrator”) and run the command taskkill.exe /IM code.exe.
+Before starting the installation, make sure to kill your Visual Studio Code if you have it installed. To do that on Windows, open a command prompt(type `cmd` in the windows start bar, then select “Run as administrator”) and run the command `taskkill.exe /IM code.exe`.
 
-It is not required to uninstall your current installation of `node` and `npm`, but sometimes the installation process of `nvm` is smoother if you uninstall your old versions first. To check if NodeJS and NPM are already installed on your machine, use the following command:
-```bash
-$ node -v
-$ npm -v
-```
-If they are present, you can uninstall them on Ubuntu via
-```bash
-$ sudo apt-get purge nodejs
-$ sudo apt-get autoremove
-```
-and on macOS via
-```bash
-$ brew uninstall node
-```
-## `nvm` Installation instructions for Ubuntu
+1. Download `nvm-setup.zip` from the most recent release of [nvm-windows](https://github.com/coreybutler/nvm-windows/releases) (at time of writing this document, version was 1.2.2).
 
-The installation method uses `curl` to get the installation package. If you are not sure whether you have `curl` already installed, run
-```bash
-$ sudo apt-get install curl
-```
-Next, install `nvm` running
-```bash
-# download and run the installation script
-$ curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.34.0/install.sh | bash
-# store the path to nvm
-$ export NVM_DIR="${XDG_CONFIG_HOME/:-$HOME/.}nvm"
-# load nvm
-$ [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
-```
-Verify that `nvm` has been properly installed using
-```bash
-$ nvm -v
-```
-If you get the response `nvm: command not found`, close and reopen your terminal. It should be there now.
+- <img src="https://github.com/user-attachments/assets/df1ccca3-9bb9-4625-85da-53b0d3af856c" width="600">
 
-## `nvm` Installation instructions for macOS
+2. Extract the contents of `nvm-setup.zip` and run the executable `nvm-setup.exe`. This should open the nvm installation wizard.
 
-Since OS X 10.9, `/usr/bin/git` has been preset by Xcode command line tools, which means the `nvm` install script can not properly detect if Git is installed or not. You need to manually install the Xcode command line tools before running the `nvm` install script, otherwise, it will fail.
+3. Accept the license agreement and click next. Continue to accept the default choices for any remaining prompts, and click “install”. If you receive messages along the lines of “NodeJS version XYZ is already installed, would you like nvm to control this installation,” select “Yes”.
 
-To check whether Xcode command line tools are already installed, run
-```bash
-$ xcode-select -p
-```
-If the response is `/Applications/Xcode.app/Contents/Developer`, Xcode is already installed but you may want to update Xcode to the newest version. Go to the App Store application and check _Updates_. After updating Xcode, be sure to launch the Xcode application and accept the Apple license terms.
+4. Upon completion, you will see the below window
 
-If Xcode is not already installed, you can install it via
-```bash
-$ xcode-select --install
-```
-This will pop up a window that is a bit confusing. You DO NOT need to _Get Xcode_, simply click _Install_.
+- <img src="https://github.com/user-attachments/assets/48cdcfa7-1e31-4353-a94a-791f063e3134" width="600">
 
-After the installation process is done, verify that you have successfully installed Xcode command line tools by running the following command again:
-```bash
-$ xcode-select -p
-```
-which should respond with `/Applications/Xcode.app/Contents/Developer`.
-___
-To install `nvm`, you can run the same commands as described in the [Ubuntu section](#nvm-Installation-instructions-for-Ubuntu).
+5. Open a command prompt with administrative privileges (type `cmd` in the windows start bar, then select “Run as administrator”).
 
-If you get the response `nvm: command not found` even after you have closed and reopened the terminal, your system may not have a `.bash_profile` file where the command is set up. Simply create one with 
+6. Verify the installation, run the command:
 ```bash
-$ touch ~/.bash_profile 
+nvm version
 ```
-and run the install script again:
-```bash
-# download and run the installation script
-$ curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.34.0/install.sh | bash
-# store the path to nvm
-$ export NVM_DIR="${XDG_CONFIG_HOME/:-$HOME/.}nvm"
-# load nvm
-$ [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
-```
-To be on the save side, close and reopen the terminal one last time.
+This should display the version of nvm installed.
 
-## Installing NodeJS and NPM using `nvm`
+7. Run the command `nvm list available` to display all available NodeJS versions.
+```bash
+nvm list available
+```
 
-Now that `nvm` is installed, it is very easy to install `node` and `npm`. Simply run 
+8. Install Node.js version 20 using the command `nvm install 20`.
 ```bash
-$ nvm install node
+nvm list available
 ```
-to install the latest version. To install a specific version, run
-```bash
-$ nvm install 6.14.4 # or 10.10.0, 8.9.1, etc
-```
-To use `node` and `npm`, run
-```bash
-# latest version
-$ nvm use node
-# specific version
-$ nvm use 6.14.4 # or 10.10.0, 8.9.1, etc
-```
-You may have to close and reopen your terminal to make these changes effective.
 
-You can list all versions that are available via
+9. To use this version of NodeJS, run the command `nvm use 18`.
 ```bash
-$ nvm ls-remote
+nvm use 20
 ```
+Troubleshooting with VSCode: Did you follow these instructions successfully, but find a “Command not found” error when you try to run npm in VSCode? Try this: Close VSCode completely. Re-open it. In your command shell in VSCode, try again. We have noticed that if you have VSCode open while installing nvm, it is possible that VSCode will not see the new software installation until it’s closed and re-opened. You can also confirm that VSCode correctly sees the NodeJS installation by running `echo %PATH%` in your windows command shell in VSCode: it should include an entry similar to `C:\Program Files\nodejs`.
+
+## `NVM` Installation for Linux / Mac
+
+1. Run either `curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash` or If wget is installed then run `wget -qO- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash`.
+
+2. Close and reopen the active terminal.
+- > Note: You can also restart your terminal by running source ~/.bashrc or source ~/.zshrc depending on your shell.
+
+3. Verify nvm is working by entering the command `nvm -v`. If your terminal prints out nvm, it should be working. If you see nvm: command not found or no feedback, open a new terminal and trying again or restart from step 1.
+```bash
+nvm -v
+```
+
+4. Install the required version of Node.js by typing `nvm install 20`.
+```bash
+nvm install 20
+```
+- > Note: We are using v 20 for these tutorials. So we should activate it if it is not activated already
+
+5. While Node.js is now downloaded, you need to activate it to use it. Run the following command:
+```bash
+# use the latest version
+nvm use node
+# use a specific version
+nvm use 20
+```
+
+## NVM Installation for Mac M1 Silicon
+
+1. Check for .zshrc Profile: Open a new terminal window and run the following command to check if you already have a `.zshrc` profile:
+```bash
+ls -a ~
+```
+
+- If you see `.zshrc` in the list, you can skip this step. However, if it’s not there, you need to create one:
+```bash
+touch .zshrc
+```
+
+2. Now that you have a .zshrc profile, it’s time to install NVM. Visit the official NVM GitHub repository [[here](https://github.com/nvm-sh/nvm#install--update-script)] to find the NVM cURL install command. The command should look something like this:
+```bash
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.1/install.sh | bash
+```
+- Copy this command and paste it into your terminal. This will download and install NVM, making it available for use.
+
+3. Refresh .zshrc: As this installation affects your .zshrc profile, you should run the following command to update it:
+```bash
+source .zshrc
+```
+
+4. Now run steps 4 and 5 from the ``NVM` Installation for Linux / Mac` section above.
