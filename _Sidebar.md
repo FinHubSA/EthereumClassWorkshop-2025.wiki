@@ -18,7 +18,7 @@
 
 #### **Tool Installation and Introduction**  
 
-[[Geth|Geth]]  
+[[Scaffold-ETH|Scaffold-ETH]]  
 
 [[Ganache|Ganache]]  
 
