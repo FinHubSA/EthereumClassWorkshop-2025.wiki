@@ -27,3 +27,7 @@ Here are the main components of a development stack for building dApps with Scaf
 5. [DaisyUI](https://daisyui.com/docs/install/): A UI component library based on [Tailwind CSS](https://tailwindui.com/components), providing a wide range of pre-built, customizable UI components for rapid frontend design.
 
 This setup provides developers with all the necessary tools to efficiently build, test, and deploy Ethereum-based decentralized applications.
+
+Scaffold-Eth Architecture Diagram
+
+<img width="1489" alt="image" src="https://github.com/user-attachments/assets/f976fdcd-56b1-4ee2-ae41-b2a299a636e6" />
