@@ -32,7 +32,7 @@ Credit to [Sabine Schaler](https://github.com/cogeorg/teaching/wiki/Fintech-and-
 
 #### **Tool Installation and Introduction**
 
-[[Geth|Geth]]
+[[Scaffold-ETH|Scaffold-ETH]]
 
 [[Ganache|Ganache]]
 
