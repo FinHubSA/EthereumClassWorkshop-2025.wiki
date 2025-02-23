@@ -34,7 +34,7 @@ Credit to [Sabine Schaler](https://github.com/cogeorg/teaching/wiki/Fintech-and-
 
 [[Scaffold-ETH|Scaffold-ETH]]
 
-[[Ganache|Ganache]]
+[[Setup|Setup]]
 
 [[Truffle|Truffle]]
 
