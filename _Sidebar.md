@@ -20,7 +20,7 @@
 
 [[Scaffold-ETH|Scaffold-ETH]]  
 
-[[Ganache|Ganache]]  
+[[Setup|Setup]]  
 
 [[Truffle|Truffle]]
 
