@@ -1,8 +1,8 @@
 ## [[Home | Home]]
 
-### **Basics**
-
 [[Windows Setup|Windows Setup]]
+
+### **Basics**
 
 [[Terminal|Terminal]]
 
