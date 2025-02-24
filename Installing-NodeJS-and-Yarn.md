@@ -94,3 +94,11 @@ source .zshrc
 ```
 
 4. Now run steps 4 and 5 from the ``NVM` Installation for Linux / Mac` section above.
+
+## Yarn Installation
+
+Both Yarn and npm are package managers used for Node.js projects, but Yarn is generally considered faster and more focused on security than npm, with the main difference being that Yarn installs packages in parallel for quicker installation times while npm installs them sequentially.
+
+```bash
+npm install -g yarn
+```
