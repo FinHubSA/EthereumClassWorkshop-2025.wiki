@@ -17,6 +17,4 @@ The WSL (Windows Subsystem for Linux) file system is separate from the Windows f
 
 2. Run explorer.exe . from within your Linux distribution to open Windows File Explorer to view that Linux distribution's files.
 
-# Git Bash - Alternative
-
 
