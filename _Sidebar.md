@@ -8,7 +8,7 @@
 
 ### **Setup**  
 
-[[Installing NodeJS and NPM|Installing NodeJS and NPM]]  
+[[Installing NodeJS and Yarn|Installing NodeJS and Yarn]]  
 
 [[Installing an Editor|Installing an Editor]]
 
