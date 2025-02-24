@@ -1,0 +1,3 @@
+We will use the Windows Subsystem for Linux (WSL) which lets developers install a Linux distribution (such as Ubuntu, OpenSUSE, Kali, Debian, Arch Linux, etc) and use Linux applications, utilities, and Bash command-line tools directly on Windows, unmodified, without the overhead of a traditional virtual machine or dualboot setup.
+
+Please follow the instructions on the official [microsoft website](https://learn.microsoft.com/en-us/windows/wsl/install)
