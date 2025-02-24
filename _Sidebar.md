@@ -8,6 +8,8 @@
 
 ### **Setup**  
 
+[[Windows Setup|Windows Setup]]
+
 [[Installing NodeJS and Yarn|Installing NodeJS and Yarn]]  
 
 [[Installing an Editor|Installing an Editor]]
