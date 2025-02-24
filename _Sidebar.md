@@ -2,13 +2,13 @@
 
 ### **Basics**
 
+[[Windows Setup|Windows Setup]]
+
 [[Terminal|Terminal]]
 
 [[Git|Git]]
 
 ### **Setup**  
-
-[[Windows Setup|Windows Setup]]
 
 [[Installing NodeJS and Yarn|Installing NodeJS and Yarn]]  
 
