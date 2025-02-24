@@ -70,82 +70,12 @@ Credit to [Sabine Schaler](https://github.com/cogeorg/teaching/wiki/Fintech-and-
 
 [[Contracts|Contracts]]
 
-#### **Become a Solidity Pro with CryptoZombies**
+#### **Practicals**
 
-[[CryptoZombies | CryptoZombies]]
+[[Simple Staking Contract |Simple Staking Contract]]
 
-<!-- Lesson 1 Recap -->
+[[Simple NFT Example |Simple NFT Example]]
 
-[[Lesson 1 Recap|Lesson 1 Recap]]
-
-<!-- [Quiz](https://forms.office.com/Pages/ResponsePage.aspx?id=NUNFkk5Wz0ywsCREW4wD9--CYmSX1-9ClhYdKBzri4pUQlhFSFpCNklXODlUUFE4SDg0OU1LRlNKQi4u) -->
-
-<!-- Lesson 2 Recap -->
-
-[[Lesson 2 Recap|Lesson 2 Recap]]
-
-<!-- [Quiz](https://forms.office.com/Pages/ResponsePage.aspx?id=NUNFkk5Wz0ywsCREW4wD9--CYmSX1-9ClhYdKBzri4pUM1dWUUZQVEY4SkVVR1dHUFRBRExDNERMVi4u) -->
-
-<!-- Lesson 3 Recap -->
-
-[[Lesson 3 Recap|Lesson 3 Recap]]
-
-<!-- [Quiz](https://forms.office.com/Pages/ResponsePage.aspx?id=NUNFkk5Wz0ywsCREW4wD9--CYmSX1-9ClhYdKBzri4pUNjVXRUk3SUsyV0dLTFVXU0hVQTNERlU5Ny4u) -->
-
-<!-- Lesson 4 Recap -->
-
-[[Lesson 4 Recap|Lesson 4 Recap]]
-
-<!-- [Quiz](https://forms.office.com/Pages/ResponsePage.aspx?id=NUNFkk5Wz0ywsCREW4wD9--CYmSX1-9ClhYdKBzri4pUOUtKVUpUWlNJQUM4RFlMSEhMSUVQUTZNSC4u) -->
-
-Lesson 5 Recap
-
-<!-- [[Lesson 5 Recap|Lesson 5 Recap]] -->
-
-<!-- [Quiz](https://forms.office.com/Pages/ResponsePage.aspx?id=NUNFkk5Wz0ywsCREW4wD9--CYmSX1-9ClhYdKBzri4pUQjExREkzWUxTUEZMTjhCWTdBWDgxNjZUUS4u) -->
-
-<!-- [[Lesson 6 Recap|Lesson 6 Recap]] -->
-
-#### **Test and Deploy**
-
-[[Why test?|Why test?]]
-
-[[Test and Deploy with Truffle|Test and Deploy with Truffle]]
-
-[[(Test and) Deploy Zombie Contracts|(Test and) Deploy Zombie Contracts]]
-
-<!-- [[Deploy to a test network|Deploy to a test network]] -->
-
-<!-- [Quiz](https://forms.office.com/Pages/ResponsePage.aspx?id=NUNFkk5Wz0ywsCREW4wD9--CYmSX1-9ClhYdKBzri4pUMEpLN1ZRR1cxUUxYN08wVEVPTk9UNTZSSC4u) -->
-
-#### Frontend Development\*\*
-
-[[Front-end Preparation| Front end Preparation]]
-
-[[Front-end Development|Front end Development]]
-
-<!-- [Quiz](https://forms.office.com/Pages/ResponsePage.aspx?id=NUNFkk5Wz0ywsCREW4wD9--CYmSX1-9ClhYdKBzri4pUNUFZUUxJSjRaTTNGNUtOQjlFVzRPQ0E0Ty4u) -->
-
-<!-- ### **Hyperledger Fabric**
-
-[[Intorduction to Hyperledger Fabric | Introduction to Hyperledger Fabric]]
-
-[[Hyperledger Fabric Tutorial | Hyperledger Fabric Tutorial]] -->
-
-#### Deployment
-
-[[Docker|Docker]]
-
-[[Dockerize Zombie Frontend|Dockerize Zombie Frontend]]
-
-[[Deploying Zombie Frontend | Deploying Zombie Frontend]]
-
-#### Algorand
-
-[[Introduction to Algorand | Introduction to Algorand]]
-
-[[Algorand Atomic Transfers | Algorand Atomic Transfers]]
-
-[[Algorand Standard Assets | Algorand Standard Assets]]
+[[Vercel Deployment|Vercel Deployment]]
 
 </div>
