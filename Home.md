@@ -14,9 +14,9 @@ Credit to [Sabine Schaler](https://github.com/cogeorg/teaching/wiki/Fintech-and-
 
 ## Table of Content
 
-### **Basics**
-
 [[Windows Setup|Windows Setup]]
+
+### **Basics**
 
 [[Terminal|Terminal]]
 
