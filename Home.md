@@ -22,6 +22,8 @@ Credit to [Sabine Schaler](https://github.com/cogeorg/teaching/wiki/Fintech-and-
 
 ### **Setup**
 
+[[Windows Setup|Windows Setup]]
+
 [[Installing NodeJS and Yarn|Installing NodeJS and Yarn]]
 
 [[Installing an Editor|Installing an Editor]]
