@@ -98,6 +98,7 @@ yarn test test/StakingContract.ts
 > hint: Use the exists field in the User struct
 - `// TODO: use require to check if user length is less than MAX_PEOPLE`
 > hint: Use solidity's string.concat and OpenZeppelin's Strings.toString method for the requirement error message
+> Question: Why do we put the require methods at the top of the method?
 - `// TODO: create the user object in memory`
 > hint: Use the User struct to check the fields to put
 - ` // TODO: store the user in the users key value mapping and the userAddresses array`
