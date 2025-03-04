@@ -90,21 +90,45 @@ yarn test test/StakingContract.ts
 ```
 
 2. We'll fix `addUser` method. The functionality is tested in the Mocha test case called `Add users`.
-- `// TODO: make sure the function can receive ether`
+- `TODO: make sure the function can receive ether`
 > hint: Only functions with `payable` in their signature can receive ether.
-- `// TODO: use require to check if the user sent ether in the calling transaction`
+- `TODO: use require to check if the user sent ether in the calling transaction`
 > hint: The msg.value global variable has the transaction value in wei
-- `// TODO: use require to check if user already exists or not`
+- `TODO: use require to check if user already exists or not`
 > hint: Use the exists field in the User struct
-- `// TODO: use require to check if user length is less than MAX_PEOPLE`
+- `TODO: use require to check if user length is less than MAX_PEOPLE`
 > hint: Use solidity's string.concat and OpenZeppelin's Strings.toString method for the requirement error message
+
 > Question: Why do we put the require methods at the top of the method?
-- `// TODO: create the user object in memory`
+- `TODO: create the user object in memory`
 > hint: Use the User struct to check the fields to put
-- ` // TODO: store the user in the users key value mapping and the userAddresses array`
-- `// TODO: emit the UserAdded log`
+- `TODO: store the user in the users key value mapping and the userAddresses array`
+- `TODO: emit the UserAdded log`
 
 3. We'll fix `withdraw` method. The functionality is tested in the Mocha test case called `Withdrawals`
+- `TODO: get the amount to be withdrawn`
+- `TODO: use require to check if the user has any money to withdraw`
+- `TODO: use the call function on an address object to send Ether to the user`
+- `TODO: use require to check if the transfer was successful`
+
+4. We'll fix `_delete` method. The functionality is tested in the Mocha test case called `Withdrawals`
+- `TODO: get the user object into memory`
+- `TODO: delete the user from the users mapping`
+- `TODO: delete the user from users and from the userAddresses array`
+> hint: get the address on the last position of the userAddresses array and get the last user using the obtained address.
+
+> hint: put the last address into the position of the address being deleted. after that edit the user's index to be in the deleted user position.
+- `TODO: use pop() to remove the last element of the userAddresses array`
+
+5. We'll check how a re-entry attack occurs. A re-entrancy attack is a common smart contract vulnerability in Ethereum where an external contract repeatedly calls back into the vulnerable contract before the first execution is completed. This allows an attacker to drain funds from the contract before its state is updated.
+- `TODO: remove the lock modifier on the withdraw method`
+- `TODO: in the receive method of AttackerContract.sol, put a method that will be recursively called to withdraw money`
+> hint: When we withdraw the targeted/victiom contract should have enough ether for the attacker to withdraw otherwise it throws an error
+- `TODO: uncomment the test called 'Should allow a re-entry attack' and comment the one called 'Should not allow a re-entry attack'`
+- `TODO: run the tests. They should all pass`
+
+
+
 
 
 
