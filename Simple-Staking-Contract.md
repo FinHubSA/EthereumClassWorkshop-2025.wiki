@@ -1,6 +1,6 @@
 In this prac we'll go through the basic concepts of smart contract development using Solidity. Let's start by doing some admin on our git repository.
 
-## Git Environment Set Up
+# Git Environment Set Up
 
 1. Navigate to the directory that you cloned the EthereumClassWorkshop repository into using `cd example/directory/EthereumClassWorkshop-2025` and run the following git command in your terminal to check the remote git repositories your local one is linked to:
 ```bash
@@ -56,11 +56,11 @@ yarn install
 
 We'll use test driven development (TDD) to learn about the basics of smart contract development. Test Driven Development (TDD) is a software development practice where developers write automated tests before writing the actual code that needs to be tested. Developers create unit test cases before developing the actual code. It is an iterative approach combining Programming, Unit Test Creation, and Refactoring.
 
-## Test Driven Development
+# Test Driven Development
 
 Scaffold-Eth uses the Chai library for tests. Chai is a library of assertions, which allow you to test specific features of your code, within the Mocha test suites framework. Tests are common in software engineering because they help to document the core functionality of the code and make sure that new features do not introduce breaking changes.
 
-### Mocha
+## Mocha
 
 Mocha and Chai are two JavaScript frameworks commonly used together for unit testing. Mocha is a testing framework that provides functions that are executed according in a specific order, and that logs their results to the terminal window.
 
@@ -68,7 +68,7 @@ When you read tests written in Mocha, you’ll see regular use of the keywords `
 
 A test suite is a collection of tests all relating to a single functionality or behavior. A test case or a unit test is a single description about the desired behavior of the code that either passes or fails. Test suites are batched underneath the `describe` keyword, and test cases are batched under the `it` keyword.
 
-### Chai
+## Chai
 
 The base component of test cases are assertions. Assertions are tied to particular values (whereas test cases are descriptions of behavior) and they will fail if the expected value does not match the actual value.
 
@@ -80,9 +80,11 @@ Example of a Chai assertion: `expect(exampleArray).to.have.lengthOf(3)`;
 
 This code will check whether that the variable exampleArray has a length of three or not.
 
-## Simple Staking Contract
+# Simple Staking Contract
 
 The smart contract we are testing, StakingContract.sol is a simple smart contract that allows users add eth into a staking pool. Whatever they contribute is recorded in the SM and they are able to withdraw it at any time they want. A user is only able to join once. They cannot join again until they withdraw their staking portion. The test file can be found at packages/hardhat/test/StakingContract.ts.
+
+## Practical
 
 1. Run the tests. They should fail.
 ```bash
