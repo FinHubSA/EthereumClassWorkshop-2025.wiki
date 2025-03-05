@@ -14,7 +14,41 @@ The tokenURI function in your ERC721 or the uri function in your ERC1155 contrac
 
 ## Practical
 
-1. We'll fix mintItem method.
+1. Run the tests. They should fail.
+```bash
+yarn test test/YourCollectible.ts 
+```
+
+2. We'll fix `mintItem` method. The functionality is tested in the Mocha test suite called `Mint Token`.
+- `TODO: use _mint to create/mint an NFT`
+> Note: The _mint function is from the ERC721 OpenZeppelin class
+- `TODO: use _setTokenURI to set the metadata source for the NFT`
+- TODO: increament the tokenIdCounter
+
+3. Run the tests. The test case `Should not allow minting to contract address without implementing IERC721Receiver` will fail.
+```bash
+yarn test test/YourCollectible.ts 
+```
+- The test fails because we used _mint instead of _safeMint. Safe Mint is used to check whether the account receiving the NFT can handle ERC721 tokens by calling onERC721Received. If it doesn't there is a risk that the NFT will be forever locked in the SM with no way of getting it out.
+- `TODO: use _safeMint to create/mint an NFT`
+- Deploy and run the tests again
+```bash
+yarn deploy
+yarn test test/YourCollectible.ts
+```
+
+4. We'll write a test for the transfering of NFT's functionality. This is in the test case called 'Should allow transfer from non-owner user1 after approving them'.
+
+- `TODO: write a test to check that user 1 cannot transfer the token they created for user 2`
+> Note: The NFT with Id tokenId_0 currently belongs to user 2
+> hint: connect to the SM using user1 and try transferring the NFT from user 2 to user 3.
+- `TODO: call yourCollectible SM and have user 2 to approve/authorize user 1 to transfer the token on their behalf`
+> Note: Approve gives permission to `to` to transfer `tokenId` token to another account. The approval is cleared when the token is transferred. Only a single account can be approved at a time, so approving the zero address clears previous approvals.
+- `TODO: call yourCollectibe and have user 1 transfer tokenId_0 to user 3`
+- `TODO: write a test to check that the owner of the token is currently user 3`
+- `TODO: write a test to check that user 2 has no token that they own`
+
+
 
 
 
