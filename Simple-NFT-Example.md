@@ -2,7 +2,7 @@ In this prac we'll go through the basic concepts of the ERC-721 standard. We'll 
 
 # Simple NFT
 
-The smart contract we are testing, YourCollectible.sol is a simple smart contract that implements the [ERC-721](https://eips.ethereum.org/EIPS/eip-721) standard by extending the ERC721 abstract smart contract by OpenZeppelin. It also extends the ERC721Enumerable and ERC721URIStorage.
+The smart contract we are testing, YourCollectible.sol is a simple smart contract that implements the [ERC-721](https://github.com/ethereum/ercs/blob/master/ERCS/erc-721.md) standard by extending the ERC721 abstract smart contract by OpenZeppelin. It also extends the ERC721Enumerable and ERC721URIStorage.
 
 The enumeration extension is OPTIONAL for ERC-721 smart contracts. This allows your contract to publish its full list of NFTs and make them discoverable. If implemented, a program can find the total supply and get all the NFTs using a for loop. For each user, it's also possible to iterate the tokens they owner using tokenOfOwnerByIndex function which gives the `index`th nft owned by the address passed to the function.
 
