@@ -86,6 +86,12 @@ The smart contract we are testing, StakingContract.sol is a simple smart contrac
 
 ## Practical
 
+Use the branch `basic-concepts-tut`:
+```bash
+git fetch upstream basic-concepts-tut
+git switch basic-concepts-tut
+```
+
 1. Run the tests. They should fail.
 ```bash
 yarn test test/StakingContract.ts 
