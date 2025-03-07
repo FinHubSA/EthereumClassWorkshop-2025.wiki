@@ -48,7 +48,14 @@ yarn test test/YourCollectible.ts
 > Note: check if the new approval address is not the zero address
 - `TODO: delete the previous tokenId from the address's approved array`
 
-3. We'll add a new section to view approved tokens for the connected address. Navigate to `packages/nextjs/app/myNFTs/_components/MyHoldings.tsx` in visual studio
+3. We'll add a new section to view approved tokens for the connected address. Navigate to `packages/nextjs/app/myNFTs/_components/MyHoldings.tsx` in visual studio.
+- `TODO: create a state variable called myApprovedCollectibles of typle Collectible[]`
+- `TODO: create a state variable called approvedCollectiblesLoading of type bool`
+- `TODO: create a useEffect Hook to get approved tokens and update the myApprovedCollectibles state variable`
+> Note: For approved NFTs the owner is not the current wallet's address. Update the owner of the NFT.
+- `TODO: use approvedCollectiblesLoading in the loading element`
+- `TODO: write code to show myApprovedCollectibles in the same way that myAllCollectibles are shown`
+
 
 
 
