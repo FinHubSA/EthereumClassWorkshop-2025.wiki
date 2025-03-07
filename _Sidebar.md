@@ -40,4 +40,4 @@
 
 [[Simple NFT Example |Simple NFT Example]]
 
-[[Vercel Deployment|Vercel Deployment]]
+[[Simple UI Example|Simple UI Example]]
