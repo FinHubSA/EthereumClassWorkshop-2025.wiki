@@ -72,7 +72,7 @@ Credit to [Sabine Schaler](https://github.com/cogeorg/teaching/wiki/Fintech-and-
 
 #### **Practicals**
 
-[[Simple Staking Contract |Simple Staking Contract]]
+[[Simple Staking Example |Simple Staking Example]]
 
 [[Simple NFT Example |Simple NFT Example]]
 
