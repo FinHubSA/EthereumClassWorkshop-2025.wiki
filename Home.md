@@ -76,6 +76,6 @@ Credit to [Sabine Schaler](https://github.com/cogeorg/teaching/wiki/Fintech-and-
 
 [[Simple NFT Example |Simple NFT Example]]
 
-[[Vercel Deployment|Vercel Deployment]]
+[[Simple UI Example|Simple UI Example]]
 
 </div>
