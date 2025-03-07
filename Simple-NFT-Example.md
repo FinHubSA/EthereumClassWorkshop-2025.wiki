@@ -14,6 +14,12 @@ The tokenURI function in your ERC721 or the uri function in your ERC1155 contrac
 
 ## Practical
 
+Use the branch `simple-nft-tut`:
+```bash
+git fetch upstream simple-nft-tut
+git switch simple-nft-tut
+```
+
 1. Run the tests. They should fail.
 ```bash
 yarn test test/YourCollectible.ts 
