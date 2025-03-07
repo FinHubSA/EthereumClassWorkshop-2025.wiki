@@ -36,7 +36,7 @@
 
 #### **Practicals**
 
-[[Simple Staking Contract |Simple Staking Contract]]
+[[Simple Staking Example |Simple Staking Example]]
 
 [[Simple NFT Example |Simple NFT Example]]
 
