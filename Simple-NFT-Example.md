@@ -29,7 +29,7 @@ yarn test test/YourCollectible.ts
 - `TODO: use _mint to create/mint an NFT`
 > Note: The _mint function is from the ERC721 OpenZeppelin class
 - `TODO: use _setTokenURI to set the metadata source for the NFT`
-- TODO: increament the tokenIdCounter
+- `TODO: increament the tokenIdCounter`
 
 3. Run the tests. The test case `Should not allow minting to contract address without implementing IERC721Receiver` will fail.
 ```bash
