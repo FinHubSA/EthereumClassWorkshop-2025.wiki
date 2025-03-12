@@ -115,8 +115,10 @@ yarn test test/StakingContract.ts
 
 3. We'll fix `withdraw` method. The functionality is tested in the Mocha test case called `Withdrawals`
 - `TODO: get the amount to be withdrawn`
+> Note: How can we save gas when accessing the User fields?
 - `TODO: use require to check if the user has any money to withdraw`
 - `TODO: use the call function on an address object to send Ether to the user`
+> Note: The call method transfers ether directly to an EOA. To a smart contract, it calls its fallback() or receive() method. This method should have the payable keyword in its function signature to be able to get ether from a call command.
 - `TODO: use require to check if the transfer was successful`
 
 4. We'll fix `_delete` method. The functionality is tested in the Mocha test case called `Withdrawals`
