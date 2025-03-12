@@ -121,6 +121,8 @@ yarn test test/StakingContract.ts
 > Note: The call method transfers ether directly to an EOA. To a smart contract, it calls its fallback() or receive() method. This method should have the payable keyword in its function signature to be able to get ether from a call command.
 - `TODO: use require to check if the transfer was successful`
 
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/0d67c967-e810-4604-b32c-923682611cad" />
+
 4. We'll fix `_delete` method. The functionality is tested in the Mocha test case called `Withdrawals`
 - `TODO: get the user object into memory`
 - `TODO: delete the user from the users mapping`
