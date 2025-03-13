@@ -17,7 +17,7 @@ The tokenURI function in your ERC721 or the uri function in your ERC1155 contrac
 Use the branch `simple-nft-tut`:
 ```bash
 git fetch upstream simple-nft-tut
-git switch simple-nft-tut
+git checkout --track origin/simple-nft-tut
 ```
 
 1. Run the tests. They should fail.
