@@ -27,6 +27,8 @@ These are the key points to note for ERC-721 Token Approvals.
 
 # Practical
 
+> ** Note: Documentation for Scaffold-ETH hooks can be found [here](https://scaffold-eth-2-docs.vercel.app/hooks/useScaffoldReadContract)
+
 First commit all changes on the current branch you are working on
 ```bash
 git add -A
@@ -54,13 +56,22 @@ yarn test test/YourCollectible.ts
 > Note: check if the new approval address is not the zero address
 - `TODO: delete the previous tokenId from the address's approved array`
 
-3. We'll add a new section to view approved tokens for the connected address. Navigate to `packages/nextjs/app/myNFTs/_components/MyHoldings.tsx` in visual studio.
+3. We'll add a new section to view approved tokens for the connected address. 
+Navigate to `packages/nextjs/app/myNFTs/_components/MyHoldings.tsx` in visual studio.
 - `TODO: create a state variable called myApprovedCollectibles of typle Collectible[]`
 - `TODO: create a state variable called approvedCollectiblesLoading of type bool`
 - `TODO: create a useEffect Hook to get approved tokens and update the myApprovedCollectibles state variable`
 > Note: For approved NFTs the owner is not the current wallet's address. Update the owner of the NFT.
 - `TODO: use approvedCollectiblesLoading in the loading element`
 - `TODO: write code to show myApprovedCollectibles in the same way that myAllCollectibles are shown`
+
+4. We'll deploy on the Sepolia Test network
+- `TODO: Change the defaultNetwork in packages/hardhat/hardhat.config.ts to sepolia`
+- `TODO: Generate a deployer address with yarn generate.`
+> Note: This creates a unique deployer address and saves the mnemonic locally.
+- `TODO: Use yarn account to view your deployer account balances.`
+> Note: You will need to send ETH to your deployer address with your wallet, or get it from a public faucet of your chosen network.
+> Note: The address of your deployed contract is in the file packages/nextjs/contracts/deployedContracts.ts
 
 
 
