@@ -27,10 +27,16 @@ These are the key points to note for ERC-721 Token Approvals.
 
 # Practical
 
-Use the branch `simple-nft-ui-tut`:
+First commit all changes on the current branch you are working on
+```bash
+git add -A
+git commit -m "simple-nft-tut changes"
+```
+
+Now use the branch `simple-nft-ui-tut`:
 ```bash
 git fetch upstream simple-nft-ui-tut
-git switch simple-nft-ui-tut
+git checkout --track simple-nft-ui-tut
 ```
 
 1. Run the tests. They should fail.
