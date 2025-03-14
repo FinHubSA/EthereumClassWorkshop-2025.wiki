@@ -40,18 +40,18 @@ git commit -m "tut changes"
 2. Now use the branch `simple-nft-ui-tut`:
 ```bash
 git fetch upstream simple-nft-ui-tut
-git checkout --track simple-nft-ui-tut
+git checkout --track origin/simple-nft-ui-tut
 ```
 
-3. Let us deploy the SMs (smart contract).
+3. Start your application:
+```bash
+yarn chain
+```
+
+4. Let us deploy the SMs (smart contract).
 > Note: make sure your local chain is running using: yarn chain
 ```bash
 yarn deploy
-```
-
-4. Start your application:
-```bash
-yarn chain
 ```
 
 5. Open your browser and go to localhost:3000
