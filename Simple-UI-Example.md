@@ -92,15 +92,18 @@ Navigate to `packages/nextjs/app/myNFTs/_components/MyHoldings.tsx` in visual st
 > Note: this config file tells our web application the networks we are connecting to
 - `TODO: Install the [metamask](https://chromewebstore.google.com/detail/metamask/nkbihfbeogaeaoehlefnkodbefgpgknn) extension in your browser`
 <img width="700" alt="image" src="https://github.com/user-attachments/assets/90d19321-ffeb-4c35-af15-bac7225c90fa" />
+
 > Note: Keep the wallet seed phrase SAFE. Write them down and store them on the cloud (somewhere safe)
 - `TODO: Connect to the Sepolia network and create a new account`
 <img width="700" alt="image" src="https://github.com/user-attachments/assets/fa5cb693-d361-45ea-bdb9-7f0302ebce55" />
+
 - `TODO: Send ether to your Sepolia account from this [faucet](https://cloud.google.com/application/web3/faucet/ethereum/sepolia)`
 > Note: first copy your accounts address on metamask. Put that address in the input for the address on the link above.
 
 5. We'll deploy to the Sepolia Test network
 - `TODO: Copy you private key for the account you just created`
 <img width="700" alt="image" src="https://github.com/user-attachments/assets/1efba539-617b-4f81-b233-1a1e204cf74c" />
+
 - `TODO: Run this in your terminal: yarn account:import`
 - `TODO: Enter your private key when requested (keep it simple we're just testing e.g. 123456)`
 - `TODO: deploy your smart contract onto the Sepolia network using: yarn deploy --network sepolia`
