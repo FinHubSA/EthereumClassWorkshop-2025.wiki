@@ -49,6 +49,13 @@ git checkout --track simple-nft-ui-tut
 yarn deploy
 ```
 
+4. Start your application:
+```bash
+yarn chain
+```
+
+5. Open your browser and go to localhost:3000
+
 ## To Do's
 
 1. Run the tests. They should fail.
