@@ -48,15 +48,15 @@ git checkout --track origin/simple-nft-ui-tut
 yarn chain
 ```
 
-4. Start your application
-```bash
-yarn start
-```
-
-5. Let us deploy the SMs (smart contract).
+4. Let us deploy the SMs (smart contract).
 > Note: make sure your local chain is running using: yarn chain
 ```bash
 yarn deploy
+```
+
+5. Start your application
+```bash
+yarn start
 ```
 
 6. Open your browser and go to localhost:3000
