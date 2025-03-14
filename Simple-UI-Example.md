@@ -29,17 +29,27 @@ These are the key points to note for ERC-721 Token Approvals.
 
 > ** Note: Documentation for Scaffold-ETH hooks can be found [here](https://scaffold-eth-2-docs.vercel.app/hooks/useScaffoldReadContract)
 
-First commit all changes on the current branch you are working on:
+## Setup
+
+1. First commit all changes on the current branch you are working on:
 ```bash
 git add -A
 git commit -m "tut changes"
 ```
 
-Now use the branch `simple-nft-ui-tut`:
+2. Now use the branch `simple-nft-ui-tut`:
 ```bash
 git fetch upstream simple-nft-ui-tut
 git checkout --track simple-nft-ui-tut
 ```
+
+3. Let us deploy the SMs (smart contract).
+> Note: make sure your local chain is running using: yarn chain
+```bash
+yarn deploy
+```
+
+## To Do's
 
 1. Run the tests. They should fail.
 ```bash
