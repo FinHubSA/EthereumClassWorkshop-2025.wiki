@@ -29,10 +29,10 @@ These are the key points to note for ERC-721 Token Approvals.
 
 > ** Note: Documentation for Scaffold-ETH hooks can be found [here](https://scaffold-eth-2-docs.vercel.app/hooks/useScaffoldReadContract)
 
-First commit all changes on the current branch you are working on
+First commit all changes on the current branch you are working on:
 ```bash
 git add -A
-git commit -m "simple-nft-tut changes"
+git commit -m "tut changes"
 ```
 
 Now use the branch `simple-nft-ui-tut`:
