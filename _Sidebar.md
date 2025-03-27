@@ -39,3 +39,5 @@
 [[Simple NFT Example |Simple NFT Example]]
 
 [[Simple UI Example|Simple UI Example]]
+
+#### **Assignment 2025**
