@@ -76,4 +76,6 @@ Credit to [Sabine Schaler](https://github.com/cogeorg/teaching/wiki/Fintech-and-
 
 [[Simple UI Example|Simple UI Example]]
 
+#### **Assignment 2025**
+
 </div>
