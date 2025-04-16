@@ -7,8 +7,7 @@ In this prac we'll go through the basic concepts of smart contract development u
 git remote -v
 ``` 
 
-
-2. The command will show no remote repositories. To add a remote repository, in your browser go to [github.com](https://github.com/) and:
+2. The command will show that the origin points to the FinHub's github repository. We do not want you to change the FinHub's github repository. We would like to change the origin to point to your own github repository. Firstly let us create your own repository on Github. In your browser go to [github.com](https://github.com/) and:
 - Create an account or login
 - After logging in, click on `new` to add a new repository
 - Fill in the 'Repository Name' e.g. EthereumClassWorkshop-2025
@@ -24,13 +23,13 @@ git remote -v
 
 - In your terminal, run the command below to add a link to a remote repository from your local repository. Replace <copied-url> with the link you copied above:
 ```bash
-git remote add origin <copied-url>
+git remote set-url origin <copied-url>
 ```
 - Run the command again. This time it should show the `origin` url's for fetch and push.
 ```bash
 git remote -v
 ``` 
-- The origin repository in now owned by you.
+- The origin tag now points to your own Github repository.
 
 
 3. We also want to be able to fetch from the repository that in owned by FinHubSA. To do this, in your browser go the [FinHubSA EthereumClassWorkshop-2025](https://github.com/FinHubSA/EthereumClassWorkshop-2025) repository.
