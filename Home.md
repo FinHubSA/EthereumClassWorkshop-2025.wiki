@@ -36,25 +36,7 @@ Credit to [Sabine Schaler](https://github.com/cogeorg/teaching/wiki/Fintech-and-
 
 [[Setup|Setup]]
 
-[[Truffle|Truffle]]
-
-[[MetaMask|MetaMask]]
-
 <!-- [Quiz](https://forms.office.com/Pages/ResponsePage.aspx?id=NUNFkk5Wz0ywsCREW4wD9--CYmSX1-9ClhYdKBzri4pUQjFNM1k3VDBVS0FMVVVHUElGTEhURERMWi4u) -->
-
-#### **Private Node**
-
-[[Initializing a private node|Initializing a private node]]
-
-[[Genesis Block|Genesis Block]]
-
-[[Accounts|Accounts]]
-
-[[Starting the private node|Starting the private node]]
-
-[[Connecting to the private node|Connecting to the private node]]
-
-[[Syncing a public node|Syncing a public node]]
 
 <!-- [Quiz](https://forms.office.com/Pages/ResponsePage.aspx?id=NUNFkk5Wz0ywsCREW4wD9--CYmSX1-9ClhYdKBzri4pURE5UMFdORUpLODBFU1pHQzJGQTBMTjZYWi4u) -->
 
