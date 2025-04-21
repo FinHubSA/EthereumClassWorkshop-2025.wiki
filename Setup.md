@@ -13,8 +13,9 @@ git clone https://github.com/FinHubSA/EthereumClassWorkshop-2025.git
 
 - These packages help separate the backend (smart contracts) and frontend (UI), streamlining the development process.
 
-2. Run `yarn install` to install the nodejs libraries
+2. Navigate into the `EthereumClassWorkshop-2025` then run the command `yarn install` to install the nodejs libraries
 ```bash
+cd EthereumClassWorkshop-2025
 yarn install
 ```
 
