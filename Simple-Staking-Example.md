@@ -42,10 +42,10 @@ git remote -v
 - Note: There are now 2 remote repositories linked to your local repository
 
 
-4. Now fetch the branch called `basic-concepts-tut` from the upstream repository and switch to that branch:
+4. Now fetch the branch called `basic-concepts-tut` from the upstream repository and create a new local branch using the remote branch you fetched:
 ```bash
 git fetch upstream basic-concepts-tut
-git switch basic-concepts-tut
+git checkout -b basic-concepts-tut upstream/basic-concepts-tut
 ```
 
 5. Run `yarn install` to make sure all dependencies are installed
